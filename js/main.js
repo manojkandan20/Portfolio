@@ -31,6 +31,15 @@ const GROUPS = [
     },
   ],
 ];
+// Add the projects from js/more.js
+for (const [title, items] of Object.entries(MORE_GROUPS)) {
+  const group = GROUPS.find(([name]) => name === title);
+  if (group) Object.assign(group[2], items);
+  else GROUPS.push([title, false, items]);
+}
+// Images are a file name in img/ or a full web address
+const src = (file) => (file.startsWith("https://") ? file : `img/${file}.jpg`);
+const cover = (id) => CASES[id].cover || `img/${id}.jpg`;
 // Short descriptions for the two featured projects, shown when the list is filtered
 const BLURB = {
   nest: "One AI workspace for HR, IT, transport, learning and finance, with an assistant that turns a sentence into a finished request.",
@@ -51,8 +60,9 @@ const TAGS = {
   voda: ["Mobile"],
   robin: ["Mobile", "Data"],
   vlog: ["Mobile"],
+  ...MORE_TAGS,
 };
-const LABEL = { AI: "AI", Enterprise: "Enterprise", Data: "Data and dashboards", Mobile: "Mobile", Live: "Live product" };
+const LABEL = { AI: "AI", Enterprise: "Enterprise", Data: "Data and dashboards", Mobile: "Mobile", Website: "Websites", Automotive: "Automotive", Research: "Research", "3D": "Architecture and 3D", Live: "Live product" };
 const FILTERS = [["all", "All work"], ...Object.entries(LABEL)];
 
 const $ = (id) => document.getElementById(id);
@@ -65,14 +75,18 @@ function vt(update) {
     update();
     return null;
   }
-  return document.startViewTransition(update);
+  const t = document.startViewTransition(update);
+  // A skipped transition (for example, the tab was hidden) still applies the change
+  t.ready.catch(() => {});
+  t.finished.catch(() => {});
+  return t;
 }
 
 // Home page cards, grouped, or flat when a filter is on
 let filter = "all";
 const card = (id, big, text = BLURB[id]) => {
   const c = CASES[id];
-  return `<article class="card ${big ? "big" : ""}"><a class="shot" href="#${id}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/${id}.jpg" alt=""></a><h3><a href="#${id}">${c.name}</a></h3><p>${text}${note(c)}</p><p class="tags">${TAGS[id].map((t) => `<span>${LABEL[t]}</span>`).join("")}</p><a class="go" href="#${id}" aria-label="Read the ${c.name} case study">Read case study</a>${live(c)}</article>`;
+  return `<article class="card ${big ? "big" : ""}"><a class="shot" href="#${id}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="${cover(id)}" alt=""></a><h3><a href="#${id}">${c.name}</a></h3><p>${text}${note(c)}</p><p class="tags">${TAGS[id].map((t) => `<span>${LABEL[t]}</span>`).join("")}</p><a class="go" href="#${id}" aria-label="Read the ${c.name} case study">Read case study</a>${live(c)}</article>`;
 };
 function renderFilters() {
   $("filters").innerHTML = FILTERS.map(
@@ -97,8 +111,14 @@ function renderList() {
 // Case study pages
 const nums = (n) =>
   `<ul class="nums">${n.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("")}</ul>`;
-const figure = ([file, caption], eager) =>
-  `<figure><button class="shot" type="button" data-zoom="${file}" aria-label="Enlarge: ${caption}"><img ${eager ? "" : 'loading="lazy"'} src="img/${file}.jpg" alt="${caption}"></button><figcaption>${caption}</figcaption></figure>`;
+const isPhone = ([, , w, h]) => w && w / h < 0.7 && w / h > 0.3 && (w <= 720 || Math.abs(w / h - 0.5) < 0.08);
+// Images with a known size keep their shape; very tall pages are cropped here and shown in full when enlarged
+const figure = (img, eager) => {
+  const [file, caption, w, h] = img;
+  const least = eager ? 1.5 : isPhone(img) ? 0.45 : 0.8;
+  const shape = w ? ` style="aspect-ratio:${Math.max(w / h, least).toFixed(3)}"` : "";
+  return `<figure><button class="shot${w ? " fit" : ""}" type="button" data-zoom="${file}" aria-label="Enlarge: ${caption}"${shape}><img ${eager ? "" : 'loading="lazy"'} src="${src(file)}" alt="${caption}"></button><figcaption>${caption}</figcaption></figure>`;
+};
 function section(s) {
   const body = [];
   if (s.p)
@@ -122,8 +142,9 @@ function section(s) {
       `<div class="cols">${s.cols.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>`,
     );
   const many = s.img && s.img.length > 1;
+  const phones = many && s.img.every(isPhone);
   const pics = s.img
-    ? `<div class="pics ${many ? "many" : ""}">${s.img.map((i) => figure(i)).join("")}</div>${
+    ? `<div class="pics ${many ? "many" : ""} ${phones ? "phones" : ""}">${s.img.map((i) => figure(i)).join("")}</div>${
         many
           ? `<div class="swipe"><span>${s.img.length} screens, swipe to see all</span><button type="button" data-slide="-1" aria-label="Previous screen">←</button><button type="button" data-slide="1" aria-label="Next screen">→</button></div>`
           : ""
@@ -185,10 +206,10 @@ function casePage(id) {
     )
     .join("")}</ol></section>`;
   const present = `<button type="button" data-present="${id}"><span aria-hidden="true">▶</span> Present this case study</button>`;
-  return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a><h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}<p class="readmeta">${stats(id)} · ${groups.length} process stages</p><div class="btns">${c.live ? `<a href="${c.live[0]}">${c.live[1]}</a>` : ""}${present}</div>
+  return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a><h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}<p class="readmeta">${stats(id)} · ${groups.length} process ${groups.length === 1 ? "stage" : "stages"}</p><div class="btns">${c.live ? `<a href="${c.live[0]}">${c.live[1]}</a>` : ""}${present}</div>
     <dl class="meta">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div></div>
     <div class="case-hero"><div class="w">${figure(c.hero, true)}</div></div>
-    <div class="w case-body">${toc}<div class="case-main">${c.nums ? nums(c.nums) : ""}${process}${sections.map(section).join("")}</div></div>
+    <div class="w case-body">${toc}<div class="case-main">${c.nums ? nums(c.nums) : ""}${groups.length > 1 ? process : ""}${sections.map(section).join("")}</div></div>
     <nav class="pn" aria-label="More case studies"><a class="next" href="#${prev}"><span class="w"><span>← Previous case study</span><b>${CASES[prev].name}</b></span></a><a class="next" href="#${next}"><span class="w"><span>Next case study →</span><b>${CASES[next].name}</b></span></a></nav>`;
 }
 
@@ -312,7 +333,7 @@ function route() {
     if (hero) hero.style.viewTransitionName = "hero";
   });
   if (t)
-    t.finished.finally(() => {
+    t.finished.catch(() => {}).finally(() => {
       const hero = $("case").querySelector(".case-hero img");
       if (hero) hero.style.viewTransitionName = "";
     });
@@ -327,6 +348,7 @@ function zoomShow(step = 0) {
   const big = $("zoom-img");
   big.src = im.currentSrc || im.src;
   big.alt = im.alt;
+  big.classList.toggle("small", im.naturalWidth > 0 && im.naturalWidth < 900);
   $("zoom-cap").textContent = im.alt;
   $("zoom-n").textContent = `${zoom.i + 1} / ${list.length}`;
   big.parentElement.classList.remove("full");
@@ -379,7 +401,7 @@ function slideText(s) {
 function buildDeck(id) {
   const c = CASES[id];
   const { sections, groups } = plan(id);
-  const img = ([f, cap]) => `<img src="img/${f}.jpg" alt="${cap}">`;
+  const img = ([f, cap]) => `<img src="${src(f)}" alt="${cap}">`;
   const out = [
     `<div><div class="txt">${eye("Case study")}<h2>${c.title}</h2><p>${c.lead}</p><dl>${c.facts
       .map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`)
@@ -460,7 +482,7 @@ swipe($("zoom").querySelector(".zimg"), (d) => zoomShow(d));
 const PAGES = [
   ...ORDER.map((id) => ({
     href: `#${id}`,
-    img: `img/${id}.jpg`,
+    img: cover(id),
     name: CASES[id].name,
     sub: CASES[id].title,
     text: [CASES[id].name, CASES[id].title, ...TAGS[id].map((t) => LABEL[t]), ...CASES[id].facts.flat()].join(" "),
@@ -501,6 +523,7 @@ $("find-q").addEventListener("keydown", (e) => {
     findRender();
     $("find-list").querySelector(".sel")?.scrollIntoView({ block: "nearest" });
   } else if (e.key === "Enter" && hits[sel]) {
+    e.preventDefault(); // otherwise Enter also presses the search button and reopens this box
     $("find").close();
     location.hash = hits[sel].href;
   }
