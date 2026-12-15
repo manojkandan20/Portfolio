@@ -1,5 +1,5 @@
 // Every case study on the site lives in this file.
-// Section fields (all optional except h): h = heading, p = paragraph(s), list = bullet points,
+// Section fields (all optional except h and stage): stage = Discover, Define, Design or Deliver, h = heading, p = paragraph(s), list = bullet points,
 // cols = [title, text] cards, steps = ordered steps, table = rows (first row is the header), img = [file name in img/, caption]
 const CASES = {
   nest: {
@@ -23,6 +23,7 @@ const CASES = {
     ],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "Large organisations run employee services on many disconnected systems. People lose time switching portals, managers spend effort reviewing requests, and leaders have no single view of the workforce.",
         cols: [
@@ -35,6 +36,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Goals and targets",
         p: "Each measure had a baseline from the old portals and a target for the new platform.",
         table: [
@@ -48,6 +50,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Research",
         p: "I combined qualitative and quantitative methods: 25 user interviews, shadow sessions, contextual inquiry and journey mapping, then a survey, portal analytics, heatmaps and support tickets. Stakeholder interviews covered HR, IT, admin, security, employees and leadership.",
         cols: [
@@ -60,6 +63,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -77,11 +81,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Structure",
         p: "Ten areas sit one level below the dashboard, so any service is a single step away. The assistant can reach all of them.",
         img: [["nest-ia", "Information architecture"]],
       },
       {
+        stage: "Define",
         h: "How a request works",
         p: "The employee asks in plain words. The AI understands the intent, fills in the form and hands it back for review. Nothing is submitted until the person confirms it.",
         img: [
@@ -90,11 +96,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Wireframes first",
         p: "Each workflow was wireframed with every role included, from the employee to the approver and the reporting team, before any visual design.",
         img: [["nest-wireframe", "Transport request wireframes"]],
       },
       {
+        stage: "Design",
         h: "Workspaces and dashboards",
         p: "Usability feedback showed that people needed quick access to actions, not one dashboard packed with information. Tasks, pending approvals and frequent actions moved to the top, and secondary analytics moved to their own sections.",
         img: [
@@ -104,6 +112,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "AI agents",
         p: "Every agent follows the same pattern: ask naturally, review the prefilled details, confirm, then track. Learning one means knowing them all.",
         img: [
@@ -119,6 +128,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Service workflows",
         p: "Longer processes that involve several teams keep a structured form, with role-based steps and a visible status.",
         table: [
@@ -161,11 +171,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Design system",
         p: "A shared set of colour, type, spacing, components, states and voice rules keeps every screen consistent. It is built to WCAG 2.1 AA, with keyboard and screen reader support.",
         img: [["system", "Design guidelines"]],
       },
       {
+        stage: "Deliver",
         h: "Testing",
         p: "Employees, managers, HR, finance and transport staff tested leave, cab, gym, letter and bus pass tasks.",
         nums: [
@@ -189,36 +201,43 @@ const CASES = {
     hero: ["verano", "The redesigned monthly business review"],
     sections: [
       {
+        stage: "Discover",
         h: "The challenge",
         p: "The existing dashboard held the right information, but it behaved like a collection of reports. It showed six KPIs, several charts, filters, a detailed region and channel table, operational notes and navigation, all at once. The question was never how to show more data. It was how to help an executive understand what matters.",
         img: [["verano-before", "The original dashboard"]],
       },
       {
+        stage: "Discover",
         h: "What was not working",
         p: "Every metric had the same visual treatment, so important signals were buried and nothing led.",
         img: [["verano-problem", "Diagnosis and design response"]],
       },
       {
+        stage: "Define",
         h: "Finding the story",
         p: "The data already contained the story. Revenue, subscribers, retention and NPS were healthy. Average order value and on-time delivery needed attention.",
         img: [["verano-story", "What is on track, and the two signals worth investigating"]],
       },
       {
+        stage: "Define",
         h: "A reading path",
         p: "I organised the page the way executives scan it: status, change, focus, then evidence.",
         img: [["verano-ia", "Four layers, each answering one question"]],
       },
       {
+        stage: "Design",
         h: "KPI hierarchy",
         p: "Net revenue leads. Three supporting KPIs explain it, and two watch items are set apart for discussion.",
         img: [["verano-kpi", "Primary, supporting and watch KPIs"]],
       },
       {
+        stage: "Design",
         h: "Explaining the change",
         p: "A percentage alone lacks context. The new card says how long delivery has been falling and why.",
         img: [["verano-change", "A metric before and after context"]],
       },
       {
+        stage: "Design",
         h: "Clearer charts",
         p: "Stacked bars hid how each channel moved, so they became lines with direct labels. Regions are ranked in one neutral colour with a single highlight.",
         img: [
@@ -227,22 +246,26 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "A table a CFO can read",
         p: "Database field names became business terms. Numbers are right-aligned, formats are consistent, and totals stand apart.",
         img: [["verano-table", "Raw export and redesigned table"]],
       },
       {
+        stage: "Design",
         h: "Quieter controls",
         p: "Filters now show the current selection clearly, and secondary actions sit out of the way.",
         img: [["verano-filters", "Filters before and after"]],
       },
       {
+        stage: "Design",
         h: "Visual system and accessibility",
         p: "Neutral surfaces, one primary colour, and green, red and amber used only for meaning. Movement is shown with arrows and signs as well as colour, and contrast targets WCAG AA.",
         img: [["verano-system", "Visual design system"]],
       },
-      { h: "Before and after", img: [["verano-compare", "The full comparison"]] },
+      { stage: "Deliver", h: "Before and after", img: [["verano-compare", "The full comparison"]] },
       {
+        stage: "Design",
         h: "Dark theme explorations",
         p: "I also explored a dark interface with deeper pages for finance and subscribers.",
         img: [
@@ -267,6 +290,7 @@ const CASES = {
     hero: ["ahara", "Home, Chiku chat and snack suggestions"],
     sections: [
       {
+        stage: "Discover",
         h: "The challenge",
         p: [
           "Most nutrition apps are built around Western food databases and long manual logging. For someone who eats home-cooked Indian food, logging dal, roti and sabzi every day is slow, portions like a katori don't exist, and red calorie warnings feel like judgement. People give up after a few days.",
@@ -274,6 +298,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Themes that shaped the design",
         cols: [
           [
@@ -295,6 +320,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -308,11 +334,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "A day in Priya's life",
         p: "Mapping one ordinary day showed where a small, well-timed prompt could help.",
         img: [["ahara-journey", "Journey map with pain points and opportunities"]],
       },
       {
+        stage: "Define",
         h: "Problem and principles",
         p: "Busy Indians who want to eat better need a way to track food and habits that understands Indian meals and feels light.",
         cols: [
@@ -323,21 +351,25 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Five tabs, everything close",
         p: "Chiku sits in the centre of the tab bar, so help is always one tap away.",
         img: [["ahara-ia", "Information architecture"]],
       },
       {
+        stage: "Define",
         h: "Three ways to stay on track",
         p: "Repeat a meal in one tap, log by chatting, or accept a snack nudge matched to your diet.",
         img: [["ahara-flow", "Core user flows"]],
       },
       {
+        stage: "Design",
         h: "Structure first, colour later",
         p: "Low-fidelity screens tested layout and priority. The large Same as yesterday button and the katori picker were the key bets.",
         img: [["ahara-wireframe", "Home, log, portion, chat and activity"]],
       },
       {
+        stage: "Design",
         h: "Warm like a home kitchen",
         p: "Colours come from turmeric, curry leaf, masala and cream. Type is Poppins. Chiku is round and cheerful, and appears in tips, chat, notifications and the app icon.",
         img: [["ahara-system", "Design system and mascot"]],
@@ -358,6 +390,7 @@ const CASES = {
     hero: ["yatra-explore", "Explore opens on what is good nearby right now"],
     sections: [
       {
+        stage: "Discover",
         h: "One app for the whole trip",
         p: [
           "Planning a day out in India usually means a maps app, a weather app, a blog for the best season, a forum for temple dress codes and a search for the nearest petrol bunk. Each answers one question, and none of them know where you are standing.",
@@ -365,6 +398,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "The question",
         p: "How might we help someone decide where to go next, when to go and what they'll need on the way, without switching apps or languages?",
         cols: [
@@ -380,6 +414,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Design goals",
         cols: [
           ["Start from here and now", "Location, time of day and weather shape the first screen."],
@@ -389,26 +424,31 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Structure",
         p: "Features are grouped by before, during and after the trip. Five tabs hold them, with the assistant, language, account and SOS always available.",
         img: [["yatra-ia", "Information architecture"]],
       },
       {
+        stage: "Design",
         h: "Explore",
         p: "The same results work as a list, a map or a compass. Filters carry across all three.",
         img: [["yatra-views", "List, map and compass views"]],
       },
       {
+        stage: "Design",
         h: "Place detail",
         p: "A bottom sheet keeps the list behind it, so people can compare places without losing their spot. The month strip answers when to go at a glance.",
         img: [["yatra-detail", "Decide, then act, in one sheet"]],
       },
       {
+        stage: "Design",
         h: "Ask Joshi",
         p: "Joshi, the bird mascot and AI guide, opens with the place already in the question and offers starter prompts.",
         img: [["yatra-joshi", "The AI guide"]],
       },
       {
+        stage: "Design",
         h: "Route planner",
         p: "Road trippers also need to know where to eat, refuel and stop, and what the drive will cost.",
         img: [
@@ -417,6 +457,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Before and after the trip",
         p: "Seasons helps pick the month. My trip turns saved places into a plan with a packing list, and Stories turns photos into a shareable post.",
         img: [
@@ -425,6 +466,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Trust and access",
         p: "The all-India emergency number comes first, largest and in red. The plans screen says exactly what is free and what is paid.",
         img: [
@@ -433,11 +475,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Design system",
         p: "Material 3 colour roles in light and dark. Deep teal carries the brand, saffron marks Premium, and red is kept for SOS alone.",
         img: [["yatra-system", "Colour, type and components"]],
       },
       {
+        stage: "Deliver",
         h: "What held up, and what comes next",
         cols: [
           ["Sheets over pages", "Detail, Joshi and SOS open over the list, so nobody loses context."],
@@ -461,6 +505,7 @@ const CASES = {
     hero: ["ibrd", "Summary across two capital increase resolutions"],
     sections: [
       {
+        stage: "Discover",
         h: "What it does",
         p: "Capital increases are agreed by resolution, then subscribed and paid by member countries over several years. The dashboard answers three questions: how much is subscribed, how much is still open, and where each country stands.",
         list: [
@@ -470,11 +515,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Resolution view",
         p: "Key values lead, followed by the milestone timeline, then subscribed and unsubscribed shares and their dollar value. Unallocated shares close the page.",
         img: [["ibrd-resolution", "Resolution 663, general capital increase"]],
       },
       {
+        stage: "Design",
         h: "Country view",
         p: "Pick a country and resolution to see shares, US dollar payments and local currency payments side by side. Blue marks shares and orange marks payments.",
         img: [
@@ -483,6 +530,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Design choices",
         cols: [
           [
@@ -508,6 +556,7 @@ const CASES = {
     hero: ["ida", "Country, region and window views"],
     sections: [
       {
+        stage: "Discover",
         h: "What it does",
         p: "Each card shows an allocation, how much is committed and how much remains. The same card works for a window, a region or a single country, so the app stays easy to learn.",
         list: [
@@ -518,16 +567,19 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Regions and windows",
         p: "Tabs along the bottom move between summary, windows, region, country and documents. Filters stay at the top, so the context is never lost.",
         img: [["ida-regions", "Regional, memo item and window views"]],
       },
       {
+        stage: "Design",
         h: "Summary, profile and documents",
         p: "The summary gives one total for quick checks. Guidelines and allocation documents are stored in the app.",
         img: [["ida-summary", "Summary in SDR and US dollars, profile menu and documents"]],
       },
       {
+        stage: "Design",
         h: "Design choices",
         cols: [
           ["Bars, not tables", "One bar per item stays readable on a small screen."],
@@ -553,6 +605,7 @@ const CASES = {
     hero: ["clock", "On shift, on break, confirm and clocked out"],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "Most attendance systems are built for one site. They struggle when people travel between regions, work remotely or fall under different labour and break rules. The organisation in this study works across the USA, Canada, Australia, Europe and Asia.",
         list: [
@@ -564,6 +617,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Goals",
         p: "These are the targets set for the design.",
         nums: [
@@ -574,6 +628,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "What worries people",
         p: "Interview questions covered employees, managers and HR admins.",
         cols: [
@@ -586,6 +641,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -603,6 +659,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "The employee flow",
         steps: [
           "Sign in, with location and time zone detected",
@@ -612,6 +669,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Where AI helps",
         p: "Each feature removes a specific reason for errors.",
         cols: [
@@ -624,6 +682,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Design choices",
         p: "The home screen shows one main action that changes with the person's state. Clock out asks for confirmation because it can't be edited afterwards, and shows hours and overtime first.",
       },
@@ -642,10 +701,12 @@ const CASES = {
     hero: ["shop", "Home, swap comparison and customer segments"],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "The loyalty app attracts sign-ups, then engagement drops after the first purchases. People rebuy familiar items, ignore offers and don't use their points. The retailer has order history and product data, but offers stay static and generic.",
       },
       {
+        stage: "Discover",
         h: "Research",
         p: "I used desk research, two conversations with frequent loyalty app users, a sample dataset and a scan of smart carts and loyalty apps.",
         cols: [
@@ -657,6 +718,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -667,6 +729,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Where people get stuck",
         cols: [
           ["While shopping", "Too many options, and no sign of which is the best value."],
@@ -675,6 +738,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "The solution",
         steps: [
           "Choose a main goal: health, savings, treats or sustainability",
@@ -686,6 +750,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "How the AI fits in",
         p: "A router agent directs each question to catalogue, cart or chat agents, which search product text and images. A guardrail checks answers before they are shown. Customers stay in control through settings for personal recommendations and data use.",
       },
@@ -704,10 +769,12 @@ const CASES = {
     hero: ["rest", "All channels, in one order table"],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "The existing dashboard worked, but usability issues slowed people down. Labels were ambiguous, the interface was cluttered, and nothing could be customised. Finding an order was like looking for a needle in a haystack.",
       },
       {
+        stage: "Discover",
         h: "Pain points and responses",
         table: [
           ["Pain point", "Design response"],
@@ -718,6 +785,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -731,6 +799,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Usability changes",
         p: "I assessed the old screens against Fitts's Law, the Gestalt laws and Nielsen's heuristics, then changed the table and its controls.",
         cols: [
@@ -741,11 +810,13 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Columns people choose",
         p: "Managers pick the columns they need and drag them into order.",
         img: [["rest-columns", "Customise columns"]],
       },
       {
+        stage: "Design",
         h: "Sales at a glance",
         p: "The dashboard brings together sales, revenue, order trends and recent orders from each channel.",
         img: [["rest-analytics", "Revenue and order analytics"]],
@@ -766,6 +837,7 @@ const CASES = {
     hero: ["voda", "Onboarding, map and store details"],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "Finding a location is one of the top tasks on a phone. When it is difficult, people go to a competitor or call support.",
         list: [
@@ -775,6 +847,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Pain points and responses",
         table: [
           ["Pain point", "Design response"],
@@ -784,6 +857,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -794,6 +868,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "The flow",
         steps: [
           "Open the map with nearby stores marked",
@@ -805,10 +880,12 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Choosing a store and plan",
         img: [["voda-store", "Store list, product details, delivery date and plans"]],
       },
       {
+        stage: "Design",
         h: "Ordering and tracking",
         p: "Customers can call or message the store and the delivery partner from the tracking screen, or get directions by public transport.",
         img: [["voda-order", "Services, order tracking, directions and payment"]],
@@ -829,10 +906,12 @@ const CASES = {
     hero: ["robin", "Welcome, home, coin detail and portfolio"],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "New investors face complex options, little personal guidance and unclear risk. They want direction based on their goals, and a simple way to follow their money.",
       },
       {
+        stage: "Discover",
         h: "Pain points and responses",
         table: [
           ["Pain point", "Design response"],
@@ -842,6 +921,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -855,15 +935,18 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Structure",
         p: "Five tabs cover home, portfolio, rewards, market and profile. Deposits and withdrawals sit inside the portfolio, where people look for their money.",
       },
       {
+        stage: "Design",
         h: "Trading and rewards",
         p: "Amounts are entered on a large keypad with percentage shortcuts. Transactions show a plain status.",
         img: [["robin-actions", "Exchange, transactions, deposit and rewards"]],
       },
       {
+        stage: "Design",
         h: "Market and security",
         p: "Two-step verification explains why a phone number is needed before asking for it. Regulation such as KYC, AML and GDPR was considered as a constraint from the start.",
         img: [["robin-secure", "Market list and account security"]],
@@ -883,10 +966,12 @@ const CASES = {
     hero: ["vlog", "Trip planner home"],
     sections: [
       {
+        stage: "Discover",
         h: "The problem",
         p: "Arya is a solo traveller and vlogger who struggles to balance budget trip planning with the creative demands of her channel.",
       },
       {
+        stage: "Discover",
         h: "What creators struggle with",
         p: "Pain points recorded in the study, by share of respondents.",
         nums: [
@@ -902,6 +987,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Discover",
         h: "Who it is for",
         cols: [
           [
@@ -911,6 +997,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "Features",
         cols: [
           ["Flights and stays", "Budget-friendly options for each destination."],
@@ -921,6 +1008,7 @@ const CASES = {
         ],
       },
       {
+        stage: "Define",
         h: "The content flow",
         steps: [
           "Plan ideas and destination",
@@ -932,11 +1020,12 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
         h: "Wireframes",
         p: "The planner combines destinations, budget, map, content ideas and reviews on a single scrolling page.",
         img: [["vlog-wireframe", "Trip summary, travel diaries and content ideas"]],
       },
-      { h: "Onboarding and sign in", img: [["vlog-onboarding", "Welcome, sign in and verification"]] },
+      { stage: "Design", h: "Onboarding and sign in", img: [["vlog-onboarding", "Welcome, sign in and verification"]] },
     ],
   },
 };

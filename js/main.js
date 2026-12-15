@@ -73,19 +73,80 @@ function section(s) {
     body.push(
       `<div class="cols">${s.cols.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>`,
     );
+  const many = s.img && s.img.length > 1;
   const pics = s.img
-    ? `<div class="pics ${s.img.length > 1 ? "many" : ""}">${s.img.map((i) => figure(i)).join("")}</div>`
+    ? `<div class="pics ${many ? "many" : ""}">${s.img.map((i) => figure(i)).join("")}</div>${
+        many
+          ? `<div class="swipe"><span>${s.img.length} screens, swipe to see all</span><button type="button" data-slide="-1" aria-label="Previous screen">←</button><button type="button" data-slide="1" aria-label="Next screen">→</button></div>`
+          : ""
+      }`
     : "";
-  return `<section class="part"><div class="row"><h2>${s.h}</h2><div class="body">${body.join("")}</div></div>${pics}</section>`;
+  return `<section class="part" id="${s.id}" data-stage="${s.stage}"><div class="row"><div><p class="stage">${s.stage}</p><h2>${s.h}</h2></div><div class="body">${body.join("")}</div></div>${pics}</section>`;
 }
+
+// The four stages of the design process; each case study section belongs to one
+const STAGES = [
+  ["Discover", "The problem, research and the people it is for"],
+  ["Define", "Goals, principles, structure and flows"],
+  ["Design", "Wireframes, screens, features and the design system"],
+  ["Deliver", "Testing, results and what comes next"],
+];
 function casePage(id) {
   const c = CASES[id];
   const next = ORDER[(ORDER.indexOf(id) + 1) % ORDER.length];
+  // Show sections in process order: Discover, Define, Design, Deliver
+  const rank = (s) => STAGES.findIndex(([n]) => n === s.stage);
+  const sections = c.sections.map((s, i) => ({ ...s, id: `${id}-${i + 1}` }));
+  sections.sort((a, b) => rank(a) - rank(b));
+  const groups = STAGES.map(([name, text]) => ({
+    name,
+    text,
+    items: sections.filter((s) => s.stage === name),
+  })).filter((g) => g.items.length);
+  const go = (s) => `<a href="#${id}" data-go="${s.id}">${s.h}</a>`;
+  const toc = `<nav class="toc" aria-label="Design process">${groups
+    .map(
+      (g) =>
+        `<div><a class="toc-stage" href="#${id}" data-go="${g.items[0].id}" data-stage="${g.name}">${g.name}</a><ul>${g.items.map((s) => `<li>${go(s)}</li>`).join("")}</ul></div>`,
+    )
+    .join("")}</nav>`;
+  const process = `<section class="process"><h2>Design process</h2><ol>${groups
+    .map(
+      (g) =>
+        `<li><h3>${g.name}</h3><p>${g.text}</p><ul>${g.items.map((s) => `<li>${go(s)}</li>`).join("")}</ul></li>`,
+    )
+    .join("")}</ol></section>`;
   return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a><h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}${c.live ? `<div class="btns"><a href="${c.live[0]}">${c.live[1]}</a></div>` : ""}
     <dl class="meta">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div></div>
     <div class="case-hero"><div class="w">${figure(c.hero, true)}</div></div>
-    <div class="w">${c.nums ? nums(c.nums) : ""}${c.sections.map(section).join("")}</div>
+    <div class="w case-body">${toc}<div class="case-main">${c.nums ? nums(c.nums) : ""}${process}${sections.map(section).join("")}</div></div>
     <a class="next" href="#${next}"><span class="w"><span>Next case study</span><b>${CASES[next].name}</b></span></a>`;
+}
+
+// Highlight the current stage and section in the process navigation while reading
+let spy = null;
+function watch() {
+  if (spy) spy.disconnect();
+  const links = [...document.querySelectorAll(".toc [data-go]")];
+  spy = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        const sec = e.target;
+        for (const a of links) {
+          const on = a.dataset.go === sec.id || a.dataset.stage === sec.dataset.stage;
+          if (on) a.setAttribute("aria-current", "true");
+          else a.removeAttribute("aria-current");
+        }
+        const chip = document.querySelector(`.toc-stage[data-stage="${sec.dataset.stage}"]`);
+        const bar = chip && chip.closest(".toc");
+        if (bar && bar.scrollWidth > bar.clientWidth)
+          bar.scrollTo({ left: chip.parentElement.offsetLeft - 16, behavior: "smooth" });
+      }
+    },
+    { rootMargin: "-35% 0px -60% 0px" },
+  );
+  document.querySelectorAll("#case .part").forEach((s) => spy.observe(s));
 }
 
 // The address hash decides what is shown: #nest opens a case study, #work or #contact opens the home page
@@ -100,7 +161,9 @@ function route() {
     document.title = `${CASES[id].name} | Manoj Kandan Mohan`;
     window.scrollTo({ top: 0, behavior: "instant" });
     $("case").querySelector("h1").focus({ preventScroll: true });
+    watch();
   } else {
+    if (spy) spy.disconnect();
     document.title = "Manoj Kandan Mohan";
     $("case").innerHTML = "";
     const target = id && $(id);
@@ -114,6 +177,20 @@ route();
 
 // Enlarge a screenshot
 document.addEventListener("click", (e) => {
+  // Process links jump to a section without changing the address
+  const go = e.target.closest("[data-go]");
+  if (go) {
+    e.preventDefault();
+    $(go.dataset.go).scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+  // Phone galleries: previous and next screen
+  const slide = e.target.closest("[data-slide]");
+  if (slide) {
+    const row = slide.parentElement.previousElementSibling;
+    row.scrollBy({ left: Number(slide.dataset.slide) * row.clientWidth * 0.86, behavior: "smooth" });
+    return;
+  }
   const b = e.target.closest("[data-zoom]");
   if (b) {
     const im = b.querySelector("img");
