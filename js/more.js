@@ -31,7 +31,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "One set of filters for every view",
-    "p": "Years and countries sit above the data as chips. A Refine By panel on the right adds replenishment, region and country classification, so a reader can narrow the numbers without leaving the report.",
+    "p": [
+     "Years and countries sit above the data as chips. A Refine By panel on the right adds replenishment, region and country classification, so a reader can narrow the numbers without leaving the report.",
+     "Three tabs switch between total commitments, commitments by lending instrument and top borrowers. The Refine By panel covers replenishment, region, country classification, lending instrument and credits or grants, and one button clears every filter."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/a596d4174265885.649eec9c0b100.png",
@@ -107,7 +110,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Dense tables, kept readable",
-    "p": "Each step opens with a one-row summary. The full schedule sits below it, with the total highlighted at the foot of the table.",
+    "p": [
+     "Each step opens with a one-row summary. The full schedule sits below it, with the total highlighted at the foot of the table.",
+     "The three steps are payment schedule, legal agreement and receipt. The redenomination factor, for example EUR to USD at 1.345, stays at the top of every step, and each step can be saved as a draft."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/1c1888174266323.649eee45bb5b5.png",
@@ -126,7 +132,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Review before submitting",
-    "p": "The last step brings the results together. A draft can be saved, and a message confirms the submission.",
+    "p": [
+     "The last step brings the results together. A draft can be saved, and a message confirms the submission.",
+     "The last step ends in Submit for Approval, and the confirmation appears over the list of finance records waiting for redenomination."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/105003174266323.649eee45aeab1.png",
@@ -173,7 +182,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Set up the reallocation",
-    "p": "The flow starts with basic information, then asks for source and target allocations. A side list shows which part is done.",
+    "p": [
+     "The flow starts with basic information, then asks for source and target allocations. A side list shows which part is done.",
+     "The steps are reallocation data, comments and attachments, and review. Basic information sets the replenishment, the window and whether funds move within a region or across regions, and amounts in SDR are entered through a dialog."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/8f5f60174266571.649eef566659b.png",
@@ -198,7 +210,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Source and target, side by side",
-    "p": "The review step places what leaves next to what arrives, with a colour for each country, so the two sides can be compared before saving.",
+    "p": [
+     "The review step places what leaves next to what arrives, with a colour for each country, so the two sides can be compared before saving.",
+     "A list of reallocations shows each transaction's description, replenishment, author and date."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/e2858d174266571.649eef567323d.png",
@@ -251,7 +266,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Short, grouped forms",
-    "p": "Fields are grouped under clear headings, and a signature can be uploaded and previewed in the same place.",
+    "p": [
+     "Fields are grouped under clear headings, and a signature can be uploaded and previewed in the same place.",
+     "A directory groups the finance applications, from cancellations and commitments to allocations and the invoice application. Signatory records hold the UPI number, name, title, department and phone, with an active or inactive status. Address records cover the salutation, mailing address and contacts."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/691ff4174270111.649efc59ee414.png",
@@ -276,7 +294,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Finding a record",
-    "p": "Invoice correspondence is listed by country, with tabs for each type of record.",
+    "p": [
+     "Invoice correspondence is listed by country, with tabs for each type of record.",
+     "Correspondence settings choose how documents are sent: letter, fax or email. A comparison view puts the current correspondent details beside the new ones before saving."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/9509ad174270111.649efc59e13ca.png",
@@ -323,7 +344,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Change the breakdown, keep the chart",
-    "p": "A menu in the chart title switches the breakdown. Years and categories are chips above the plot, so readers can see what is included.",
+    "p": [
+     "A menu in the chart title switches the breakdown. Years and categories are chips above the plot, so readers can see what is included.",
+     "The breakdowns include sector, IDA windows, lending terms and lending instruments. Filters cover region, fragility status, small states and eligibility, a toggle switches between replenishment and fiscal year, and a slider sets the years. Hovering a point shows that year's values."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/a30650174269505.649efa341cfb6.jpg",
@@ -392,7 +416,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "One idea per step",
-    "p": "Each step has a short sentence and a single chart type that suits it: bars for amounts, stacks for shares, lines for change over time. Orange and navy carry the same meaning across the set.",
+    "p": [
+     "Each step has a short sentence and a single chart type that suits it: bars for amounts, stacks for shares, lines for change over time. Orange and navy carry the same meaning across the set.",
+     "The bar moves through the World Bank and IDA, IDA financing by replenishment, donor contributions and the private sector, and IDA financing by region. Each step opens with one sentence that states what its chart shows."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/90c568174265615.649eeb8d6813e.png",
@@ -417,7 +444,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Reading the detail",
-    "p": "Later steps combine charts and show exact values on hover.",
+    "p": [
+     "Later steps combine charts and show exact values on hover.",
+     "Later steps cover IDA in fragile and small states, the COVID-19 response and IDA's capacity to disburse."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/2d5847174265615.649eeb8d63ca2.png",
@@ -474,7 +504,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Status at a glance",
-    "p": "The summary lists every country with the stage its note has reached. Colour-coded labels and region chips make the outstanding ones easy to find.",
+    "p": [
+     "The summary lists every country with the stage its note has reached. Colour-coded labels and region chips make the outstanding ones easy to find.",
+     "Statuses run from not yet started through draft, in review and submitted for approval to approved."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/9b0362174264941.649ee913ded84.png",
@@ -487,7 +520,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "A long form in sections",
-    "p": "Key data stays at the top while tabs split the note into parts. Supporting files are uploaded in the same form.",
+    "p": [
+     "Key data stays at the top while tabs split the note into parts. Supporting files are uploaded in the same form.",
+     "The tabs follow the note's review: basic information, review comments and response, decision note, revised note, co-chair concurrence and final approval. Key data such as lending group, risk of external debt and fragility status sits above the tabs, and the note can be downloaded."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/9b9ace174264941.649ee913e2a86.png",
@@ -552,7 +588,10 @@ const MORE = {
    {
     "stage": "Design",
     "h": "Switch the view, keep your place",
-    "p": "Buttons above the chart change the grouping, and a slider below sets the years. Filters open in a side panel so the chart stays visible.",
+    "p": [
+     "Buttons above the chart change the grouping, and a slider below sets the years. Filters open in a side panel so the chart stays visible.",
+     "The report is part of an IDA18 retrospective. Commitments can be grouped by window, lending terms, lending instruments or sector, for a country or a country group, and the year slider runs from 2006 to 2020. The same data switches from an area chart to bars, and the report can be saved as a PDF."
+    ],
     "img": [
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/713081176359329.64c349117a0aa.png",
@@ -874,7 +913,8 @@ const MORE = {
       483,
       975
      ]
-    ]
+    ],
+    "p": "Three short how-to screens explain the service before sign-up: request a pick-up, leave the cleaning, washing and pressing to the team, and hand over clothes at the door. Each screen can be skipped."
    },
    {
     "stage": "Design",
@@ -1064,7 +1104,8 @@ const MORE = {
       375,
       812
      ]
-    ]
+    ],
+    "p": "The home screen greets the user with today's activity, heart rate, tomorrow's target and daily routine programmes, with filters for strength, yoga and cycling. Further screens track progress against a daily target, plan meals, list upcoming workouts by body area and chart the week's running and swimming."
    }
   ]
  },
@@ -1567,7 +1608,8 @@ const MORE = {
       320,
       2400
      ]
-    ]
+    ],
+    "p": "On a tablet, the home page keeps the banner and turns the topic cards into a two-column grid. On a phone, everything stacks into one column: competitor logos, news, the data table and the world map."
    }
   ]
  },
@@ -1713,7 +1755,8 @@ const MORE = {
       471,
       895
      ]
-    ]
+    ],
+    "p": "The customer taps the microphone and says what is wrong. If the request is unclear, the app asks which device they mean, as a list or as icons. A personal screen shows that the connection is being checked, then gives the result: the internet works but is slow, with a choice to run more tests or stop. A final screen confirms the problem is solved."
    }
   ]
  },
@@ -1844,7 +1887,8 @@ const MORE = {
       1200,
       2942
      ]
-    ]
+    ],
+    "p": "The final screens use a dark blue theme. After onboarding, employees pick a service such as nearby restaurants, the recipe menu, dining or table booking, or ordering for a guest. They can find restaurants in their food court on a map with ratings and opening times, browse dishes with prices, and check restaurant details, reviews and an order summary with payment options."
    }
   ]
  },
@@ -1929,7 +1973,8 @@ const MORE = {
       1124,
       633
      ]
-    ]
+    ],
+    "p": "Paper sketches laid out the project dashboard and the contractor tables before any screen was drawn."
    },
    {
     "stage": "Design",
@@ -1959,7 +2004,8 @@ const MORE = {
       1200,
       1128
      ]
-    ]
+    ],
+    "p": "The finished tool opens on a portfolio of client companies and recent projects. A project manager dashboard shows each team member and their workload, a status table tracks phases, hours and assignments, charts summarise project and contractor performance, and a contractor profile gathers skills, certifications and ratings."
    }
   ]
  },
@@ -2052,7 +2098,8 @@ const MORE = {
       1200,
       836
      ]
-    ]
+    ],
+    "p": "A manager's profile adds a chart of the team's strength on selected skills, and a card for each team with its lead, members and progress. Donut scores, status badges and an Add Skills dialog are shared across the views."
    }
   ]
  },
@@ -2174,7 +2221,8 @@ const MORE = {
       1080,
       855
      ]
-    ]
+    ],
+    "p": "A greyscale wireframe settled the layout first: a profile panel on the left, appraiser and reviewer cards, a featured banner, then the organisation chart, documents, monthly reports and leave. The colour version keeps the same grid and gives each widget its own colour."
    },
    {
     "stage": "Design",
@@ -2192,7 +2240,8 @@ const MORE = {
       1200,
       1232
      ]
-    ]
+    ],
+    "p": "A light version moves the menu to the top and shows the same widgets as cards: documents, employee reports, timesheet against biometric records, leave and newsletters. A second option opens on a grid of services, from attendance and payroll to training, beside upcoming birthdays, new joiners and holidays."
    }
   ]
  },
@@ -2238,7 +2287,8 @@ const MORE = {
       1200,
       948
      ]
-    ]
+    ],
+    "p": "The admin view starts from the same wireframe and colour layout as the employee dashboard, so both audiences learn one structure."
    },
    {
     "stage": "Design",
@@ -2256,7 +2306,8 @@ const MORE = {
       1200,
       1232
      ]
-    ]
+    ],
+    "p": "A light version lists admin engagements and events. The admin services menu brings together tools such as creating a new service, the organisation chart, documents, attendance, payroll, performance, benefits and asset management, with recent activity, birthdays, new employees and holidays beside it."
    }
   ]
  },
@@ -2350,7 +2401,8 @@ const MORE = {
       1068,
       632
      ]
-    ]
+    ],
+    "p": "The same visual language carries into the portal: a landing page with a lime accent and an Our Services section, and a product catalogue table in dark mode."
    }
   ]
  },
@@ -2412,7 +2464,8 @@ const MORE = {
       1099,
       632
      ]
-    ]
+    ],
+    "p": "The selected sign-in and sign-up designs: a split layout with the brain illustration beside a short form, a card over a blue background, and full-screen versions in purple, network and circuit styles. Each sign-up form lists the password rules under the field."
    },
    {
     "stage": "Design",
@@ -2430,7 +2483,8 @@ const MORE = {
       1068,
       632
      ]
-    ]
+    ],
+    "p": "Inside the portal, a landing page introduces the services, and a product catalogue table uses a dark theme with filter, edit and delete actions above it."
    }
   ]
  },
@@ -2522,7 +2576,8 @@ const MORE = {
       960,
       672
      ]
-    ]
+    ],
+    "p": "Annotated wireframes for a digital insurance agency: a menu of services such as renewals, quotes and payments, and a dashboard with performance figures, alerts for expiring policies, campaigns and charts for new business and renewals. Callouts note what happens on each click."
    },
    {
     "stage": "Design",
@@ -2571,7 +2626,8 @@ const MORE = {
       1200,
       878
      ]
-    ]
+    ],
+    "p": "Wireframes for the BASF portal's administration: a contact list with create, edit and delete actions, and a dialog for entering competitor information with a text editor and banner and logo uploads."
    },
    {
     "stage": "Design",
@@ -2589,7 +2645,8 @@ const MORE = {
       960,
       541
      ]
-    ]
+    ],
+    "p": "A shipment tracking table lists each shipment with its status, dates and containers, with an actions menu on every row. For VIMS, the wireframe sets out the left navigation and the system administration menu."
    }
   ]
  },
@@ -2675,7 +2732,8 @@ const MORE = {
       1124,
       631
      ]
-    ]
+    ],
+    "p": "Each method comes with a template: a problem log table, a workshop board for reframing the problem, a problem interview script and summary sheet, and a 5 whys diagram that works down to the root cause."
    }
   ]
  },
@@ -2737,7 +2795,8 @@ const MORE = {
       600,
       1800
      ]
-    ]
+    ],
+    "p": "Onboarding screens introduce the app and the terms before shopping starts. The explore screen shows new and popular items in a grid, and a product page carries the price, rating, description, reviews, warranty and similar products."
    },
    {
     "stage": "Design",
@@ -2767,7 +2826,8 @@ const MORE = {
       596,
       1069
      ]
-    ]
+    ],
+    "p": "The cart lists each item with size, quantity and price, plus promo code and gift card options. Checkout reviews the items, shipping options and payment, a form takes card details, and a confirmation screen sums up the order and delivery, with buttons to track it or keep shopping."
    }
   ]
  },
@@ -2841,7 +2901,8 @@ const MORE = {
       360,
       640
      ]
-    ]
+    ],
+    "p": "The screens follow Android's own patterns: a notification shade with quick settings for Wi-Fi, Bluetooth, flashlight and do not disturb, a settings list grouped into wireless and device, a version with suggestions at the top, a lock screen with notifications, and a profile menu for cart, orders, wishlist and payment."
    },
    {
     "stage": "Design",
@@ -2853,7 +2914,8 @@ const MORE = {
       958,
       1815
      ]
-    ]
+    ],
+    "p": "A dashboard collects analytics components on one page: a world map of visitors by country, server performance gauges, maintenance downtime bars, a server report and a trend chart."
    }
   ]
  },
@@ -2921,7 +2983,8 @@ const MORE = {
       302,
       482
      ]
-    ]
+    ],
+    "p": "On desktop, the home page has a menu for about, gurus, shop, events and the visitor's account, a festival banner and three featured items. On a tablet the menu moves under a red header. On a phone the items stack into one column, followed by services, a video, a quotation from the Bhagavad Gita and a map to the temple."
    }
   ]
  },
@@ -2971,7 +3034,8 @@ const MORE = {
       1200,
       1306
      ]
-    ]
+    ],
+    "p": "The landing page uses a full-width model photograph with links to new arrivals, the store locator and top categories, and a variant adds a sign-in form beside a product promotion. The listing page puts filters on the left of a product grid."
    },
    {
     "stage": "Design",
@@ -2989,7 +3053,8 @@ const MORE = {
       1200,
       1540
      ]
-    ]
+    ],
+    "p": "Checkout places the shipping and payment form beside an order summary and a help box. The second sample is a travel site home page with a destination banner, deals and featured offers."
    }
   ]
  },
@@ -3045,7 +3110,8 @@ const MORE = {
       375,
       995
      ]
-    ]
+    ],
+    "p": "A splash screen introduces RateCity, a one-stop shop for car loans. The user unlocks the app with a four-digit PIN. The home screen leads with the starting car loan rate, then car loan features, the user's loan account and a table of lenders with their rates."
    },
    {
     "stage": "Design",
@@ -3057,7 +3123,8 @@ const MORE = {
       712,
       6868
      ]
-    ]
+    ],
+    "p": "A full-length page design shows how the content continues below the first screen."
    }
   ]
  },
@@ -3203,7 +3270,8 @@ const MORE = {
       1200,
       776
      ]
-    ]
+    ],
+    "p": "Residential exteriors rendered in daylight: apartment blocks, a twin villa and a row of houses from two angles, set in streets with cars, people and planting so the scale reads at once."
    },
    {
     "stage": "Design",
@@ -3217,13 +3285,13 @@ const MORE = {
      ],
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/0948e762727355.5a996d7c6b1fc.jpg",
-      "Interior floor layout",
+      "Cutaway floor plan with parking",
       1200,
       962
      ],
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/933a0762727355.5a996d7c6efc9.jpg",
-      "Living room",
+      "Study",
       1200,
       770
      ],
@@ -3233,7 +3301,8 @@ const MORE = {
       1200,
       900
      ]
-    ]
+    ],
+    "p": "Public and interior work: a contemporary glass gateway building, a cutaway floor plan that shows rooms and parking together, a study, and an evening view of a lit approach road."
    }
   ]
  },
@@ -3281,17 +3350,18 @@ const MORE = {
      ],
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/d0d98462747339.5a9a113191b70.jpg",
-      "Lounge",
+      "Salon",
       800,
       600
      ],
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/7b332362747339.5a9a11318dcfb.jpg",
-      "Lobby",
+      "Supermarket aisle for chilled and frozen food",
       960,
       704
      ]
-    ]
+    ],
+    "p": "Commercial interiors: a reception with a curved desk and lit ceiling, a cosmetics and pharmacy store with its counter and shelving, a salon, and a supermarket aisle for chilled and frozen food."
    },
    {
     "stage": "Design",
@@ -3311,7 +3381,7 @@ const MORE = {
      ],
      [
       "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/28cd1b62747339.5a9a11318ef01.jpg",
-      "Living room with feature wall",
+      "Spa with pedicure chairs",
       800,
       600
      ],
@@ -3327,7 +3397,8 @@ const MORE = {
       823,
       960
      ]
-    ]
+    ],
+    "p": "Homes and smaller spaces: a dining area, living rooms with feature walls, a bathroom and a spa with pedicure chairs, plus an apartment tower exterior."
    }
   ]
  },
@@ -3385,7 +3456,8 @@ const MORE = {
       800,
       600
      ]
-    ]
+    ],
+    "p": "Animals and characters, modelled and textured: a shark in an underwater scene, an ant on a leaf, an elephant shown rendered and as a wireframe in Maya, and a stylised character head."
    },
    {
     "stage": "Design",
@@ -3409,7 +3481,8 @@ const MORE = {
       640,
       480
      ]
-    ]
+    ],
+    "p": "Product and still-life studies that focus on material and light: a mobile phone, a plate of cut apples and a string of reflective beads."
    },
    {
     "stage": "Design",
@@ -3439,7 +3512,8 @@ const MORE = {
       1200,
       880
      ]
-    ]
+    ],
+    "p": "Architectural scenes: a house and a villa, a building set among gardens and roads, and a lit interior with a reflective floor."
    }
   ]
  }
