@@ -44,6 +44,7 @@
             <div class="top">
               <h1>I design AI and enterprise software that gets work finished</h1>
               <div>
+                <p class="rot">Focused on <span id="rot">AI assistants</span></p>
                 <p>
                   Lead UX and product designer in Bangalore with 10+ years in enterprise platforms,
                   conversational AI and data dashboards. Open to full-time roles.
@@ -64,6 +65,17 @@
               </button>
               <figcaption>Nest, an AI-powered employee workspace</figcaption>
             </figure>
+          </div>
+        </section>
+
+        <section class="stats-band" aria-label="At a glance">
+          <div class="w">
+            <ul class="stats">
+              <li><b>10+</b><span>years designing and building software</span></li>
+              <li><b id="st-projects">51</b><span>projects in this portfolio</span></li>
+              <li><b id="st-full">16</b><span>case studies that show the full process</span></li>
+              <li><b>8</b><span>companies, from Infosys to Skillsoft</span></li>
+            </ul>
           </div>
         </section>
 
@@ -223,10 +235,44 @@
           </div>
         </section>
 
+        <section class="band way" id="process">
+          <div class="w">
+            <h2>How I work</h2>
+            <p class="lead mute">Every project moves through the same four stages. Each one links to a case study where you can see it in practice.</p>
+            <ol class="steps4">
+              <li>
+                <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+                <h3>Discover</h3>
+                <p>Interviews, shadowing, surveys and analytics to find the real problem and the people who have it.</p>
+                <a class="go" href="#nest">See it in Nest: 25 user interviews</a>
+              </li>
+              <li>
+                <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>
+                <h3>Define</h3>
+                <p>Personas, principles, task flows and information architecture that decide what to build first.</p>
+                <a class="go" href="#ahara">See it in Ahara: problem and principles</a>
+              </li>
+              <li>
+                <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span>
+                <h3>Design</h3>
+                <p>Wireframes first, then high-fidelity screens and a shared design system.</p>
+                <a class="go" href="#verano">See it in Verano: before and after</a>
+              </li>
+              <li>
+                <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg></span>
+                <h3>Deliver</h3>
+                <p>Usability testing, developer handoff and design QA, then checking what changed.</p>
+                <a class="go" href="#nest">See it in Nest: 96% task success</a>
+              </li>
+            </ol>
+          </div>
+        </section>
+
         <section class="band" id="work">
           <div class="w">
             <h2>Explore the work</h2>
             <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+            <p class="count" id="count"></p>
             <div id="list" aria-live="polite"></div>
           </div>
         </section>
@@ -419,10 +465,14 @@
     <button id="totop" type="button" aria-label="Back to top">↑</button>
     <div id="toast" role="status" aria-live="polite"></div>
     <footer>
-      <div class="w">© 2026 Manoj Kandan Mohan. Product names and logos belong to their owners.</div>
+      <div class="w foot">
+        <span>© 2026 Manoj Kandan Mohan. Product names and logos belong to their owners.</span>
+        <button type="button" id="fly-toggle" aria-pressed="true">Flying guide: on</button>
+      </div>
     </footer>
     <script src="js/cases.js"></script>
     <script src="js/more.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/fly.js"></script>
   </body>
 </html>

@@ -34,6 +34,7 @@ const CASES = {
           ["Managers", "Approval delays, no team visibility, manual reporting and hard-to-track workload."],
           ["Leadership", "No workforce analytics, late insights and several reporting tools."],
         ],
+        img: [["nest-fig-hero", "The platform at a glance: services, assistant, employee and manager dashboards, key workflows and impact"]],
       },
       {
         stage: "Define",
@@ -48,6 +49,7 @@ const CASES = {
           ["Approval delay", "3 days", "Same day"],
           ["Support tickets", "High", "40% lower"],
         ],
+        img: [["nest-fig-goal", "Business goals: one experience across seven service areas, what to reduce and what to increase"]],
       },
       {
         stage: "Discover",
@@ -60,6 +62,10 @@ const CASES = {
           ],
           ["Managers", "Spend too long approving requests and need quick summaries."],
           ["Leadership", "Need real-time insights, workforce trends and compliance reports."],
+        ],
+        img: [
+          ["nest-fig-finding", "Key research findings for employees, managers and leadership"],
+          ["nest-fig-empathy", "Empathy map: what users think, feel, say and do"],
         ],
       },
       {
@@ -79,6 +85,13 @@ const CASES = {
             "Looks after engagement, compliance and reports. Held back by scattered data and manual reporting.",
           ],
         ],
+        img: [["nest-fig-persona", "The three personas, with goals and pain points"]],
+      },
+      {
+        stage: "Define",
+        h: "Journey: before and after",
+        p: "Today a request takes seven steps across separate portals, with repeated details and no view of status. In the future journey the employee opens the AI workspace, types the request, checks the form the AI fills in, submits and tracks it: six steps, one login.",
+        img: [["nest-fig-journey", "Current and future journey, with pain points and benefits"]],
       },
       {
         stage: "Define",

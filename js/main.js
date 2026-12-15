@@ -70,17 +70,26 @@ const live = (c) => (c.live ? `<a class="go" href="${c.live[0]}">${c.live[1]}</a
 const note = (c) => (c.note ? `<em>${c.note}</em>` : "");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 // Animate a DOM change with the View Transitions API where the browser has it
-function vt(update) {
+function vt(update, circle = false) {
   if (!document.startViewTransition || reduce.matches) {
     update();
     return null;
   }
+  const html = document.documentElement;
+  html.classList.toggle("vt-circle", circle);
   const t = document.startViewTransition(update);
   // A skipped transition (for example, the tab was hidden) still applies the change
   t.ready.catch(() => {});
-  t.finished.catch(() => {});
+  t.finished.catch(() => {}).finally(() => html.classList.remove("vt-circle"));
   return t;
 }
+// The circular reveal starts where the visitor last clicked, or from the centre after a key press
+const origin = (x, y) => {
+  document.documentElement.style.setProperty("--vx", `${x}px`);
+  document.documentElement.style.setProperty("--vy", `${y}px`);
+};
+addEventListener("pointerdown", (e) => origin(e.clientX, e.clientY), { passive: true });
+addEventListener("keydown", (e) => e.key === "Enter" && origin(innerWidth / 2, innerHeight / 2));
 
 // Home page cards, grouped, or flat when a filter is on
 let filter = "all";
@@ -105,6 +114,11 @@ function renderList() {
       : `<div class="grid flat">${ORDER.filter((id) => TAGS[id].includes(filter))
           .map((id) => card(id, false))
           .join("")}</div>`;
+  const shown = $("list").querySelectorAll(".card").length;
+  $("count").textContent =
+    filter === "all"
+      ? `${shown} more projects below, with Nest and Verano featured above. ${ORDER.length} in total.`
+      : `${shown} of ${ORDER.length} projects`;
   reveal($("list"));
 }
 
@@ -241,14 +255,14 @@ function watch() {
 
 // Scroll reveal: blocks fade up as they enter the screen; key numbers count up
 const REVEAL =
-  ".row, .pics, .card, .nums li, .process li, .ask li, .jobs li, .sk > div, .path > div, .pair figure, .two, .con > *, .sub, .meta > div, .case-hero figure, .ver > .w > .shot, #work h2, #experience h2, .filters";
+  ".row, .pics, .card, .nums li, .process li, .ask li, .jobs li, .sk > div, .path > div, .pair figure, .two, .con > *, .sub, .meta > div, .case-hero figure, .ver > .w > .shot, #work h2, #experience h2, .filters, .stats li, .steps4, .steps4 > li, .way h2";
 const seen = new IntersectionObserver(
   (entries) => {
     for (const e of entries) {
       if (!e.isIntersecting) continue;
       e.target.classList.add("in");
       seen.unobserve(e.target);
-      const b = e.target.matches(".nums li") && e.target.querySelector("b");
+      const b = e.target.matches(".nums li, .stats li") && e.target.querySelector("b");
       if (b) count(b);
     }
   },
@@ -331,7 +345,7 @@ function route() {
     render(id, isCase);
     const hero = from && $("case").querySelector(".case-hero img");
     if (hero) hero.style.viewTransitionName = "hero";
-  });
+  }, true);
   if (t)
     t.finished.catch(() => {}).finally(() => {
       const hero = $("case").querySelector(".case-hero img");
@@ -550,10 +564,12 @@ function themeIcon() {
 }
 $("theme-btn").addEventListener("click", () => {
   const next = dark() ? "light" : "dark";
+  const r = $("theme-btn").getBoundingClientRect();
+  origin(r.left + r.width / 2, r.top + r.height / 2);
   vt(() => {
     root.dataset.theme = next;
     themeIcon();
-  });
+  }, true);
   try {
     localStorage.setItem("theme", next);
   } catch (e) {}
@@ -565,6 +581,13 @@ function onScroll() {
   $("progress").style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
   document.querySelector("header").classList.toggle("up", scrollY > 8);
   $("totop").classList.toggle("show", scrollY > 900);
+  if (!$("home").hidden) {
+    document.querySelector(".hero").style.setProperty("--hp", Math.min(1, scrollY / 700).toFixed(3));
+    const jobs = document.querySelector(".jobs");
+    const r = jobs.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, (innerHeight * 0.65 - r.top) / r.height));
+    jobs.style.setProperty("--p", p.toFixed(3));
+  }
 }
 addEventListener("scroll", onScroll, { passive: true });
 $("totop").addEventListener("click", () => {
@@ -674,6 +697,53 @@ document.addEventListener("click", (e) => {
   const b = t.closest("[data-zoom]");
   if (b) zoomOpen(b);
 });
+
+// At-a-glance numbers come from the project data, so they stay true as projects change
+$("st-projects").textContent = ORDER.length;
+$("st-full").textContent = ORDER.filter((id) => new Set(CASES[id].sections.map((s) => s.stage)).size >= 3).length;
+
+// The focus line under the hero headline cycles through specialities
+const FOCUS = ["AI assistants", "enterprise workflows", "data dashboards", "design systems", "mobile apps"];
+if (!reduce.matches) {
+  let f = 0;
+  setInterval(() => {
+    if (document.hidden || $("home").hidden) return;
+    f = (f + 1) % FOCUS.length;
+    const span = $("rot");
+    span.classList.remove("swap");
+    void span.offsetWidth;
+    span.textContent = FOCUS[f];
+    span.classList.add("swap");
+  }, 2600);
+}
+
+// Project cards tilt toward the pointer and catch the light (mouse and trackpad only)
+if (matchMedia("(pointer: fine)").matches && !reduce.matches) {
+  let tilted = null;
+  const untilt = () => {
+    if (!tilted) return;
+    tilted.style.removeProperty("--rx");
+    tilted.style.removeProperty("--ry");
+    tilted = null;
+  };
+  addEventListener(
+    "pointermove",
+    (e) => {
+      const shot = e.target.closest?.(".card .shot");
+      if (shot !== tilted) untilt();
+      if (!shot) return;
+      tilted = shot;
+      const r = shot.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width;
+      const py = (e.clientY - r.top) / r.height;
+      shot.style.setProperty("--rx", `${((0.5 - py) * 9).toFixed(2)}deg`);
+      shot.style.setProperty("--ry", `${((px - 0.5) * 11).toFixed(2)}deg`);
+      shot.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+      shot.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+    },
+    { passive: true },
+  );
+}
 
 renderFilters();
 renderList();
