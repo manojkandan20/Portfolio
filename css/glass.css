@@ -1,0 +1,284 @@
+/* Royal glass: frosted panels over a soft navy and gold ambient light. Loaded after royal.css. */
+:root {
+  --glass: light-dark(rgb(255 255 255 / 0.58), rgb(24 32 66 / 0.5));
+  --glass-strong: light-dark(rgb(255 255 255 / 0.78), rgb(18 25 54 / 0.78));
+  --glass-edge: light-dark(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.1));
+  --glass-line: light-dark(rgb(20 23 42 / 0.08), rgb(255 255 255 / 0.06));
+  --glass-shadow:
+    inset 0 1px 0 light-dark(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.08)),
+    0 1px 2px rgb(12 26 70 / 0.06),
+    0 24px 60px -36px rgb(12 26 70 / 0.5);
+  --glass-blur: blur(18px) saturate(160%);
+  --navy-glass: rgb(255 255 255 / 0.07);
+  --navy-edge: rgb(255 255 255 / 0.16);
+}
+
+/* Ambient light behind everything, so the glass has something to frost */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10vmax;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(38vmax 38vmax at 92% 8%, light-dark(rgb(217 181 91 / 0.22), rgb(217 181 91 / 0.14)), transparent 70%),
+    radial-gradient(46vmax 46vmax at 4% 42%, light-dark(rgb(30 58 138 / 0.16), rgb(60 90 200 / 0.22)), transparent 70%),
+    radial-gradient(40vmax 40vmax at 78% 96%, light-dark(rgb(184 137 45 / 0.14), rgb(120 90 200 / 0.14)), transparent 70%),
+    var(--bg);
+  animation: drift 40s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  to {
+    transform: translate3d(2vmax, -2vmax, 0) scale(1.04);
+  }
+}
+/* Fine grain for a printed, premium finish */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+body {
+  background: transparent;
+}
+html {
+  background: var(--bg);
+}
+.ver,
+.pn,
+.next {
+  background: transparent;
+}
+
+/* Shared glass surface */
+.card,
+.an,
+.set,
+.stats li,
+.steps4 li,
+.filters button,
+.next,
+.con li > a,
+.con li > button,
+.toc,
+.process li,
+.tags span {
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+}
+.tags span {
+  box-shadow: none;
+}
+.card {
+  padding: 14px 14px 22px;
+  border-radius: 24px;
+}
+.card:hover {
+  background: var(--glass-strong);
+  border-color: rgb(217 181 91 / 0.7);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    0 0 0 1px rgb(217 181 91 / 0.25),
+    0 34px 70px -38px rgb(12 26 70 / 0.6);
+}
+.card .shot {
+  border-radius: 16px;
+}
+.stats li,
+.steps4 li,
+.process li {
+  padding: 22px 22px 24px;
+  border-radius: 22px;
+  border-top: 1px solid var(--glass-edge);
+}
+.steps4 {
+  gap: 18px;
+}
+.an,
+.set {
+  border-radius: 24px;
+}
+.set {
+  border-left: 1px solid var(--glass-edge);
+  box-shadow:
+    inset 4px 0 0 #d9b55b,
+    var(--glass-shadow);
+}
+.filters button {
+  box-shadow: inset 0 1px 0 var(--glass-edge);
+}
+.filters button[aria-pressed="true"] {
+  background: rgb(12 26 70 / 0.92);
+  border-color: rgb(217 181 91 / 0.6);
+}
+.next {
+  border-radius: 0;
+  border-inline: 0;
+}
+.con li > a,
+.con li > button {
+  border-radius: 18px;
+}
+.toc {
+  padding: 18px 16px;
+  border-radius: 22px;
+}
+
+/* Glass on navy: hero screenshot frame, experience band, case study tops */
+.hero figure .shot {
+  padding: 10px;
+  border-radius: 24px;
+  background: var(--navy-glass);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--navy-edge);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.25),
+    0 40px 90px -40px rgb(5 10 35 / 0.8);
+}
+.hero figure .shot img {
+  border-radius: 16px;
+}
+.exp {
+  background:
+    radial-gradient(60% 80% at 100% 0%, rgb(217 181 91 / 0.16), transparent 70%),
+    radial-gradient(50% 70% at 0% 100%, rgb(60 90 200 / 0.3), transparent 70%),
+    var(--field);
+}
+.jobs li,
+.sk > div {
+  padding: 16px 18px;
+  border: 1px solid var(--navy-edge);
+  border-radius: 18px;
+  background: var(--navy-glass);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+}
+.jobs {
+  display: grid;
+  gap: 12px;
+}
+.sk {
+  gap: 12px;
+}
+.glance {
+  background: linear-gradient(135deg, rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.04));
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid rgb(255 255 255 / 0.2);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 30px 70px -40px rgb(5 10 35 / 0.8);
+}
+.otw,
+.hbtn {
+  background: rgb(255 255 255 / 0.08);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgb(255 255 255 / 0.18);
+}
+
+/* Dialogs and floating controls */
+#find,
+#zoom .zbar,
+#deck .d-bar {
+  background: var(--glass-strong);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  backdrop-filter: blur(24px) saturate(170%);
+  border: 1px solid var(--glass-edge);
+}
+dialog::backdrop {
+  background: rgb(8 14 40 / 0.55);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+#totop {
+  background: rgb(12 26 70 / 0.78);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(217 181 91 / 0.5);
+}
+#toast,
+.fly-say {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+footer {
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+/* Phones: lighter blur keeps scrolling smooth */
+@media (max-width: 700px) {
+  :root {
+    --glass-blur: blur(10px) saturate(150%);
+  }
+  .card {
+    padding: 10px 10px 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
+/* Browsers without blur get a more solid surface so text stays readable */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass: light-dark(rgb(255 255 255 / 0.9), rgb(24 32 66 / 0.92));
+  }
+}
+.con ul {
+  display: grid;
+  gap: 10px;
+}
+.con li,
+.con li:last-child {
+  border: 0;
+}
+.con li > a,
+.con li > button {
+  width: 100%;
+  padding: 18px 20px;
+  transition:
+    border-color 0.3s,
+    transform 0.3s;
+}
+.con li > a:hover,
+.con li > button:hover {
+  border-color: rgb(217 181 91 / 0.7);
+  transform: translateY(-2px);
+}
+/* Experience: the timeline runs outside the glass rows */
+.jobs {
+  padding-left: 34px;
+}
+.jobs li {
+  padding: 16px 18px;
+}
+.jobs li::before {
+  left: -34px;
+  top: 20px;
+}
+.jobs::before,
+.jobs::after {
+  top: 28px;
+}
+.con .copy {
+  padding: 18px 20px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 18px;
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+}
