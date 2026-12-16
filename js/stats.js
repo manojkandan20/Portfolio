@@ -27,7 +27,22 @@
   }
 
   // The summary at the top of Work: totals and the most viewed projects
+  // A one-line summary in the hero, so visitors see it as soon as the page opens
+  function heroLine() {
+    let p = document.getElementById("an-hero");
+    if (!p) {
+      const btns = document.querySelector(".hero .btns");
+      if (!btns) return;
+      p = document.createElement("p");
+      p.id = "an-hero";
+      p.className = "an-hero";
+      btns.after(p);
+    }
+    p.innerHTML = `<span title="Views">${ICON.view}<b>${fmt.format(sum("views"))}</b> ${sum("views") === 1 ? "view" : "views"}</span><span title="Likes">${ICON.like}<b>${fmt.format(sum("likes"))}</b> ${sum("likes") === 1 ? "like" : "likes"}</span><span title="Shares">${ICON.share}<b>${fmt.format(sum("shares"))}</b> ${sum("shares") === 1 ? "share" : "shares"}</span><a href="#work" data-go="an">See what people read most</a>`;
+  }
+
   function summary() {
+    heroLine();
     let box = document.getElementById("an");
     if (!box) {
       box = document.createElement("section");

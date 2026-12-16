@@ -2326,3 +2326,75 @@ html.vt-circle::view-transition-new(root) {
     grid-template-columns: minmax(0, 8em) 1fr auto;
   }
 }
+
+/* Workflow sets inside a section: jump links, then one heading and gallery each */
+.set-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.set-nav a {
+  padding: 6px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.set-nav a:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+.set {
+  margin-top: clamp(40px, 5vw, 64px);
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 90px;
+}
+.set-h {
+  margin: 0;
+  font-size: clamp(20px, 2vw, 26px);
+}
+.set-h span {
+  margin-left: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--mute);
+}
+.set .pics {
+  margin-top: 20px;
+}
+
+/* One-line analytics in the hero (js/stats.js) */
+.an-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+  margin-top: 22px;
+  font-size: 15px;
+}
+.an-hero span {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.an-hero svg {
+  width: 1.1em;
+  height: 1.1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.an-hero b {
+  font-size: 18px;
+}
+.an-hero a {
+  color: inherit;
+}
+#an {
+  scroll-margin-top: 90px;
+}

@@ -145,6 +145,16 @@ const figure = (img, eager) => {
   const shape = w ? ` style="aspect-ratio:${Math.max(w / h, least).toFixed(3)}"` : "";
   return `<figure><button class="shot${w ? " fit" : ""}" type="button" data-zoom="${file}" aria-label="Enlarge: ${caption}"${shape}><img ${eager ? "" : 'loading="lazy"'} src="${src(file)}" alt="${caption}"></button><figcaption>${caption}</figcaption></figure>`;
 };
+const allImg = (s) => s.img || (s.sets || []).flatMap(([, imgs]) => imgs);
+function gallery(img) {
+  const many = img.length > 1;
+  const phones = many && img.every(isPhone);
+  return `<div class="pics ${many ? "many" : ""} ${phones ? "phones" : ""}">${img.map((i) => figure(i)).join("")}</div>${
+    many
+      ? `<div class="swipe"><span>${img.length} screens, swipe to see all</span><button type="button" data-slide="-1" aria-label="Previous screen">←</button><button type="button" data-slide="1" aria-label="Next screen">→</button></div>`
+      : ""
+  }`;
+}
 function section(s) {
   const body = [];
   if (s.p)
@@ -167,15 +177,21 @@ function section(s) {
     body.push(
       `<div class="cols">${s.cols.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>`,
     );
-  const many = s.img && s.img.length > 1;
-  const phones = many && s.img.every(isPhone);
-  const pics = s.img
-    ? `<div class="pics ${many ? "many" : ""} ${phones ? "phones" : ""}">${s.img.map((i) => figure(i)).join("")}</div>${
-        many
-          ? `<div class="swipe"><span>${s.img.length} screens, swipe to see all</span><button type="button" data-slide="-1" aria-label="Previous screen">←</button><button type="button" data-slide="1" aria-label="Next screen">→</button></div>`
-          : ""
-      }`
-    : "";
+  // A section with sets shows one heading and gallery per set, with links to jump to each
+  const sets = s.sets || [];
+  const setId = (j) => `${s.id}-w${j + 1}`;
+  if (sets.length > 1)
+    body.push(
+      `<nav class="set-nav" aria-label="Jump to a workflow">${sets.map(([t], j) => `<a href="#${s.id.replace(/-\d+$/, "")}" data-go="${setId(j)}">${t}</a>`).join("")}</nav>`,
+    );
+  const pics =
+    (s.img ? gallery(s.img) : "") +
+    sets
+      .map(
+        ([t, imgs], j) =>
+          `<div class="set" id="${setId(j)}"><h3 class="set-h">${t} <span>${imgs.length} ${imgs.length === 1 ? "screen" : "screens"}</span></h3>${gallery(imgs)}</div>`,
+      )
+      .join("");
   return `<section class="part" id="${s.id}" data-stage="${s.stage}"><div class="row"><div><p class="stage">${s.stage}</p><h2>${s.h}</h2></div><div class="body">${body.join("")}</div></div>${pics}</section>`;
 }
 
@@ -208,7 +224,7 @@ function stats(id) {
   let pics = 1;
   for (const s of c.sections) {
     words += textOf(s).split(/\s+/).length;
-    pics += s.img ? s.img.length : 0;
+    pics += allImg(s).length;
   }
   return `${Math.max(1, Math.round(words / 220))} min read · ${pics} ${pics === 1 ? "screen" : "screens"}`;
 }
@@ -440,7 +456,7 @@ function buildDeck(id) {
       .join("")}</ol></div>`,
   );
   for (const s of sections) {
-    const pics = s.img || [];
+    const pics = allImg(s);
     const txt = `<div class="txt">${eye(s.stage)}<h2>${s.h}</h2>${slideText(s)}</div>`;
     out.push(pics[0] ? `<div>${txt}${img(pics[0])}</div>` : `<div class="solo">${txt}</div>`);
     pics.slice(1).forEach((p, k) =>
