@@ -48,8 +48,8 @@ for (const [title, items] of Object.entries(MORE_GROUPS)) {
   else GROUPS.push([title, false, items]);
 }
 // Images are a file name in img/ or a full web address
-const src = (file) => (file.startsWith("https://") ? file : `img/${file}.jpg`);
-const cover = (id) => CASES[id].cover || `img/${id}.jpg`;
+const src = (file) => (file.startsWith("https://") ? file : `img/${file}.webp`);
+const cover = (id) => CASES[id].cover || `img/${id}.webp`;
 // Short descriptions for the two featured projects, shown when the list is filtered
 const BLURB = {
   nest: "One AI workspace for HR, IT, transport, learning and finance, with an assistant that turns a sentence into a finished request.",
@@ -180,6 +180,7 @@ function section(s) {
   // A section with sets shows one heading and gallery per set, with links to jump to each
   const sets = s.sets || [];
   const setId = (j) => `${s.id}-w${j + 1}`;
+  const kind = /^Workflow/.test(s.h) ? "Workflow" : "Group";
   if (sets.length > 1)
     body.push(
       `<nav class="set-nav" aria-label="Jump to a workflow">${sets.map(([t], j) => `<a href="#${s.id.replace(/-\d+$/, "")}" data-go="${setId(j)}">${t}</a>`).join("")}</nav>`,
@@ -189,7 +190,7 @@ function section(s) {
     sets
       .map(
         ([t, imgs], j) =>
-          `<div class="set" id="${setId(j)}"><h3 class="set-h">${t} <span>${imgs.length} ${imgs.length === 1 ? "screen" : "screens"}</span></h3>${gallery(imgs)}</div>`,
+          `<div class="set" id="${setId(j)}"><div class="set-top"><p class="set-k">${kind} ${j + 1} of ${sets.length}</p><h3 class="set-h">${t}</h3><span class="set-n">${imgs.length} ${imgs.length === 1 ? "screen" : "screens"}</span></div>${gallery(imgs)}</div>`,
       )
       .join("");
   return `<section class="part" id="${s.id}" data-stage="${s.stage}"><div class="row"><div><p class="stage">${s.stage}</p><h2>${s.h}</h2></div><div class="body">${body.join("")}</div></div>${pics}</section>`;

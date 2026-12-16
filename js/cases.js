@@ -226,7 +226,7 @@ const CASES = {
         "Figma, FigJam, Miro, Jira, Notion"
       ]
     ],
-    "cover": "img/ag-ai-vm.jpg",
+    "cover": "img/ag-ai-vm.webp",
     "hero": [
       "ag-overview",
       "Nest at a glance: services, the Suhavi assistant, employee and manager dashboards, key workflows and impact",
@@ -3928,7 +3928,7 @@ const CASES = {
         "Figma, FigJam, Miro, Jira, Notion"
       ]
     ],
-    "cover": "img/as-lead-01.jpg",
+    "cover": "img/as-lead-01.webp",
     "hero": [
       "as-idea-02",
       "Nest case study cover",

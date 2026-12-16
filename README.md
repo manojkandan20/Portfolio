@@ -19,7 +19,11 @@ You can also double-click `index.html` to open it in a browser.
 | The other 39 Behance projects | `js/more.js` |
 | Project cards and the case study view | `js/main.js` |
 | Colours and layout | `css/style.css` |
-| Screenshots | `img/` (keep the same file names) |
+| Screenshots | `img/` as WebP (keep the same file names) |
+| Résumé page and PDF | `resume.html`; print it to `resume.pdf` (one A4 page) |
+| Views, likes and shares | `js/stats.js` and `api/stats.js` (Upstash Redis on Vercel) |
+| Skip link, at-a-glance box, small-image sizing | `js/extras.js` |
+| Share preview, search details | `og.jpg`, `favicon.svg`, `robots.txt`, `sitemap.xml`, the `<head>` of `index.html` |
 
 ## Put it online
 
