@@ -1,5 +1,13 @@
 const GROUPS = [
   [
+    "AI and enterprise software",
+    true,
+    {
+      nestai:
+        "Nest from the design file: every workflow and Suhavi agent from wireframe to final screen, plus the workspaces and dashboards for each role.",
+    },
+  ],
+  [
     "Products I design and build",
     true,
     {
@@ -49,6 +57,7 @@ const BLURB = {
 // Filter tags for every project
 const TAGS = {
   nest: ["AI", "Enterprise"],
+  nestai: ["AI", "Enterprise", "Data"],
   verano: ["Data", "Enterprise"],
   ahara: ["AI", "Mobile", "Live"],
   yatra: ["AI", "Mobile", "Live"],

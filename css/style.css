@@ -2149,3 +2149,35 @@ html.vt-circle::view-transition-new(root) {
 .card.rv.in .shot {
   clip-path: inset(0 0 0 0 round 10px);
 }
+
+/* A group with a single project shows it wide: image on the left, text centred on the right */
+@media (min-width: 601px) {
+  .grid > .card.big:only-child {
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto auto auto 1fr;
+    column-gap: clamp(24px, 3.5vw, 48px);
+  }
+  .grid > .card.big:only-child > * {
+    grid-column: 2;
+  }
+  .grid > .card.big:only-child .shot {
+    grid-column: 1;
+    grid-row: 1 / -1;
+  }
+  .grid > .card.big:only-child h3 {
+    grid-row: 2;
+    margin-top: 0;
+  }
+  .grid > .card.big:only-child h3 + p {
+    grid-row: 3;
+  }
+  .grid > .card.big:only-child .tags {
+    grid-row: 4;
+  }
+  .grid > .card.big:only-child .go {
+    grid-row: 5;
+    justify-self: start;
+  }
+}

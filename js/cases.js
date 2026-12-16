@@ -192,7 +192,10 @@ const CASES = {
       {
         stage: "Deliver",
         h: "Testing",
-        p: "Employees, managers, HR, finance and transport staff tested leave, cab, gym, letter and bus pass tasks.",
+        p: [
+          "Employees, managers, HR, finance and transport staff tested leave, cab, gym, letter and bus pass tasks.",
+          'Every wireframe, agent and dashboard from the design file is in <a href="#nestai">Nest, screen by screen</a>.',
+        ],
         nums: [
           ["96%", "task success rate"],
           ["91", "SUS score"],
@@ -200,6 +203,833 @@ const CASES = {
         ],
       },
     ],
+  },
+  nestai: {
+    "name": "Nest, screen by screen",
+    "title": "Nest, screen by screen: wireframes, AI agents and dashboards",
+    "lead": "The design file behind Nest, in the order it was made: structure and flows, wireframes for every workflow and agent, then the final screens for each role's workspace, the Suhavi agents and the everyday tools.",
+    "facts": [
+      [
+        "Client",
+        "Samsung R&D Institute Bangalore, through Human Factors Research & Design"
+      ],
+      [
+        "Role",
+        "Lead UX designer, strategy to design QA"
+      ],
+      [
+        "Scope",
+        "Service workflows, AI agents, workspaces, dashboards and a design system"
+      ],
+      [
+        "Tools",
+        "Figma, FigJam, Miro, Jira, Notion"
+      ]
+    ],
+    "cover": "img/ag-ai-vm.jpg",
+    "hero": [
+      "ag-overview",
+      "Nest at a glance: services, the Suhavi assistant, employee and manager dashboards, key workflows and impact",
+      1600,
+      980
+    ],
+    "nums": [
+      [
+        "10",
+        "service workflows, wireframed and designed"
+      ],
+      [
+        "9",
+        "Suhavi agents with their own design boards"
+      ],
+      [
+        "6",
+        "roles with their own workspace or console"
+      ]
+    ],
+    "sections": [
+      {
+        "stage": "Discover",
+        "h": "Research inputs",
+        "p": [
+          "The research is covered in the <a href=\"#nest\">Nest case study</a>. In short: 25 user interviews, shadow sessions and journey mapping, combined with a survey, portal analytics, heatmaps and support tickets.",
+          "Employees could not find where to raise requests and disliked long forms. Managers spent too long on approvals. Leaders wanted real-time insight."
+        ],
+        "img": [
+          [
+            "ag-methods",
+            "Qualitative and quantitative research methods",
+            1600,
+            515
+          ],
+          [
+            "ag-findings",
+            "Key findings for employees, managers and leadership",
+            1600,
+            516
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Structure",
+        "p": "Ten areas sit one level below the dashboard, from the AI assistant and tasks to HR, IT, transport, approvals and analytics.",
+        "img": [
+          [
+            "ag-ia",
+            "Information architecture",
+            1600,
+            719
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "One flow for every request",
+        "p": "Every agent follows the same nine steps: open the dashboard, open the assistant, type the request, let the AI understand it and fill the form, review, submit, wait for approval and get a confirmation.",
+        "img": [
+          [
+            "ag-userflow",
+            "The request flow shared by every agent",
+            1600,
+            459
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Ten workflows, role by role",
+        "p": "Before any wireframe, each service was mapped from the person who starts it to everyone who approves it and what the employee receives at the end.",
+        "img": [
+          [
+            "ag-workflows",
+            "Employee workflows for leave, comp off, HR letters, bus pass, gym, daycare, cab booking, visa, corporate invitations and skills",
+            1600,
+            1028
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Wireframes: service workflows",
+        "p": "Each workflow got its own wireframe board with the objective, my role, the key screens and the approval path across roles.",
+        "img": [
+          [
+            "ag-wf-transport",
+            "Transport request",
+            1600,
+            1064
+          ],
+          [
+            "ag-wf-leave",
+            "Leave management: apply and cancel",
+            1600,
+            1077
+          ],
+          [
+            "ag-wf-compoff",
+            "Comp off pre-approval",
+            1600,
+            1077
+          ],
+          [
+            "ag-wf-daycare",
+            "Daycare reimbursement",
+            1600,
+            1069
+          ],
+          [
+            "ag-wf-gym",
+            "Gym registration and deregistration",
+            1600,
+            1075
+          ],
+          [
+            "ag-wf-hrletter",
+            "HR letter request",
+            1600,
+            1076
+          ],
+          [
+            "ag-wf-skill",
+            "Skill management",
+            1600,
+            1076
+          ],
+          [
+            "ag-wf-visa",
+            "Invitation and visa processing",
+            1600,
+            1073
+          ],
+          [
+            "ag-wf-asset",
+            "Asset allocation portal",
+            1600,
+            1076
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Wireframes: AI agents",
+        "p": "The agent wireframes fixed the conversation pattern early: ask in plain words, review what the assistant captured, confirm, then track the request.",
+        "img": [
+          [
+            "ag-wf-adhoc",
+            "Adhoc cab agent: chat, confirmation and request tracking",
+            1600,
+            1049
+          ],
+          [
+            "ag-wf-airport",
+            "Airport cab agent",
+            1600,
+            1048
+          ],
+          [
+            "ag-wf-gymagent",
+            "Gym registration and deregistration agent",
+            1600,
+            1056
+          ],
+          [
+            "ag-wf-vm",
+            "Virtual machine request agent",
+            1600,
+            1036
+          ],
+          [
+            "ag-wf-discover",
+            "Discover: search people, projects and documents",
+            1600,
+            1055
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Wireframes: workspaces",
+        "p": "The workspaces were wireframed for each role, from the employee's home to the manager and leader views.",
+        "img": [
+          [
+            "ag-wf-workspace",
+            "My Workspace with the assistant at the centre",
+            1600,
+            1275
+          ],
+          [
+            "ag-wf-workspace2",
+            "My Workspace, second layout",
+            1600,
+            1494
+          ],
+          [
+            "ag-wf-tasks",
+            "Task overview",
+            1600,
+            1280
+          ],
+          [
+            "ag-wf-manager",
+            "Manager Hub",
+            1600,
+            1322
+          ],
+          [
+            "ag-wf-leader",
+            "Leader dashboard",
+            1600,
+            1261
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Final design: service workflows",
+        "p": "The high-fidelity boards show each workflow's screens next to its goals, my role, key features and reported impact.",
+        "img": [
+          [
+            "ag-hf-transport",
+            "Transport request",
+            1600,
+            1084
+          ],
+          [
+            "ag-hf-leave",
+            "Leave management system",
+            1600,
+            1074
+          ],
+          [
+            "ag-hf-compoff",
+            "Comp off pre-approval",
+            1600,
+            1080
+          ],
+          [
+            "ag-hf-daycare",
+            "Daycare reimbursement",
+            1600,
+            1085
+          ],
+          [
+            "ag-hf-gym",
+            "Gym registration",
+            1600,
+            1068
+          ],
+          [
+            "ag-hf-hrletter",
+            "HR letter request",
+            1600,
+            1042
+          ],
+          [
+            "ag-hf-skill",
+            "Skill management",
+            1600,
+            1043
+          ],
+          [
+            "ag-hf-buspass",
+            "Bus pass request workflow",
+            1600,
+            1064
+          ],
+          [
+            "ag-hf-asset",
+            "Asset allocation request portal",
+            1600,
+            1080
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Final design: Suhavi agents",
+        "p": "Each agent board walks through the conversation, the prefilled form, the confirmation and live tracking. Suhavi, the mascot, keeps the tone friendly across all of them.",
+        "img": [
+          [
+            "ag-ai-adhoc",
+            "Adhoc cab agent",
+            1600,
+            1084
+          ],
+          [
+            "ag-ai-airport",
+            "Airport cab agent",
+            1600,
+            1167
+          ],
+          [
+            "ag-ai-latenight",
+            "Late night cab agent, with safety and live trip tracking",
+            1600,
+            1064
+          ],
+          [
+            "ag-ai-buspass",
+            "Bus pass and shuttle registration agent",
+            1600,
+            1092
+          ],
+          [
+            "ag-ai-room",
+            "Meeting room request agent",
+            1600,
+            1083
+          ],
+          [
+            "ag-ai-gym",
+            "Gym registration and deregistration agent",
+            1600,
+            1162
+          ],
+          [
+            "ag-ai-hrletter",
+            "HR letter agent",
+            1600,
+            1060
+          ],
+          [
+            "ag-ai-vm",
+            "VM request agent, from request to provisioning and email notice",
+            1600,
+            1064
+          ],
+          [
+            "ag-ai-discover",
+            "Discover anything: people, projects and documents",
+            1600,
+            1059
+          ],
+          [
+            "ag-ai-discover2",
+            "Discover, with search results",
+            1600,
+            1059
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "More agent conversations",
+        "p": "The same pattern covers smaller requests too, so a new agent feels familiar from the first message.",
+        "img": [
+          [
+            "ag-x-outing",
+            "Team outing transport",
+            1600,
+            748
+          ],
+          [
+            "ag-x-health",
+            "Health check-up booking",
+            1300,
+            608
+          ],
+          [
+            "ag-x-outdoor",
+            "Outdoor activity area booking",
+            1300,
+            605
+          ],
+          [
+            "ag-x-leave",
+            "Special casual leave",
+            1300,
+            605
+          ],
+          [
+            "ag-x-datastore",
+            "Data store provisioning",
+            1600,
+            748
+          ],
+          [
+            "ag-x-mobi",
+            "Mobile connectivity request",
+            1600,
+            748
+          ],
+          [
+            "ag-x-routes",
+            "Bus routes and pick-up points",
+            1600,
+            748
+          ],
+          [
+            "ag-x-transfer",
+            "File transfer",
+            1300,
+            608
+          ],
+          [
+            "ag-x-summary",
+            "Document summary",
+            1600,
+            755
+          ],
+          [
+            "ag-x-people",
+            "People search result",
+            1600,
+            747
+          ],
+          [
+            "ag-x-meetings",
+            "Meetings list with reschedule",
+            1600,
+            756
+          ],
+          [
+            "ag-x-history",
+            "Chat history",
+            1300,
+            606
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workspaces and dashboards",
+        "p": "Each role has its own home: My Workspace for employees, the Leader Dashboard, the PMO Hub and an admin console, plus tools for meetings, passwords and policies.",
+        "img": [
+          [
+            "ag-db-workspace",
+            "Nest AI-powered workspace dashboard",
+            1600,
+            1047
+          ],
+          [
+            "ag-db-landing",
+            "Landing page",
+            1600,
+            1078
+          ],
+          [
+            "ag-db-leader",
+            "Leader dashboard",
+            1600,
+            1042
+          ],
+          [
+            "ag-db-leader2",
+            "Leader dashboard, project and workforce view",
+            1600,
+            1047
+          ],
+          [
+            "ag-db-pmo",
+            "PMO Hub",
+            1600,
+            1076
+          ],
+          [
+            "ag-db-admin",
+            "Admin dashboard: roles, groups and cards",
+            1600,
+            2417
+          ],
+          [
+            "ag-db-policy",
+            "Policy management system",
+            1600,
+            1084
+          ],
+          [
+            "ag-db-password",
+            "Password manager",
+            1600,
+            1079
+          ],
+          [
+            "ag-db-meeting",
+            "Schedule a meeting",
+            1600,
+            1067
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Exploring the home page",
+        "p": "The home page went through many states: a greeting that changes from morning to end of day, AI suggestion cards, trending news, and to-dos and approvals handled without leaving the page.",
+        "img": [
+          [
+            "ag-l-dynamic",
+            "Home page with dynamic sections",
+            1600,
+            1489
+          ],
+          [
+            "ag-l-morning",
+            "Morning progress view",
+            1440,
+            1340
+          ],
+          [
+            "ag-l-eod",
+            "End of day summary",
+            1440,
+            1340
+          ],
+          [
+            "ag-l-carousel",
+            "Carousel card with an AI-powered solution",
+            1440,
+            1340
+          ],
+          [
+            "ag-l-trending",
+            "Trending now",
+            1600,
+            1489
+          ],
+          [
+            "ag-l-news",
+            "News section",
+            1440,
+            1340
+          ],
+          [
+            "ag-l-assist",
+            "The assistant expanded over the home page",
+            1600,
+            1489
+          ],
+          [
+            "ag-l-todo",
+            "A to-do assigned to several people",
+            1600,
+            1489
+          ],
+          [
+            "ag-l-approve",
+            "Approving a request in place",
+            1440,
+            1340
+          ],
+          [
+            "ag-l-done",
+            "Approval confirmed",
+            1440,
+            1340
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Dashboards for leaders and HR",
+        "p": "Leader views were checked with both few and many projects. HR widgets show who is leaving, who is returning from maternity leave and who joins today.",
+        "img": [
+          [
+            "ag-d-limited",
+            "Leader dashboard with a few projects",
+            1600,
+            1138
+          ],
+          [
+            "ag-d-many",
+            "Leader dashboard with many projects",
+            1600,
+            1138
+          ],
+          [
+            "ag-d-maternity",
+            "View all: maternity leave updates",
+            1600,
+            1376
+          ],
+          [
+            "ag-d-hrcards",
+            "HR cards with filters",
+            1600,
+            1376
+          ],
+          [
+            "ag-d-widgets",
+            "Dashboard widgets: last working day, maternity leave, new joiners, commits, development progress and compliance",
+            1720,
+            960
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Everyday tools",
+        "p": "The tools people use daily were designed down to their empty, error and success states.",
+        "img": [
+          [
+            "ag-t-rooms",
+            "Meeting room booking by floor and time",
+            1440,
+            1024
+          ],
+          [
+            "ag-t-noroom",
+            "No rooms available",
+            1440,
+            1024
+          ],
+          [
+            "ag-t-recurring",
+            "Recurring meeting details",
+            1440,
+            1024
+          ],
+          [
+            "ag-t-reserve",
+            "My reservations",
+            1440,
+            1024
+          ],
+          [
+            "ag-t-otp",
+            "Password manager: OTP check",
+            1600,
+            1138
+          ],
+          [
+            "ag-t-unlocked",
+            "Password manager after a correct OTP",
+            1600,
+            1138
+          ],
+          [
+            "ag-t-diary",
+            "Work diary",
+            1280,
+            680
+          ],
+          [
+            "ag-t-library",
+            "Diary library",
+            1440,
+            1024
+          ],
+          [
+            "ag-t-docs",
+            "Document upload",
+            1600,
+            981
+          ],
+          [
+            "ag-t-policy",
+            "Policy modification",
+            1600,
+            1089
+          ],
+          [
+            "ag-t-policylib",
+            "Policy documents library",
+            1600,
+            981
+          ],
+          [
+            "ag-t-admin",
+            "Admin: group management",
+            1600,
+            1051
+          ],
+          [
+            "ag-t-adminempty",
+            "Admin: no cards yet",
+            1600,
+            1024
+          ],
+          [
+            "ag-t-workflows",
+            "My workflows",
+            1440,
+            1131
+          ],
+          [
+            "ag-t-leaves",
+            "Requested leaves for approval",
+            1440,
+            838
+          ],
+          [
+            "ag-t-delegate",
+            "Delegating workflows",
+            1440,
+            1251
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Side panels",
+        "p": "Quick actions, shared collections, broadcast messages and expiry reminders open as narrow panels, so people keep their place on the page.",
+        "img": [
+          [
+            "ag-p-quick",
+            "Quick actions: smart collections",
+            320,
+            879
+          ],
+          [
+            "ag-p-shared",
+            "Quick actions: shared",
+            320,
+            924
+          ],
+          [
+            "ag-p-broadcast",
+            "Create a broadcast message",
+            642,
+            1252
+          ],
+          [
+            "ag-p-expiry",
+            "Expiry reminders",
+            642,
+            1252
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system",
+        "p": "The Suhavi guidelines cover colour, type, icons, components, spacing, elevation, states, tone of voice, accessibility to WCAG 2.1 AA, and the brand.",
+        "img": [
+          [
+            "ag-system",
+            "Design guidelines",
+            1600,
+            1090
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Usability testing",
+        "p": "Employees, managers, HR, finance and transport staff tested leave, cab, gym, letter and bus pass tasks.",
+        "nums": [
+          [
+            "96%",
+            "task success rate"
+          ],
+          [
+            "91",
+            "SUS score"
+          ],
+          [
+            "2 min",
+            "average completion time"
+          ]
+        ],
+        "img": [
+          [
+            "ag-testing",
+            "Participants, tasks tested and results",
+            1600,
+            1002
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Smart notifications",
+        "p": "Notifications come in four kinds: priority reminders, meeting alerts, learning nudges and approval updates.",
+        "img": [
+          [
+            "ag-notify",
+            "The four kinds of notification",
+            1600,
+            854
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Reported impact",
+        "p": "The figures reported for the platform: more self-service, fewer manual requests and support tickets, faster approvals and wide use of the assistant.",
+        "img": [
+          [
+            "ag-impact",
+            "Business impact",
+            1600,
+            977
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "What I did",
+        "p": "I covered the whole process: UX strategy, research, requirements and workshops, personas, journeys, structure and flows, wireframes, interaction and high-fidelity design, the design system, prototyping, testing, developer handoff and design QA.",
+        "img": [
+          [
+            "ag-contrib",
+            "My contributions",
+            1600,
+            1026
+          ]
+        ]
+      }
+    ]
   },
   verano: {
     name: "Verano",
@@ -1044,6 +1874,7 @@ const CASES = {
 };
 const ORDER = [
   "nest",
+  "nestai",
   "verano",
   "ahara",
   "yatra",
