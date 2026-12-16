@@ -1007,6 +1007,427 @@ const CASES = {
       },
       {
         "stage": "Design",
+        "h": "Cards and admin screens (6 groups)",
+        "p": "The cards and admin pages around the workflows: the admin dashboard in each state, asset details for an employee and a team, skill management, the PLM project cards, document and PMO uploads, and smaller dashboard pieces.",
+        "sets": [
+          [
+            "Admin dashboard",
+            [
+              [
+                "oc-003",
+                "Admin dashboard, state 2",
+                1440,
+                752
+              ],
+              [
+                "oc-004",
+                "Admin dashboard, state 2, alternative",
+                1440,
+                698
+              ],
+              [
+                "oc-005",
+                "Admin dashboard, state 3",
+                1440,
+                752
+              ],
+              [
+                "oc-006",
+                "Admin dashboard, state 5",
+                1440,
+                709
+              ],
+              [
+                "oc-007",
+                "Admin dashboard, state 6",
+                1440,
+                709
+              ],
+              [
+                "oc-008",
+                "Admin dashboard, state 11",
+                1440,
+                761
+              ],
+              [
+                "oc-009",
+                "Admin dashboard, state 12",
+                1440,
+                709
+              ],
+              [
+                "oc-010",
+                "Admin dashboard, state 15",
+                1440,
+                1148
+              ],
+              [
+                "oc-011",
+                "Admin dashboard, state 16",
+                1440,
+                852
+              ],
+              [
+                "oc-012",
+                "Admin dashboard, state 17",
+                1440,
+                852
+              ],
+              [
+                "oc-013",
+                "Admin dashboard, state 18",
+                1440,
+                1100
+              ],
+              [
+                "oc-014",
+                "Admin dashboard, state 20",
+                1440,
+                1741
+              ],
+              [
+                "oc-015",
+                "Admin dashboard, state 22",
+                1440,
+                1115
+              ]
+            ]
+          ],
+          [
+            "My assets and team assets",
+            [
+              [
+                "oc-027",
+                "My asset details, state 2",
+                320,
+                606
+              ],
+              [
+                "oc-028",
+                "My asset details, state 3",
+                320,
+                650
+              ],
+              [
+                "oc-029",
+                "My asset details, state 4",
+                320,
+                650
+              ],
+              [
+                "oc-030",
+                "My asset details, state 5",
+                320,
+                592
+              ],
+              [
+                "oc-031",
+                "My asset details, state 6",
+                960,
+                627
+              ],
+              [
+                "oc-032",
+                "My asset details, state 7",
+                960,
+                690
+              ],
+              [
+                "oc-033",
+                "My asset details, state 8",
+                960,
+                564
+              ],
+              [
+                "oc-034",
+                "My asset details, state 9",
+                960,
+                690
+              ],
+              [
+                "oc-035",
+                "My asset details, state 10",
+                960,
+                2244
+              ],
+              [
+                "oc-036",
+                "My asset details, state 11",
+                960,
+                2427
+              ],
+              [
+                "oc-037",
+                "My asset details",
+                320,
+                606
+              ],
+              [
+                "oc-054",
+                "Team asset details, state 2",
+                706,
+                509
+              ],
+              [
+                "oc-055",
+                "Team asset details, state 3",
+                706,
+                470
+              ],
+              [
+                "oc-056",
+                "Team asset details, state 4",
+                706,
+                730
+              ],
+              [
+                "oc-057",
+                "Team asset details, state 5",
+                706,
+                289
+              ],
+              [
+                "oc-058",
+                "Team asset details",
+                706,
+                609
+              ]
+            ]
+          ],
+          [
+            "Skill management",
+            [
+              [
+                "oc-023",
+                "Manager skill management, state 2",
+                322,
+                883
+              ],
+              [
+                "oc-024",
+                "Manager skill management, state 4",
+                322,
+                796
+              ],
+              [
+                "oc-025",
+                "Manager skill management, state 6",
+                322,
+                467
+              ],
+              [
+                "oc-026",
+                "Manager skill management",
+                322,
+                809
+              ],
+              [
+                "oc-053",
+                "Skill management",
+                1440,
+                1491
+              ],
+              [
+                "oc-016",
+                "Skill metrics chart",
+                1264,
+                1300
+              ],
+              [
+                "oc-021",
+                "My skills and proficiency card",
+                427,
+                477
+              ]
+            ]
+          ],
+          [
+            "PLM cards",
+            [
+              [
+                "oc-038",
+                "PLM card, flagship PLD data engineering, state 2",
+                322,
+                573
+              ],
+              [
+                "oc-039",
+                "PLM card, flagship PLD data engineering, state 3",
+                322,
+                679
+              ],
+              [
+                "oc-040",
+                "PLM card, flagship PLD data engineering",
+                322,
+                287
+              ],
+              [
+                "oc-041",
+                "PLM card, flagship PLD data",
+                322,
+                544
+              ],
+              [
+                "oc-042",
+                "PLM card, manager overview, state 2",
+                322,
+                937
+              ],
+              [
+                "oc-043",
+                "PLM card, manager overview, state 3",
+                322,
+                995
+              ],
+              [
+                "oc-044",
+                "PLM card, manager overview, state 4",
+                322,
+                356
+              ],
+              [
+                "oc-045",
+                "PLM card, manager overview, state 5",
+                322,
+                404
+              ],
+              [
+                "oc-046",
+                "PLM card, manager overview",
+                322,
+                658
+              ],
+              [
+                "oc-047",
+                "PLM card, SRIB status overview",
+                322,
+                833
+              ],
+              [
+                "oc-048",
+                "PLM card, timeline overview",
+                322,
+                392
+              ],
+              [
+                "oc-049",
+                "PLM card",
+                322,
+                331
+              ]
+            ]
+          ],
+          [
+            "Uploading information and PMO documents",
+            [
+              [
+                "oc-050",
+                "PMO upload information, state 2",
+                1440,
+                644
+              ],
+              [
+                "oc-051",
+                "PMO upload information, state 3",
+                1440,
+                576
+              ],
+              [
+                "oc-052",
+                "PMO upload information",
+                1440,
+                786
+              ],
+              [
+                "oc-059",
+                "Upload information documents, state 2",
+                1440,
+                938
+              ],
+              [
+                "oc-060",
+                "Upload information documents, state 3",
+                1440,
+                996
+              ],
+              [
+                "oc-061",
+                "Upload information documents, state 3, alternative",
+                1440,
+                883
+              ],
+              [
+                "oc-062",
+                "Upload information documents, state 4",
+                1440,
+                484
+              ],
+              [
+                "oc-063",
+                "Upload information documents, state 5",
+                1440,
+                787
+              ],
+              [
+                "oc-064",
+                "Upload information documents, state 8",
+                1440,
+                887
+              ],
+              [
+                "oc-065",
+                "Upload information documents",
+                1440,
+                938
+              ],
+              [
+                "oc-066",
+                "Upload information documents, alternative",
+                1440,
+                790
+              ],
+              [
+                "oc-067",
+                "Upload PMO information documents, state 2",
+                1440,
+                883
+              ],
+              [
+                "oc-068",
+                "Upload PMO information documents",
+                1440,
+                887
+              ]
+            ]
+          ],
+          [
+            "Dashboard, filter and team hub",
+            [
+              [
+                "oc-017",
+                "Dashboard, welcome view",
+                1440,
+                972
+              ],
+              [
+                "oc-019",
+                "Manage view filter",
+                424,
+                320
+              ],
+              [
+                "oc-022",
+                "Team hub card",
+                321,
+                174
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
         "h": "Workflow screens: leave and comp off (2 workflows)",
         "p": "Applying for leave and comp off, and each approver's view until the request closes.",
         "sets": [
