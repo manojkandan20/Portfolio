@@ -5,6 +5,8 @@ const GROUPS = [
     {
       nestai:
         "Nest from the design file: every workflow and Suhavi agent from wireframe to final screen, plus the workspaces and dashboards for each role.",
+      nestall:
+        "All 399 Nest screens grouped by scenario: every agent conversation, dashboard state, widget and admin tool.",
     },
   ],
   [
@@ -58,6 +60,7 @@ const BLURB = {
 const TAGS = {
   nest: ["AI", "Enterprise"],
   nestai: ["AI", "Enterprise", "Data"],
+  nestall: ["AI", "Enterprise", "Data"],
   verano: ["Data", "Enterprise"],
   ahara: ["AI", "Mobile", "Live"],
   yatra: ["AI", "Mobile", "Live"],

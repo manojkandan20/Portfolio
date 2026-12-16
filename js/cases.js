@@ -1019,13 +1019,2591 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What I did",
-        "p": "I covered the whole process: UX strategy, research, requirements and workshops, personas, journeys, structure and flows, wireframes, interaction and high-fidelity design, the design system, prototyping, testing, developer handoff and design QA.",
+        "p": [
+          "I covered the whole process: UX strategy, research, requirements and workshops, personas, journeys, structure and flows, wireframes, interaction and high-fidelity design, the design system, prototyping, testing, developer handoff and design QA.",
+          "All 399 screens, grouped by agent and scenario, are in <a href=\"#nestall\">Nest AI scenarios</a>."
+        ],
         "img": [
           [
             "ag-contrib",
             "My contributions",
             1600,
             1026
+          ]
+        ]
+      }
+    ]
+  },
+  nestall: {
+    "name": "Nest AI scenarios",
+    "title": "Nest AI scenarios: every screen, by agent",
+    "lead": "All 399 screens from the Nest design file, grouped by scenario: the home page, the Suhavi assistant and each of its agents, the dashboards for every role, and the tools around them.",
+    "facts": [
+      [
+        "Client",
+        "Samsung R&D Institute Bangalore, through Human Factors Research & Design"
+      ],
+      [
+        "Role",
+        "Lead UX designer, strategy to design QA"
+      ],
+      [
+        "Scope",
+        "Service workflows, AI agents, workspaces, dashboards and a design system"
+      ],
+      [
+        "Tools",
+        "Figma, FigJam, Miro, Jira, Notion"
+      ]
+    ],
+    "cover": "img/as-lead-01.jpg",
+    "hero": [
+      "as-idea-02",
+      "Nest case study cover",
+      1440,
+      1348
+    ],
+    "nums": [
+      [
+        "399",
+        "screens in this case study"
+      ],
+      [
+        "19",
+        "scenarios"
+      ],
+      [
+        "10",
+        "agents with their own set"
+      ]
+    ],
+    "sections": [
+      {
+        "stage": "Discover",
+        "h": "What is here",
+        "p": [
+          "Every screen exported from the Nest design file, grouped by the scenario it belongs to. <a href=\"#nestai\">Nest, screen by screen</a> tells the story of the project; this page is the full set of screens behind it.",
+          "Many screens appear several times, once for each state of a conversation or page. Swipe through each set to see how the agent moves from request to confirmation."
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Home page explorations (59)",
+        "p": "Many versions of the landing page: a dynamic section that changes through the day, carousels with AI suggestions, news, trending items, milestones and sharing.",
+        "img": [
+          [
+            "as-home-01",
+            "Carousel, 2nd card, AI powered solution",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-02",
+            "Carousel, 3rd card set, AI suggestions, task completed, focus time, priority task",
+            1440,
+            1340
+          ],
+          [
+            "as-home-02",
+            "Dynamic 1st half",
+            1440,
+            1340
+          ],
+          [
+            "as-home-03",
+            "Dynamic EOD",
+            1440,
+            1340
+          ],
+          [
+            "as-home-04",
+            "Landing page after fade in fade out section, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-05",
+            "Landing page after fade in fade out section, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-06",
+            "Landing page after fade in fade out section, state 3",
+            1440,
+            1340
+          ],
+          [
+            "as-home-07",
+            "Landing page after fade in fade out section, state 4",
+            1440,
+            1340
+          ],
+          [
+            "as-home-08",
+            "Landing page after fade in fade out section, state 5",
+            1440,
+            1340
+          ],
+          [
+            "as-home-09",
+            "Landing page after fade in fade out section, state 6",
+            1440,
+            1340
+          ],
+          [
+            "as-home-10",
+            "Landing page after fade in fade out section, state 7",
+            1440,
+            1340
+          ],
+          [
+            "as-home-11",
+            "Landing page after fade in fade out section, state 8",
+            1440,
+            1110
+          ],
+          [
+            "as-home-12",
+            "Landing page after fade in fade out section",
+            1440,
+            1340
+          ],
+          [
+            "as-home-13",
+            "Landing page alternate cards left hand section, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-14",
+            "Landing page alternate cards left hand section, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-15",
+            "Landing page alternate cards left hand section, state 3",
+            1440,
+            1340
+          ],
+          [
+            "as-home-16",
+            "Landing page alternate cards left hand section",
+            1440,
+            1340
+          ],
+          [
+            "as-home-17",
+            "Landing page alternate cards left hand section",
+            1440,
+            1340
+          ],
+          [
+            "as-home-18",
+            "Landing page dynamic section, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-19",
+            "Landing page dynamic section, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-30",
+            "Landing page dynamic section, state 10",
+            1440,
+            1340
+          ],
+          [
+            "as-home-31",
+            "Landing page dynamic section, state 11",
+            1440,
+            1340
+          ],
+          [
+            "as-home-32",
+            "Landing page dynamic section, state 12",
+            1440,
+            1340
+          ],
+          [
+            "as-home-33",
+            "Landing page dynamic section, state 13",
+            1440,
+            1340
+          ],
+          [
+            "as-home-34",
+            "Landing page dynamic section, state 14",
+            1440,
+            1340
+          ],
+          [
+            "as-home-35",
+            "Landing page dynamic section, state 15",
+            1440,
+            1340
+          ],
+          [
+            "as-home-36",
+            "Landing page dynamic section, state 16",
+            1440,
+            1340
+          ],
+          [
+            "as-home-37",
+            "Landing page dynamic section, state 17",
+            1440,
+            1340
+          ],
+          [
+            "as-home-38",
+            "Landing page dynamic section, state 18",
+            1440,
+            1340
+          ],
+          [
+            "as-home-39",
+            "Landing page dynamic section, state 19",
+            1440,
+            1340
+          ],
+          [
+            "as-home-20",
+            "Landing page dynamic section, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-21",
+            "Landing page dynamic section, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-40",
+            "Landing page dynamic section, state 20",
+            1440,
+            1340
+          ],
+          [
+            "as-home-41",
+            "Landing page dynamic section, state 21",
+            1440,
+            1340
+          ],
+          [
+            "as-home-42",
+            "Landing page dynamic section, state 22",
+            1440,
+            1340
+          ],
+          [
+            "as-home-43",
+            "Landing page dynamic section, state 23",
+            1440,
+            1340
+          ],
+          [
+            "as-home-44",
+            "Landing page dynamic section, state 24",
+            1440,
+            1340
+          ],
+          [
+            "as-home-22",
+            "Landing page dynamic section, state 3",
+            1440,
+            1340
+          ],
+          [
+            "as-home-23",
+            "Landing page dynamic section, state 3",
+            1440,
+            1340
+          ],
+          [
+            "as-home-24",
+            "Landing page dynamic section, state 4",
+            1440,
+            1340
+          ],
+          [
+            "as-home-25",
+            "Landing page dynamic section, state 5",
+            1440,
+            1325
+          ],
+          [
+            "as-home-26",
+            "Landing page dynamic section, state 6",
+            1440,
+            1340
+          ],
+          [
+            "as-home-27",
+            "Landing page dynamic section, state 7",
+            1440,
+            1340
+          ],
+          [
+            "as-home-28",
+            "Landing page dynamic section, state 8",
+            1440,
+            1340
+          ],
+          [
+            "as-home-29",
+            "Landing page dynamic section, state 9",
+            1440,
+            1340
+          ],
+          [
+            "as-home-45",
+            "Landing page dynamic section",
+            1440,
+            1340
+          ],
+          [
+            "as-home-46",
+            "Landing page dynamic section",
+            1440,
+            1340
+          ],
+          [
+            "as-home-47",
+            "Landing page milestone details",
+            1440,
+            1340
+          ],
+          [
+            "as-home-48",
+            "Landing page news section, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-49",
+            "Landing page news section, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-50",
+            "Landing page news section",
+            1440,
+            1340
+          ],
+          [
+            "as-home-51",
+            "Landing page trending now, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-52",
+            "Landing page trending now, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-53",
+            "Landing page trending now",
+            1440,
+            1340
+          ],
+          [
+            "as-home-54",
+            "Share field, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-home-55",
+            "Share field, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-home-56",
+            "Share field, state 3",
+            1440,
+            1340
+          ],
+          [
+            "as-home-57",
+            "Share field",
+            1440,
+            1340
+          ],
+          [
+            "as-home-58",
+            "Trending view all",
+            1440,
+            1024
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "The assistant (6)",
+        "p": "The Suhavi assistant docked, expanded and full screen, with chat history and the report builder.",
+        "img": [
+          [
+            "as-chat-01",
+            "Chat history",
+            1300,
+            608
+          ],
+          [
+            "as-chat-02",
+            "Chat history",
+            1300,
+            606
+          ],
+          [
+            "as-chat-03",
+            "Expanding AI assistance",
+            1440,
+            1340
+          ],
+          [
+            "as-chat-04",
+            "Expanding full screen",
+            1440,
+            1340
+          ],
+          [
+            "as-chat-10",
+            "Report builder, state 1",
+            1440,
+            673
+          ],
+          [
+            "as-chat-11",
+            "Report builder",
+            1440,
+            673
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Cab and transport agents (27)",
+        "p": "Ad hoc, airport, late night and weekend cabs, plus team lunch and team outing requests, each step of the conversation shown.",
+        "img": [
+          [
+            "as-cab-01",
+            "Adhoc cab request, step 1",
+            1440,
+            673
+          ],
+          [
+            "as-cab-02",
+            "Adhoc cab request, step 2",
+            1440,
+            673
+          ],
+          [
+            "as-cab-03",
+            "Adhoc cab request, step 3",
+            1440,
+            673
+          ],
+          [
+            "as-cab-04",
+            "Airport cab request, step 1",
+            1440,
+            673
+          ],
+          [
+            "as-cab-05",
+            "Airport cab request 2 to BLR airport, state 1",
+            1440,
+            673
+          ],
+          [
+            "as-cab-06",
+            "Airport cab request 2 to BLR airport, state 2",
+            1440,
+            673
+          ],
+          [
+            "as-cab-07",
+            "Airport cab request 2 to BLR airport, state 3",
+            1440,
+            673
+          ],
+          [
+            "as-cab-08",
+            "Airport cab request 2 to BLR airport, state 4",
+            1440,
+            673
+          ],
+          [
+            "as-cab-09",
+            "Airport cab request 2 to BLR airport, state 5",
+            1440,
+            673
+          ],
+          [
+            "as-cab-10",
+            "Airport cab request 2 to BLR airport, state 6",
+            1440,
+            673
+          ],
+          [
+            "as-cab-11",
+            "Airport cab request 2 to BLR airport",
+            1440,
+            673
+          ],
+          [
+            "as-cab-12",
+            "Late night cab, step 1",
+            1440,
+            673
+          ],
+          [
+            "as-cab-13",
+            "Late night cab, step 2",
+            1440,
+            672
+          ],
+          [
+            "as-cab-14",
+            "Late night cab, step 3",
+            1440,
+            673
+          ],
+          [
+            "as-cab-15",
+            "Late night cab, step 4",
+            1440,
+            673
+          ],
+          [
+            "as-cab-16",
+            "Late night cab, step 5",
+            1440,
+            672
+          ],
+          [
+            "as-cab-17",
+            "Team lunch, step 1",
+            1440,
+            673
+          ],
+          [
+            "as-cab-18",
+            "Team lunch, step 2",
+            1440,
+            673
+          ],
+          [
+            "as-cab-19",
+            "Team lunch, step 3",
+            1440,
+            673
+          ],
+          [
+            "as-cab-20",
+            "Team lunch, state 1",
+            1300,
+            608
+          ],
+          [
+            "as-cab-21",
+            "Team lunch, state 2",
+            1300,
+            608
+          ],
+          [
+            "as-cab-22",
+            "Team lunch, state 3",
+            1300,
+            608
+          ],
+          [
+            "as-cab-23",
+            "Team lunch",
+            1300,
+            608
+          ],
+          [
+            "as-cab-24",
+            "Team outing, step 1",
+            1440,
+            673
+          ],
+          [
+            "as-cab-25",
+            "Team outing, step 2",
+            1440,
+            673
+          ],
+          [
+            "as-cab-26",
+            "Team outing, step 3",
+            1440,
+            673
+          ],
+          [
+            "as-cab-27",
+            "Weekend and holiday cab, step 2",
+            1440,
+            672
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Bus pass and shuttle agent (23)",
+        "p": "Registering for a shuttle, checking bus routes, and the earlier drafts of the bus pass screens.",
+        "img": [
+          [
+            "as-bus-01",
+            "Bus pass and shuttle registration, step 1",
+            1440,
+            673
+          ],
+          [
+            "as-bus-02",
+            "Bus pass and shuttle registration, step 2",
+            1440,
+            673
+          ],
+          [
+            "as-bus-03",
+            "Bus pass and shuttle registration, step 3",
+            1440,
+            673
+          ],
+          [
+            "as-bus-04",
+            "Bus pass and shuttle registration, step 4",
+            1440,
+            673
+          ],
+          [
+            "as-bus-05",
+            "Bus pass and shuttle registration, step 5",
+            1440,
+            673
+          ],
+          [
+            "as-bus-06",
+            "Bus pass and shuttle registration, step 6",
+            1440,
+            673
+          ],
+          [
+            "as-bus-07",
+            "Bus pass and shuttle registration, step 7",
+            1300,
+            608
+          ],
+          [
+            "as-bus-08",
+            "Bus pass and shuttle registration, step 8",
+            1300,
+            608
+          ],
+          [
+            "as-bus-09",
+            "Bus pass and shuttle registration, step 9",
+            1300,
+            608
+          ],
+          [
+            "as-bus-10",
+            "Bus pass and shuttle registration, step 10",
+            1300,
+            608
+          ],
+          [
+            "as-bus-11",
+            "Bus pass and shuttle registration, step 11",
+            1300,
+            608
+          ],
+          [
+            "as-bus-12",
+            "Bus pass and shuttle registration, step 12",
+            1300,
+            608
+          ],
+          [
+            "as-bus-13",
+            "Bus pass and shuttle registration, step 13",
+            1300,
+            608
+          ],
+          [
+            "as-bus-14",
+            "Bus pass and shuttle registration, step 14",
+            1300,
+            608
+          ],
+          [
+            "as-bus-15",
+            "Bus pass and shuttle registration",
+            1440,
+            673
+          ],
+          [
+            "as-bus-16",
+            "Bus routes, state 1",
+            1300,
+            608
+          ],
+          [
+            "as-bus-17",
+            "Bus routes, state 2",
+            1300,
+            608
+          ],
+          [
+            "as-bus-18",
+            "Bus routes",
+            1440,
+            673
+          ],
+          [
+            "as-bus-19",
+            "Bus pass draft 1",
+            1440,
+            673
+          ],
+          [
+            "as-bus-20",
+            "Bus pass draft 2",
+            1440,
+            673
+          ],
+          [
+            "as-bus-21",
+            "Bus pass draft 3",
+            1440,
+            673
+          ],
+          [
+            "as-bus-22",
+            "Bus pass draft, state 1",
+            1300,
+            608
+          ],
+          [
+            "as-bus-23",
+            "Bus pass draft",
+            1300,
+            608
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Gym and wellbeing agents (14)",
+        "p": "Gym registration for one person or a group, with and without attachments, deregistration, health check-ups and booking outdoor activity areas.",
+        "img": [
+          [
+            "as-gym-01",
+            "Gym deregistration",
+            1440,
+            673
+          ],
+          [
+            "as-gym-02",
+            "Gym group deregistration",
+            1440,
+            673
+          ],
+          [
+            "as-gym-03",
+            "Gym registration file attached",
+            1440,
+            673
+          ],
+          [
+            "as-gym-04",
+            "Gym registration",
+            1440,
+            673
+          ],
+          [
+            "as-gym-05",
+            "Gym registration group, step 2",
+            1440,
+            673
+          ],
+          [
+            "as-gym-06",
+            "Gym registration group, step 3",
+            1440,
+            673
+          ],
+          [
+            "as-gym-07",
+            "Gym registration group, step 4",
+            1440,
+            673
+          ],
+          [
+            "as-gym-08",
+            "Gym registration group, step 5",
+            1440,
+            673
+          ],
+          [
+            "as-gym-09",
+            "Gym registration group",
+            1440,
+            673
+          ],
+          [
+            "as-gym-10",
+            "Health check-up",
+            1300,
+            608
+          ],
+          [
+            "as-gym-11",
+            "Outdoor activity area booking, state 1",
+            1300,
+            605
+          ],
+          [
+            "as-gym-12",
+            "Outdoor activity area booking, state 2",
+            1300,
+            605
+          ],
+          [
+            "as-gym-13",
+            "Outdoor activity area booking, state 3",
+            1300,
+            605
+          ],
+          [
+            "as-gym-14",
+            "Outdoor activity area booking",
+            1300,
+            605
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "HR letter and leave agents (6)",
+        "p": "Employment, address proof, no objection and correspondence letters, generic leave and special casual leave for women.",
+        "img": [
+          [
+            "as-hr-01",
+            "Generic leave",
+            1300,
+            605
+          ],
+          [
+            "as-hr-02",
+            "HR letter employment certificate",
+            1440,
+            673
+          ],
+          [
+            "as-hr-03",
+            "HR letter no objection certificate",
+            1440,
+            673
+          ],
+          [
+            "as-hr-04",
+            "HR letter office correspondence letter",
+            1440,
+            673
+          ],
+          [
+            "as-hr-05",
+            "HR letter (address proof)",
+            1440,
+            673
+          ],
+          [
+            "as-hr-06",
+            "Special CL for women",
+            1300,
+            605
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "IT agents (18)",
+        "p": "Virtual machine requests, changes and decommissioning, data store provisioning, accessories, Mobi Connect and file transfer.",
+        "img": [
+          [
+            "as-it-01",
+            "Accessory request, state 1",
+            1440,
+            673
+          ],
+          [
+            "as-it-02",
+            "Accessory request",
+            1440,
+            673
+          ],
+          [
+            "as-it-03",
+            "Data store provisioning",
+            1440,
+            673
+          ],
+          [
+            "as-it-04",
+            "Data store provisioning",
+            1440,
+            673
+          ],
+          [
+            "as-it-05",
+            "File transfer, state 1",
+            1300,
+            608
+          ],
+          [
+            "as-it-06",
+            "File transfer, state 2",
+            1300,
+            608
+          ],
+          [
+            "as-it-07",
+            "File transfer, state 3",
+            1300,
+            608
+          ],
+          [
+            "as-it-08",
+            "File transfer",
+            1300,
+            608
+          ],
+          [
+            "as-it-09",
+            "Mobi connect",
+            1440,
+            673
+          ],
+          [
+            "as-it-10",
+            "Mobi connect",
+            1440,
+            673
+          ],
+          [
+            "as-it-11",
+            "VM request decommission, state 1",
+            1440,
+            673
+          ],
+          [
+            "as-it-12",
+            "VM request decommission",
+            1440,
+            673
+          ],
+          [
+            "as-it-13",
+            "VM request modification, state 1",
+            1440,
+            673
+          ],
+          [
+            "as-it-14",
+            "VM request modification",
+            1440,
+            673
+          ],
+          [
+            "as-it-15",
+            "VM request, state 1",
+            1440,
+            673
+          ],
+          [
+            "as-it-16",
+            "VM request, state 2",
+            1440,
+            673
+          ],
+          [
+            "as-it-17",
+            "VM request",
+            1440,
+            673
+          ],
+          [
+            "as-it-18",
+            "VM request",
+            1440,
+            673
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Discover agent (24)",
+        "p": "Finding a teammate, a project or the members of a project, from the first search to the result.",
+        "img": [
+          [
+            "as-disc-01",
+            "Discover project member",
+            1440,
+            673
+          ],
+          [
+            "as-disc-02",
+            "Discover project member",
+            1440,
+            673
+          ],
+          [
+            "as-disc-03",
+            "Discover project",
+            1440,
+            673
+          ],
+          [
+            "as-disc-04",
+            "Discover project",
+            1440,
+            673
+          ],
+          [
+            "as-disc-05",
+            "Discover teammate, state 1",
+            1300,
+            607
+          ],
+          [
+            "as-disc-06",
+            "Discover teammate, state 2",
+            1300,
+            607
+          ],
+          [
+            "as-disc-07",
+            "Discover teammate, state 3",
+            1300,
+            608
+          ],
+          [
+            "as-disc-08",
+            "Discover teammate, state 4",
+            1300,
+            608
+          ],
+          [
+            "as-disc-09",
+            "Discover teammate, state 5",
+            1300,
+            608
+          ],
+          [
+            "as-disc-10",
+            "Discover teammate, state 6",
+            1300,
+            607
+          ],
+          [
+            "as-disc-11",
+            "Discover teammate, state 7",
+            1440,
+            681
+          ],
+          [
+            "as-disc-12",
+            "Discover teammate, state 8",
+            1440,
+            672
+          ],
+          [
+            "as-disc-13",
+            "Discover teammate, state 9",
+            1440,
+            672
+          ],
+          [
+            "as-disc-14",
+            "Discover teammate, state 10",
+            1440,
+            673
+          ],
+          [
+            "as-disc-15",
+            "Discover teammate, state 11",
+            1440,
+            673
+          ],
+          [
+            "as-disc-16",
+            "Discover teammate, state 12",
+            1440,
+            673
+          ],
+          [
+            "as-disc-17",
+            "Discover teammate, state 13",
+            1440,
+            673
+          ],
+          [
+            "as-disc-18",
+            "Discover teammate, state 14",
+            1440,
+            672
+          ],
+          [
+            "as-disc-19",
+            "Discover teammate",
+            1300,
+            615
+          ],
+          [
+            "as-disc-20",
+            "Discover teammate",
+            1440,
+            673
+          ],
+          [
+            "as-disc-21",
+            "Discover teammate search result",
+            1440,
+            673
+          ],
+          [
+            "as-disc-22",
+            "Discover teammate search result",
+            1440,
+            673
+          ],
+          [
+            "as-disc-23",
+            "Discover teammate search",
+            1440,
+            672
+          ],
+          [
+            "as-disc-24",
+            "Discover teammate search",
+            1440,
+            672
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Documents and summaries (12)",
+        "p": "Uploading policy and information documents and getting a summary back.",
+        "img": [
+          [
+            "as-docs-01",
+            "Desktop",
+            1440,
+            985
+          ],
+          [
+            "as-docs-02",
+            "Document summary, state 1",
+            1440,
+            679
+          ],
+          [
+            "as-docs-03",
+            "Document summary, state 2",
+            1440,
+            679
+          ],
+          [
+            "as-docs-04",
+            "Document summary, state 3",
+            1440,
+            679
+          ],
+          [
+            "as-docs-05",
+            "Document summary",
+            1440,
+            679
+          ],
+          [
+            "as-docs-06",
+            "Document summarization-after upload",
+            1440,
+            1163
+          ],
+          [
+            "as-docs-07",
+            "Document summarization",
+            1440,
+            1031
+          ],
+          [
+            "as-docs-08",
+            "Document upload, state 1",
+            1440,
+            883
+          ],
+          [
+            "as-docs-09",
+            "Document upload",
+            1440,
+            883
+          ],
+          [
+            "as-docs-10",
+            "Summarize",
+            1300,
+            606
+          ],
+          [
+            "as-docs-11",
+            "Upload information documents",
+            1440,
+            883
+          ],
+          [
+            "as-docs-12",
+            "Upload policy information documents",
+            1440,
+            883
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Meetings and meeting rooms (34)",
+        "p": "Booking rooms across floors, scheduling single and recurring meetings, rescheduling, reservation status and minutes of meeting.",
+        "img": [
+          [
+            "as-meet-01",
+            "Edit details, schedule meeting",
+            1440,
+            1340
+          ],
+          [
+            "as-meet-02",
+            "Landing meeting room, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-03",
+            "Landing meeting room, state 2",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-04",
+            "Landing meeting room, state 3",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-05",
+            "Landing meeting room, state 4",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-06",
+            "Landing meeting room, state 5",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-07",
+            "Landing meeting room, state 6",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-08",
+            "Landing meeting room, state 7",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-09",
+            "Landing meeting room, state 8",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-10",
+            "Landing meeting room",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-11",
+            "Landing meeting room",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-12",
+            "List of meeting, state 1",
+            1440,
+            681
+          ],
+          [
+            "as-meet-13",
+            "List of meeting, state 2",
+            1440,
+            681
+          ],
+          [
+            "as-meet-14",
+            "List of meeting, state 3",
+            1440,
+            681
+          ],
+          [
+            "as-meet-15",
+            "List of meeting",
+            1440,
+            681
+          ],
+          [
+            "as-meet-16",
+            "Meeting details pop up, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-17",
+            "Meeting details pop up",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-18",
+            "Meeting details pop up recurring, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-19",
+            "Meeting details pop up recurring",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-20",
+            "Meeting scheduled card, state 1",
+            1440,
+            671
+          ],
+          [
+            "as-meet-21",
+            "Meeting scheduled card",
+            1440,
+            671
+          ],
+          [
+            "as-meet-22",
+            "Meeting scheduled confirmation groups",
+            1440,
+            671
+          ],
+          [
+            "as-meet-23",
+            "My reservation status, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-24",
+            "My reservation status",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-25",
+            "Note, after all meeting is schedule, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-meet-26",
+            "Recurring, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-27",
+            "Recurring",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-28",
+            "Reschedule",
+            1300,
+            615
+          ],
+          [
+            "as-meet-29",
+            "Schedule meeting all floors selected, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-30",
+            "Schedule meeting all floors selected",
+            1440,
+            1024
+          ],
+          [
+            "as-meet-31",
+            "Schedule meeting form new design",
+            1440,
+            681
+          ],
+          [
+            "as-meet-32",
+            "Schedule meeting",
+            1440,
+            1340
+          ],
+          [
+            "as-meet-33",
+            "Starting screen mo m",
+            1440,
+            1340
+          ],
+          [
+            "as-meet-34",
+            "Tooltips, mo m sent, notes taken",
+            1440,
+            1340
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Password manager (15)",
+        "p": "Unlocking with a one-time password, including the error and resend states, then viewing, editing, copying, searching and deleting saved passwords.",
+        "img": [
+          [
+            "as-pass-01",
+            "Copied feedback",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-02",
+            "Edit password",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-03",
+            "Multi delete",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-04",
+            "Password manager after entering right OTP",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-05",
+            "Password manager landing, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-06",
+            "Password manager landing",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-07",
+            "Password manager multi delete",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-08",
+            "Password manager OTP, error",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-09",
+            "Password manager OTP, filled",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-10",
+            "Password manager OTP, resent",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-11",
+            "Password manager OTP",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-12",
+            "Password manager pop up",
+            1440,
+            1340
+          ],
+          [
+            "as-pass-13",
+            "Password manager, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-pass-14",
+            "Password manager",
+            1440,
+            1024
+          ],
+          [
+            "as-pass-15",
+            "Search results",
+            1440,
+            1024
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Diary, to-dos and tasks (26)",
+        "p": "The diary with its library, schedule and tasks, and to-dos from empty to assigned to many people.",
+        "img": [
+          [
+            "as-diary-01",
+            "Add to-do",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-03",
+            "Diary library, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-diary-04",
+            "Diary library",
+            1440,
+            1024
+          ],
+          [
+            "as-diary-05",
+            "Diary landing screen, state 1",
+            1440,
+            765
+          ],
+          [
+            "as-diary-06",
+            "Diary landing screen",
+            1280,
+            680
+          ],
+          [
+            "as-diary-07",
+            "Diary schedule",
+            1280,
+            680
+          ],
+          [
+            "as-diary-08",
+            "Diary task",
+            1280,
+            680
+          ],
+          [
+            "as-diary-09",
+            "Diary to-do",
+            1280,
+            680
+          ],
+          [
+            "as-diary-10",
+            "Edit todos, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-11",
+            "Edit todos, state 2",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-12",
+            "Edit todos, state 3",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-13",
+            "Edit todos, state 4",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-14",
+            "Edit todos, state 5",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-15",
+            "Edit todos, state 6",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-16",
+            "Edit todos",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-17",
+            "To-do overview",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-18",
+            "Note, after all to-dos are assigned",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-19",
+            "Task card",
+            352,
+            257
+          ],
+          [
+            "as-diary-20",
+            "Task overview",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-21",
+            "To-do, edit",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-22",
+            "To-do assigned to many",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-23",
+            "To-dos view all add todo, state 1",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-24",
+            "To-dos view all add todo",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-25",
+            "To-do",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-26",
+            "To-dos",
+            1440,
+            1340
+          ],
+          [
+            "as-diary-27",
+            "To-dos (empty)",
+            1440,
+            1340
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Side panels (12)",
+        "p": "Quick actions, smart collections, broadcast messages and expiry reminders in the side panel.",
+        "img": [
+          [
+            "as-side-01",
+            "All screens",
+            320,
+            513
+          ],
+          [
+            "as-side-02",
+            "Broadcast message, state 1",
+            642,
+            1056
+          ],
+          [
+            "as-side-03",
+            "Broadcast message, choose department",
+            642,
+            1056
+          ],
+          [
+            "as-side-04",
+            "Broadcast message",
+            642,
+            1252
+          ],
+          [
+            "as-side-05",
+            "Expiry reminder, state 1",
+            642,
+            1252
+          ],
+          [
+            "as-side-06",
+            "Expiry reminder",
+            642,
+            1252
+          ],
+          [
+            "as-side-07",
+            "Landing page quick action",
+            1440,
+            1340
+          ],
+          [
+            "as-side-08",
+            "Quick action shared",
+            320,
+            924
+          ],
+          [
+            "as-side-09",
+            "Quick action smart collection, state 1",
+            320,
+            879
+          ],
+          [
+            "as-side-10",
+            "Quick action smart collection",
+            320,
+            879
+          ],
+          [
+            "as-side-11",
+            "Tooltip",
+            231,
+            152
+          ],
+          [
+            "as-side-12",
+            "Side panel",
+            642,
+            1252
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Approvals in place (8)",
+        "p": "Approving or rejecting a request without leaving the page, with the success, rejection and retry messages.",
+        "img": [
+          [
+            "as-appr-01",
+            "Approval card",
+            344,
+            211
+          ],
+          [
+            "as-appr-02",
+            "Approval card, compact",
+            358,
+            181
+          ],
+          [
+            "as-appr-03",
+            "Approval confirmation over the workspace",
+            1440,
+            651
+          ],
+          [
+            "as-appr-04",
+            "Pending approval confirmation",
+            1440,
+            1340
+          ],
+          [
+            "as-appr-05",
+            "Pending approval rejection",
+            1440,
+            1340
+          ],
+          [
+            "as-appr-06",
+            "Pending approval rejected snackbar",
+            1440,
+            1340
+          ],
+          [
+            "as-appr-07",
+            "Pending approval success snackbar",
+            1440,
+            1340
+          ],
+          [
+            "as-appr-08",
+            "Pending approval try again snackbar",
+            1440,
+            1340
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow workspace (11)",
+        "p": "The workspace for pending and submitted requests, search, and the settings for delegating and acting on behalf of someone.",
+        "img": [
+          [
+            "as-flow-01",
+            "Workflow workspace, light theme",
+            1440,
+            960
+          ],
+          [
+            "as-flow-02",
+            "Workflow side panel",
+            1440,
+            783
+          ],
+          [
+            "as-flow-03",
+            "Workspace, state 1",
+            1440,
+            1131
+          ],
+          [
+            "as-flow-04",
+            "Workspace, state 2",
+            1440,
+            838
+          ],
+          [
+            "as-flow-05",
+            "Workspace-pending",
+            1440,
+            1101
+          ],
+          [
+            "as-flow-06",
+            "Workspace-search",
+            1440,
+            1034
+          ],
+          [
+            "as-flow-07",
+            "Workspace-settings-delegate, state 1",
+            1440,
+            1251
+          ],
+          [
+            "as-flow-08",
+            "Workspace-settings-delegate",
+            1440,
+            1251
+          ],
+          [
+            "as-flow-09",
+            "Workspace-settings-on behalf",
+            1440,
+            1251
+          ],
+          [
+            "as-flow-10",
+            "Workspace-submitted",
+            1440,
+            942
+          ],
+          [
+            "as-flow-11",
+            "Workspace",
+            1440,
+            941
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Leader dashboard (36)",
+        "p": "Every state of the leader dashboard, including views for a few projects and for many.",
+        "img": [
+          [
+            "as-lead-01",
+            "Leader dashboard, state 1",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-02",
+            "Leader dashboard, state 1",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-03",
+            "Leader dashboard, state 2",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-04",
+            "Leader dashboard, state 2",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-05",
+            "Leader dashboard, state 3",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-06",
+            "Leader dashboard, state 3",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-07",
+            "Leader dashboard, state 4",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-08",
+            "Leader dashboard, state 5",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-09",
+            "Leader dashboard, state 6",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-10",
+            "Leader dashboard, state 7",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-11",
+            "Leader dashboard, state 8",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-12",
+            "Leader dashboard, state 9",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-13",
+            "Leader dashboard, state 10",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-14",
+            "Leader dashboard, state 11",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-15",
+            "Leader dashboard, state 12",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-16",
+            "Leader dashboard, state 13",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-17",
+            "Leader dashboard, state 14",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-18",
+            "Leader dashboard, state 15",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-19",
+            "Leader dashboard, state 16",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-20",
+            "Leader dashboard, state 17",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-21",
+            "Leader dashboard, state 18",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-22",
+            "Leader dashboard, state 19",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-23",
+            "Leader dashboard, state 20",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-24",
+            "Leader dashboard, state 21",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-25",
+            "Leader dashboard, state 22",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-26",
+            "Leader dashboard, state 23",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-27",
+            "Leader dashboard, state 24",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-28",
+            "Leader dashboard, state 25",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-29",
+            "Leader dashboard, state 26",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-30",
+            "Leader dashboard, state 27",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-31",
+            "Leader dashboard, state 28",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-32",
+            "Leader dashboard, state 29",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-33",
+            "Leader dashboard, state 30",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-34",
+            "Leader dashboard, state 31",
+            1440,
+            1238
+          ],
+          [
+            "as-lead-35",
+            "Leader dashboard, limited projects",
+            1440,
+            1024
+          ],
+          [
+            "as-lead-36",
+            "Leader dashboard, many projects",
+            1440,
+            1024
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Manager, HR and PMO dashboards (14)",
+        "p": "The PMO home page, HR cards and filters, manager skill management and the view all pages.",
+        "img": [
+          [
+            "as-mgr-01",
+            "Dashboard",
+            1440,
+            883
+          ],
+          [
+            "as-mgr-02",
+            "HR cards filter selection",
+            1440,
+            1238
+          ],
+          [
+            "as-mgr-03",
+            "Manager skill management",
+            322,
+            274
+          ],
+          [
+            "as-mgr-04",
+            "PMO home page, state 1",
+            1440,
+            1024
+          ],
+          [
+            "as-mgr-05",
+            "PMO home page, state 2",
+            1440,
+            1024
+          ],
+          [
+            "as-mgr-06",
+            "PMO home page, state 3",
+            1440,
+            1024
+          ],
+          [
+            "as-mgr-07",
+            "PMO home page, state 4",
+            1440,
+            1024
+          ],
+          [
+            "as-mgr-08",
+            "PMO home page",
+            1440,
+            1024
+          ],
+          [
+            "as-mgr-09",
+            "View all maternity, state 1",
+            1440,
+            1238
+          ],
+          [
+            "as-mgr-10",
+            "View all maternity, state 2",
+            1440,
+            1238
+          ],
+          [
+            "as-mgr-11",
+            "View all maternity",
+            1440,
+            1238
+          ],
+          [
+            "as-mgr-12",
+            "View all, state 1",
+            1440,
+            1168
+          ],
+          [
+            "as-mgr-13",
+            "View all, state 2",
+            1440,
+            1168
+          ],
+          [
+            "as-mgr-14",
+            "View all",
+            1440,
+            1168
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Widgets, cards and specs (39)",
+        "p": "The widgets and cards the dashboards are built from, the PLM cards in each state, and a spec for the reminders card.",
+        "img": [
+          [
+            "as-chat-05",
+            "PLM card flagship PLM data engineering, no chat, state 1",
+            322,
+            597
+          ],
+          [
+            "as-chat-06",
+            "PLM card flagship PLM data engineering, no chat, state 2",
+            322,
+            751
+          ],
+          [
+            "as-chat-07",
+            "PLM card flagship PLM data engineering, no chat, state 3",
+            322,
+            801
+          ],
+          [
+            "as-chat-08",
+            "PLM card flagship PLM data engineering, no chat, state 4",
+            322,
+            364
+          ],
+          [
+            "as-chat-09",
+            "PLM card flagship PLM data engineering, no chat",
+            322,
+            684
+          ],
+          [
+            "as-wid-27",
+            "PLM card-manager overview(filter)",
+            322,
+            839
+          ],
+          [
+            "as-wid-28",
+            "PLM card-manager overview, state 1",
+            322,
+            597
+          ],
+          [
+            "as-wid-29",
+            "PLM card-manager overview, state 2",
+            322,
+            780
+          ],
+          [
+            "as-wid-30",
+            "PLM card-manager overview, state 3",
+            322,
+            364
+          ],
+          [
+            "as-wid-31",
+            "PLM card-manager overview, state 4",
+            322,
+            364
+          ],
+          [
+            "as-wid-32",
+            "PLM card-manager overview, state 5",
+            322,
+            364
+          ],
+          [
+            "as-wid-33",
+            "PLM card-manager overview",
+            322,
+            684
+          ],
+          [
+            "as-idea-05",
+            "Reminders card spec: spacing and anatomy",
+            1440,
+            1592
+          ],
+          [
+            "as-wid-01",
+            "Dashboard widget 14",
+            722,
+            75
+          ],
+          [
+            "as-wid-02",
+            "Dashboard widget 15",
+            1328,
+            75
+          ],
+          [
+            "as-wid-03",
+            "Dashboard widget 16",
+            1440,
+            950
+          ],
+          [
+            "as-wid-04",
+            "Dashboard widget 17",
+            334,
+            200
+          ],
+          [
+            "as-wid-05",
+            "Dashboard widget 18",
+            517,
+            512
+          ],
+          [
+            "as-wid-06",
+            "Dashboard widget 19",
+            523,
+            512
+          ],
+          [
+            "as-wid-07",
+            "Dashboard widget 20",
+            325,
+            164
+          ],
+          [
+            "as-wid-08",
+            "Dashboard widget 21",
+            334,
+            226
+          ],
+          [
+            "as-wid-09",
+            "Dashboard widget 22",
+            1387,
+            2180
+          ],
+          [
+            "as-wid-10",
+            "Dashboard widget 23",
+            1336,
+            1556
+          ],
+          [
+            "as-wid-11",
+            "Dashboard widget 24",
+            1336,
+            1216
+          ],
+          [
+            "as-wid-12",
+            "Dashboard widget 25",
+            1050,
+            840
+          ],
+          [
+            "as-wid-13",
+            "Dashboard widget 26",
+            525,
+            429
+          ],
+          [
+            "as-wid-14",
+            "Dashboard widget 27",
+            334,
+            339
+          ],
+          [
+            "as-wid-15",
+            "Dashboard widget 28",
+            1440,
+            1407
+          ],
+          [
+            "as-wid-16",
+            "Dashboard widget 29",
+            855,
+            303
+          ],
+          [
+            "as-wid-17",
+            "Dashboard widget 30",
+            336,
+            236
+          ],
+          [
+            "as-wid-18",
+            "Dashboard widget 31",
+            1344,
+            944
+          ],
+          [
+            "as-wid-19",
+            "Dashboard widget 32",
+            1050,
+            840
+          ],
+          [
+            "as-wid-20",
+            "Dashboard widget 33",
+            1050,
+            840
+          ],
+          [
+            "as-wid-21",
+            "Dashboard widget 34",
+            1050,
+            884
+          ],
+          [
+            "as-wid-22",
+            "Dashboard widget 35",
+            1336,
+            1216
+          ],
+          [
+            "as-wid-23",
+            "Dashboard widget 36",
+            1440,
+            1407
+          ],
+          [
+            "as-wid-24",
+            "Dashboard widget 37",
+            1440,
+            844
+          ],
+          [
+            "as-wid-25",
+            "Dashboard widget 38",
+            1050,
+            909
+          ],
+          [
+            "as-wid-26",
+            "Dashboard widget 39",
+            1050,
+            884
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Admin and policy tools (14)",
+        "p": "The admin dashboard, creating an admin, the policy modification system, the menu page and supporting tables and dialogs.",
+        "img": [
+          [
+            "as-admin-01",
+            "Analysis list table",
+            1440,
+            842
+          ],
+          [
+            "as-admin-02",
+            "Admin dashboard, state 1",
+            1440,
+            946
+          ],
+          [
+            "as-admin-03",
+            "Admin dashboard, state 2",
+            1440,
+            922
+          ],
+          [
+            "as-admin-04",
+            "Admin dashboard, state 3",
+            1440,
+            922
+          ],
+          [
+            "as-admin-05",
+            "Admin dashboard, state 4",
+            1440,
+            966
+          ],
+          [
+            "as-admin-06",
+            "Admin dashboard, state 5",
+            1440,
+            1128
+          ],
+          [
+            "as-admin-07",
+            "Admin dashboard",
+            1440,
+            726
+          ],
+          [
+            "as-admin-08",
+            "Create new admin",
+            805,
+            494
+          ],
+          [
+            "as-admin-10",
+            "Share card to a portal",
+            1281,
+            661
+          ],
+          [
+            "as-admin-11",
+            "Menu page search and card action buttons",
+            1440,
+            1024
+          ],
+          [
+            "as-admin-12",
+            "Policy modification system, state 1",
+            1440,
+            1199
+          ],
+          [
+            "as-admin-13",
+            "Policy modification system, state 2",
+            1440,
+            980
+          ],
+          [
+            "as-admin-14",
+            "Policy modification system, state 3",
+            1440,
+            980
+          ],
+          [
+            "as-admin-15",
+            "Policy modification system",
+            1440,
+            980
           ]
         ]
       }
@@ -1875,6 +4453,7 @@ const CASES = {
 const ORDER = [
   "nest",
   "nestai",
+  "nestall",
   "verano",
   "ahara",
   "yatra",
