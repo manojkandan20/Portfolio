@@ -46,6 +46,7 @@
     ledge = null;
     gait = null;
     clearTimeout(roamTimer);
+    if (typeof leaveNest === "function") leaveNest(true);
     body.innerHTML = b ? BIRD : SVG;
     el.classList.toggle("bird-mode", b);
   }
@@ -102,7 +103,9 @@
     clearTimeout(roamTimer);
     if (!bird || !on) return;
     roamTimer = setTimeout(() => {
+      if (nesting) return;
       if (document.hidden || asleep) return wander();
+      if (Date.now() - lastNest > 30000 && Math.random() < 0.35 && y > 80 && y < innerHeight - el.offsetHeight * 1.2) return buildNest(false);
       roam = nextMove();
       kick();
     }, 2200 + Math.random() * 2800);
@@ -245,6 +248,7 @@
     if (!asleep) return;
     asleep = false;
     el.classList.remove("sleepy");
+    leaveNest(false);
     if (bird && on) {
       mood("blink", 160);
       setTimeout(() => mood("blink", 140), 320);
@@ -256,6 +260,7 @@
     if (Date.now() - lastInput > 30000) {
       asleep = true;
       el.classList.add("sleepy");
+      if (y > 80 && y < innerHeight - el.offsetHeight * 1.2) buildNest(true);
     }
   }, 1000);
   setInterval(() => {
@@ -290,6 +295,88 @@
     "Happy to see you here. Take your time.",
     "You're the best visitor today!",
   ];
+
+  // The nest: now and then it weaves one under its feet, settles in for a few seconds, then hops out.
+  // It also sleeps in one. The back of the nest sits behind the bird and the front rim in front of it.
+  const TW = ["#c08a4a", "#a8743d", "#d9a861", "#8a5a2b", "#b98447", "#e3b877"];
+  let twigs = "";
+  for (let k = 0; k < 16; k++) {
+    // Twigs follow the curve of the bowl, narrower towards the bottom
+    const y0 = 20 + (k % 8) * 4 + Math.random() * 2;
+    const hw = 55 * Math.sqrt(Math.max(0.08, 1 - ((y0 - 18) / 36) ** 2));
+    const x0 = 60 - hw + Math.random() * 6;
+    const x1 = 60 + hw - Math.random() * 6;
+    twigs += `<path pathLength="1" style="--d:${(k * 0.05).toFixed(2)}s" d="M${x0.toFixed(1)} ${y0.toFixed(1)} Q${(50 + Math.random() * 20).toFixed(1)} ${(y0 + 12 - (k % 8)).toFixed(1)} ${x1.toFixed(1)} ${(y0 - 1 + Math.random() * 2).toFixed(1)}" stroke="${TW[k % TW.length]}" stroke-width="${(1.8 + Math.random() * 1.4).toFixed(1)}" fill="none" stroke-linecap="round"/>`;
+  }
+  const nestBack = document.createElement("div");
+  nestBack.className = "bird-nest back";
+  nestBack.innerHTML =
+    '<svg viewBox="0 0 120 56"><ellipse cx="60" cy="18" rx="56" ry="12" fill="#6b4220" stroke="#a8743d" stroke-width="3"/><ellipse cx="60" cy="19" rx="45" ry="7.5" fill="#24140a"/><path d="M14 14 q20 -6 40 -3 M70 9 q22 -2 38 6" stroke="#d9a861" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
+  const nestFront = document.createElement("div");
+  nestFront.className = "bird-nest front";
+  nestFront.innerHTML = `<svg viewBox="0 0 120 56"><path d="M4 18 Q6 52 60 54 Q114 52 116 18 Q60 36 4 18Z" fill="#4a2c12"/>${twigs}<path pathLength="1" style="--d:.8s" d="M3 18 Q60 38 117 18" stroke="#b98447" stroke-width="5" fill="none" stroke-linecap="round"/><path pathLength="1" style="--d:.85s" d="M8 20 Q60 36 112 20" stroke="#e3b877" stroke-width="1.6" fill="none" stroke-linecap="round"/><path pathLength="1" style="--d:.95s" d="M102 22 l15 -9" stroke="#c08a4a" stroke-width="2.2" stroke-linecap="round"/><path pathLength="1" style="--d:1s" d="M18 24 l-15 -5" stroke="#d9a861" stroke-width="2" stroke-linecap="round"/><path pathLength="1" style="--d:1.05s" d="M70 47 l9 8" stroke="#a8743d" stroke-width="2" stroke-linecap="round"/></svg>`;
+  nestBack.setAttribute("aria-hidden", "true");
+  nestFront.setAttribute("aria-hidden", "true");
+  document.body.append(nestBack, nestFront);
+  let nesting = false;
+  let lastNest = Date.now();
+  let nestTimer;
+  function placeNest() {
+    const w = el.offsetWidth;
+    const h = el.offsetHeight;
+    const nw = w * 0.95;
+    for (const n of [nestBack, nestFront]) {
+      n.style.width = `${nw}px`;
+      n.style.left = `${x + w * 0.53 - nw / 2}px`;
+      n.style.top = `${y + h * 0.66}px`;
+    }
+  }
+  function buildNest(stay) {
+    if (nesting) return;
+    nesting = true;
+    lastNest = Date.now();
+    clearTimeout(roamTimer);
+    clearTimeout(nestTimer);
+    placeNest();
+    nestBack.classList.add("show");
+    nestFront.classList.add("show");
+    // Weave the twigs in one by one
+    for (const t of nestFront.querySelectorAll("path[pathLength]")) {
+      t.getAnimations().forEach((a) => a.cancel());
+      t.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], {
+        duration: stay ? 1 : 480,
+        delay: stay ? 0 : parseFloat(t.style.getPropertyValue("--d")) * 1000 || 0,
+        easing: "ease-out",
+        fill: "forwards",
+      });
+    }
+    if (!stay) {
+      mood("flurry", 900);
+      talk(["Let me make a cosy nest…", "Time for a little nest break.", "Building my nest, one twig at a time."][Math.floor(Math.random() * 3)]);
+    }
+    nestTimer = setTimeout(() => {
+      el.classList.add("nesting");
+      if (!stay) {
+        mood("happy", 1500);
+        nestTimer = setTimeout(() => leaveNest(), 4000 + Math.random() * 3000);
+      }
+    }, stay ? 300 : 1100);
+  }
+  function leaveNest(quick) {
+    if (!nesting) return;
+    clearTimeout(nestTimer);
+    el.classList.remove("nesting");
+    if (!quick) mood("flurry", 500);
+    nestTimer = setTimeout(
+      () => {
+        nestBack.classList.remove("show");
+        nestFront.classList.remove("show");
+        nesting = false;
+        if (!quick) wander();
+      },
+      quick ? 0 : 450,
+    );
+  }
 
   // Walking and running: steady speed along the edge, feet on the ground, no tilt
   function step() {
@@ -350,6 +437,7 @@
 
   function set(v, remember) {
     on = v;
+    if (!v) leaveNest(true);
     el.hidden = !v;
     say.hidden = !v;
     if (remember)
@@ -390,6 +478,7 @@
     "scroll",
     () => {
       wake();
+      leaveNest(true);
       roam = null;
       ledge = null;
       gait = null;
