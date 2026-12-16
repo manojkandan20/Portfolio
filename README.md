@@ -17,6 +17,7 @@ You can also double-click `index.html` to open it in a browser.
 | Intro, Nest and Verano summaries, experience, contact | `index.html` |
 | Every case study: text, facts, results and screenshots | `js/cases.js` |
 | The other 39 Behance projects | `js/more.js` |
+| Extra Behance screens added to each case study | `js/screens.js` |
 | Project cards and the case study view | `js/main.js` |
 | Colours and layout | `css/style.css` |
 | Screenshots | `img/` as WebP (keep the same file names) |
