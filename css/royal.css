@@ -1,0 +1,348 @@
+/* Royal theme: navy, gold and ivory with a serif display face, layered over style.css */
+:root {
+  --bg: light-dark(#fcfbf8, #0a0e1c);
+  --ink: light-dark(#14172a, #f1efe8);
+  --mute: light-dark(#4f5569, #aab0c2);
+  --line: light-dark(#e7e1d3, #262c40);
+  --soft: light-dark(#f5f1e8, #121729);
+  --blue: light-dark(#1e3a8a, #b9c6ff);
+  --field: #0c1a46;
+  --sun: #d9b55b;
+  --gold-text: light-dark(#8a6a1f, #e3c578);
+  --gold: linear-gradient(135deg, #f6e3a1 0%, #d9b55b 42%, #b8892d 100%);
+  --serif: "Fraunces", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --ease: cubic-bezier(0.22, 0.75, 0.2, 1);
+}
+::selection {
+  background: #d9b55b;
+  color: #14172a;
+}
+html {
+  scrollbar-color: #b8892d var(--bg);
+}
+
+/* Type: serif headings with tight, elegant spacing */
+h1,
+h2,
+.case-top h1,
+.hero h1,
+.set-h,
+.stats b,
+.nums b,
+.glance-n b,
+.an-tot b {
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+h1 {
+  font-weight: 560;
+}
+h3 {
+  letter-spacing: -0.005em;
+}
+
+/* Header: frosted navy with a gold hairline */
+header {
+  background: rgb(12 26 70 / 0.9);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+  border-bottom: 1px solid rgb(217 181 91 / 0.28);
+}
+header b {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.12em;
+  letter-spacing: 0.01em;
+}
+#progress {
+  background: var(--gold);
+}
+.otw {
+  border-color: rgb(217 181 91 / 0.55);
+}
+
+/* Hero: deep navy with a fine gold dot field and warm light */
+.hero {
+  background: linear-gradient(var(--field) 78%, var(--bg) 78%);
+}
+.hero::before {
+  background:
+    radial-gradient(36% 52% at 84% 16%, rgb(217 181 91 / 0.22), transparent 70%),
+    radial-gradient(40% 55% at 8% 90%, rgb(80 110 220 / 0.28), transparent 70%);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 22% 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(rgb(217 181 91 / 0.22) 1px, transparent 1.2px);
+  background-size: 26px 26px;
+  -webkit-mask-image: radial-gradient(70% 80% at 70% 20%, #000, transparent 75%);
+  mask-image: radial-gradient(70% 80% at 70% 20%, #000, transparent 75%);
+}
+.rot span,
+.set-k,
+.glance-k {
+  background: var(--gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.rot span {
+  background-size: 200% 100%;
+  animation: shimmer 6s linear infinite;
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+.set-k {
+  background: none;
+  color: var(--gold-text);
+}
+
+/* Section titles carry a short gold rule */
+.band > .w > h2::before,
+.process > h2::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 2px;
+  margin-bottom: 18px;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+/* Buttons: gold with a light sweep; outline buttons warm to gold */
+.btns a,
+.case-top .btns button,
+[data-present] {
+  position: relative;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #14172a;
+  box-shadow: 0 10px 28px -14px rgb(184 137 45 / 0.9);
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
+}
+.btns a::after,
+[data-present]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.55) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.8s var(--ease);
+}
+.btns a:hover::after,
+[data-present]:hover::after {
+  transform: translateX(120%);
+}
+.btns a:hover,
+[data-present]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px -14px rgb(184 137 45 / 0.95);
+}
+.btns a + a {
+  background: transparent;
+  color: #fff;
+  box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.75);
+}
+.btns a + a:hover {
+  box-shadow: inset 0 0 0 1.5px #d9b55b;
+  color: #f6e3a1;
+}
+
+/* Cards: quiet lift, gold edge and a soft light that follows the pointer */
+.card {
+  position: relative;
+  padding: 14px 14px 20px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  transition:
+    transform 0.45s var(--ease),
+    border-color 0.45s var(--ease),
+    box-shadow 0.45s var(--ease),
+    background 0.45s var(--ease);
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgb(217 181 91 / 0.14), transparent 60%);
+  transition: opacity 0.45s var(--ease);
+}
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgb(217 181 91 / 0.55);
+  background: var(--soft);
+  box-shadow: 0 28px 60px -34px rgb(12 26 70 / 0.55);
+}
+.card:hover::before {
+  opacity: 1;
+}
+.card .shot img {
+  transition: transform 0.9s var(--ease);
+}
+.card:hover .shot img {
+  transform: scale(1.035);
+}
+.tags span {
+  border: 1px solid var(--line);
+  background: transparent;
+}
+.card .go {
+  color: var(--gold-text);
+  font-weight: 600;
+}
+
+/* Screens and figures: softer frames */
+.shot {
+  border-radius: 14px;
+}
+.pics .shot {
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 20px 40px -30px rgb(12 26 70 / 0.45);
+}
+
+/* Filters: pill buttons with a gold active state */
+.filters button[aria-pressed="true"] {
+  background: var(--field);
+  border-color: var(--field);
+  color: #f6e3a1;
+}
+.filters button:hover {
+  border-color: #d9b55b;
+}
+
+/* Stats and numbers in serif with a gold underline */
+.stats b,
+.nums b {
+  background: var(--gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:root:not([data-theme="dark"]) .stats b,
+:root:not([data-theme="dark"]) .nums b {
+  background: linear-gradient(135deg, #b8892d, #8a6a1f);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .stats b,
+  :root:not([data-theme="light"]) .nums b {
+    background: var(--gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+}
+
+/* Clients strip in italic serif */
+.marquee li {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Case studies: navy top with gold details */
+.case-top {
+  background:
+    radial-gradient(50% 80% at 90% 0%, rgb(217 181 91 / 0.16), transparent 70%),
+    var(--field);
+}
+.glance {
+  border-color: rgb(217 181 91 / 0.4);
+}
+.set {
+  border-left-color: #d9b55b;
+  border-radius: 22px;
+}
+.set-n {
+  background: var(--field);
+  color: #f6e3a1;
+}
+.toc a[aria-current],
+.toc .on {
+  color: var(--gold-text);
+}
+
+/* Analytics panel and footer */
+.an {
+  border-color: var(--line);
+  border-radius: 22px;
+}
+.an-bar {
+  background: linear-gradient(90deg, #d9b55b var(--w), var(--line) var(--w));
+}
+footer {
+  border-top: 1px solid rgb(217 181 91 / 0.3);
+}
+
+/* Content rises in gently when a case study opens */
+#case:not([hidden]) .case-top .w > * {
+  animation: rise 0.8s var(--ease) both;
+}
+#case:not([hidden]) .case-top .w > *:nth-child(2) {
+  animation-delay: 0.06s;
+}
+#case:not([hidden]) .case-top .w > *:nth-child(3) {
+  animation-delay: 0.12s;
+}
+#case:not([hidden]) .case-top .w > *:nth-child(n + 4) {
+  animation-delay: 0.18s;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rot span,
+  #case:not([hidden]) .case-top .w > * {
+    animation: none;
+  }
+  .card,
+  .card .shot img,
+  .btns a::after,
+  [data-present]::after {
+    transition: none;
+  }
+  .card:hover,
+  .card:hover .shot img {
+    transform: none;
+  }
+}
+.sub,
+.process h3,
+.jobs h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.sub {
+  border-top: 1px solid rgb(217 181 91 / 0.6);
+}
+.card h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(22px, 2vw, 26px);
+  letter-spacing: -0.01em;
+}
+@media (max-width: 480px) {
+  header b {
+    font-size: 1em;
+  }
+}
