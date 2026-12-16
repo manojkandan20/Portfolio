@@ -2569,3 +2569,94 @@ html.vt-circle::view-transition-new(root) {
     animation: none;
   }
 }
+
+/* Nest's bird: the flying guide on the Nest pages */
+#flyer.bird-mode {
+  width: 92px;
+}
+.bird {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  animation: bob 2.4s ease-in-out infinite;
+}
+.bird img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+.bird .wl {
+  transform-origin: 36.5% 45.5%;
+  animation: rest-l 3.2s ease-in-out infinite;
+}
+.bird .wr {
+  transform-origin: 69.7% 45.5%;
+  animation: rest-r 3.2s ease-in-out infinite;
+}
+#flyer.moving .bird .wl,
+#flyer.flurry .bird .wl {
+  animation: flap-l 0.17s ease-in-out infinite alternate;
+}
+#flyer.moving .bird .wr,
+#flyer.flurry .bird .wr {
+  animation: flap-r 0.17s ease-in-out infinite alternate;
+}
+#flyer.moving .bird {
+  animation-duration: 0.34s;
+}
+@keyframes flap-l {
+  from {
+    transform: rotate(34deg);
+  }
+  to {
+    transform: rotate(-22deg);
+  }
+}
+@keyframes flap-r {
+  from {
+    transform: rotate(-34deg);
+  }
+  to {
+    transform: rotate(22deg);
+  }
+}
+/* Perched: wings mostly still, with a little shuffle now and then */
+@keyframes rest-l {
+  0%,
+  78%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  84% {
+    transform: rotate(18deg);
+  }
+  90% {
+    transform: rotate(-4deg);
+  }
+  95% {
+    transform: rotate(12deg);
+  }
+}
+@keyframes rest-r {
+  0%,
+  78%,
+  100% {
+    transform: rotate(6deg);
+  }
+  84% {
+    transform: rotate(-18deg);
+  }
+  90% {
+    transform: rotate(4deg);
+  }
+  95% {
+    transform: rotate(-12deg);
+  }
+}
+@media (max-width: 700px) {
+  #flyer.bird-mode {
+    width: 66px;
+  }
+}
