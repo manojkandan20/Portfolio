@@ -271,6 +271,43 @@ const CASES = {
         ]
       },
       {
+        "stage": "Discover",
+        "h": "The portal before Nest (5)",
+        "p": "Screens from the old portal that Nest replaced: dense forms, many tabs and long instructions.",
+        "img": [
+          [
+            "wf-118",
+            "Old portal",
+            1440,
+            810
+          ],
+          [
+            "wf-119",
+            "Old portal",
+            1440,
+            810
+          ],
+          [
+            "wf-120",
+            "Old portal",
+            1440,
+            810
+          ],
+          [
+            "wf-121",
+            "Old portal",
+            1440,
+            810
+          ],
+          [
+            "wf-122",
+            "Old portal",
+            1440,
+            810
+          ]
+        ]
+      },
+      {
         "stage": "Define",
         "h": "Structure",
         "p": "Ten areas sit one level below the dashboard, from the AI assistant and tasks to HR, IT, transport, approvals and analytics.",
@@ -960,6 +997,2115 @@ const CASES = {
             "Design guidelines",
             1600,
             1090
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: leave and comp off (20)",
+        "p": "Applying for leave and comp off, and each approver's view until the request closes.",
+        "img": [
+          [
+            "wf-038",
+            "Comp off pre-approval, screen 1",
+            1392,
+            862
+          ],
+          [
+            "wf-039",
+            "Comp off pre-approval, screen 2",
+            1392,
+            944
+          ],
+          [
+            "wf-040",
+            "Comp off pre-approval, screen 3",
+            1392,
+            746
+          ],
+          [
+            "wf-041",
+            "Comp off pre-approval, screen 4",
+            1392,
+            514
+          ],
+          [
+            "wf-042",
+            "Comp off pre-approval, screen 5",
+            1392,
+            514
+          ],
+          [
+            "wf-043",
+            "Complete leave approval, screen 1",
+            1440,
+            461
+          ],
+          [
+            "wf-044",
+            "Complete leave approval, screen 2",
+            1440,
+            592
+          ],
+          [
+            "wf-045",
+            "Complete leave approval, screen 3",
+            1440,
+            419
+          ],
+          [
+            "wf-046",
+            "Complete leave approval, screen 4",
+            1440,
+            1361
+          ],
+          [
+            "wf-047",
+            "Complete leave approval, screen 5",
+            1440,
+            679
+          ],
+          [
+            "wf-048",
+            "Complete leave approval, screen 6",
+            1440,
+            1377
+          ],
+          [
+            "wf-049",
+            "Complete leave approval, screen 7",
+            1440,
+            237
+          ],
+          [
+            "wf-050",
+            "Complete leave approval, screen 8",
+            1392,
+            1226
+          ],
+          [
+            "wf-051",
+            "Complete leave approval, screen 9",
+            1392,
+            1272
+          ],
+          [
+            "wf-052",
+            "Complete leave approval, screen 10",
+            1440,
+            497
+          ],
+          [
+            "wf-053",
+            "Complete leave approval, screen 11",
+            1440,
+            1615
+          ],
+          [
+            "wf-054",
+            "Complete leave approval, screen 12",
+            1440,
+            439
+          ],
+          [
+            "wf-055",
+            "Complete leave approval, screen 13",
+            1440,
+            897
+          ],
+          [
+            "wf-056",
+            "Complete leave approval, screen 14",
+            1440,
+            781
+          ],
+          [
+            "wf-057",
+            "Complete leave approval, screen 15",
+            1440,
+            110
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: joining, letters and leaving (80)",
+        "p": "From the appointment letter and pledge on day one to confirmation, HR letters, improvement plans, resignation and clearance.",
+        "img": [
+          [
+            "wf-019",
+            "Appointment letter, screen 1",
+            1392,
+            649
+          ],
+          [
+            "wf-020",
+            "Appointment letter, screen 2",
+            1392,
+            656
+          ],
+          [
+            "wf-021",
+            "Appointment letter, screen 3",
+            1392,
+            761
+          ],
+          [
+            "wf-022",
+            "Appointment letter, screen 4",
+            1392,
+            715
+          ],
+          [
+            "wf-023",
+            "Appointment letter, screen 5",
+            1392,
+            630
+          ],
+          [
+            "wf-082",
+            "Employee confirmation, screen 1",
+            1392,
+            1846
+          ],
+          [
+            "wf-083",
+            "Employee confirmation, screen 2",
+            1395,
+            1846
+          ],
+          [
+            "wf-084",
+            "Employee confirmation, screen 3",
+            1392,
+            1850
+          ],
+          [
+            "wf-085",
+            "Employee confirmation, screen 4",
+            1392,
+            2020
+          ],
+          [
+            "wf-086",
+            "Employee confirmation, screen 5",
+            1392,
+            1420
+          ],
+          [
+            "wf-087",
+            "Employee pledge, screen 1",
+            1392,
+            952
+          ],
+          [
+            "wf-088",
+            "Employee pledge, screen 2",
+            1392,
+            952
+          ],
+          [
+            "wf-169",
+            "Performance improvement plan stage1, screen 1",
+            1392,
+            1704
+          ],
+          [
+            "wf-170",
+            "Performance improvement plan stage1, screen 2",
+            1392,
+            1879
+          ],
+          [
+            "wf-171",
+            "Performance improvement plan stage1, screen 3",
+            1392,
+            1500
+          ],
+          [
+            "wf-172",
+            "Performance improvement plan stage1, screen 4",
+            1392,
+            1440
+          ],
+          [
+            "wf-173",
+            "Performance improvement plan stage2, screen 1",
+            1392,
+            1132
+          ],
+          [
+            "wf-174",
+            "Performance improvement plan stage2, screen 2",
+            1392,
+            1301
+          ],
+          [
+            "wf-175",
+            "Performance improvement plan stage2, screen 3",
+            1392,
+            1056
+          ],
+          [
+            "wf-176",
+            "Performance improvement plan stage3, screen 1",
+            1392,
+            1194
+          ],
+          [
+            "wf-177",
+            "Performance improvement plan stage3, screen 2",
+            1392,
+            1362
+          ],
+          [
+            "wf-178",
+            "Performance improvement plan stage3, screen 3",
+            1392,
+            1503
+          ],
+          [
+            "wf-179",
+            "Performance improvement plan stage3, screen 4",
+            1392,
+            1209
+          ],
+          [
+            "wf-189",
+            "Post resignation clearance, screen 1",
+            1392,
+            899
+          ],
+          [
+            "wf-190",
+            "Post resignation clearance, screen 2",
+            1392,
+            828
+          ],
+          [
+            "wf-191",
+            "Post resignation clearance, screen 3",
+            1392,
+            725
+          ],
+          [
+            "wf-192",
+            "Post resignation clearance, screen 4",
+            1392,
+            725
+          ],
+          [
+            "wf-193",
+            "Post resignation clearance, screen 5",
+            1392,
+            566
+          ],
+          [
+            "wf-194",
+            "Post resignation clearance, screen 6",
+            1392,
+            1486
+          ],
+          [
+            "wf-207",
+            "Request for HR letter, screen 1",
+            1392,
+            823
+          ],
+          [
+            "wf-208",
+            "Request for HR letter, screen 2",
+            1392,
+            642
+          ],
+          [
+            "wf-209",
+            "Request for HR letter, screen 3",
+            1392,
+            806
+          ],
+          [
+            "wf-210",
+            "Request for HR letter, screen 4",
+            1392,
+            909
+          ],
+          [
+            "wf-211",
+            "Request for HR letter, screen 5",
+            1392,
+            641
+          ],
+          [
+            "wf-212",
+            "Request for HR letter, screen 6",
+            1392,
+            903
+          ],
+          [
+            "wf-213",
+            "Request for HR letter, screen 7",
+            1392,
+            897
+          ],
+          [
+            "wf-214",
+            "Request for HR letter, screen 8",
+            1392,
+            694
+          ],
+          [
+            "wf-215",
+            "Request for HR letter, screen 9",
+            1392,
+            711
+          ],
+          [
+            "wf-216",
+            "Request for HR letter, screen 10",
+            1392,
+            555
+          ],
+          [
+            "wf-217",
+            "Request for HR letter, screen 11",
+            1392,
+            864
+          ],
+          [
+            "wf-218",
+            "Request for HR letter, screen 12",
+            1392,
+            682
+          ],
+          [
+            "wf-229",
+            "Resignation and retention of employee, screen 1",
+            1414,
+            1704
+          ],
+          [
+            "wf-230",
+            "Resignation and retention of employee, screen 2",
+            1392,
+            1842
+          ],
+          [
+            "wf-231",
+            "Resignation and retention of employee, screen 3",
+            1392,
+            6032
+          ],
+          [
+            "wf-232",
+            "Resignation and retention of employee, screen 4",
+            1392,
+            1439
+          ],
+          [
+            "wf-233",
+            "Resignation and retention of employee, screen 5",
+            1392,
+            2053
+          ],
+          [
+            "wf-234",
+            "Resignation and retention of employee, screen 6",
+            1392,
+            3928
+          ],
+          [
+            "wf-235",
+            "Resignation and retention of employee, screen 7",
+            1392,
+            1562
+          ],
+          [
+            "wf-236",
+            "Resignation and retention of employee, screen 8",
+            1392,
+            2269
+          ],
+          [
+            "wf-237",
+            "Resignation and retention of employee, screen 9",
+            1392,
+            2053
+          ],
+          [
+            "wf-238",
+            "Resignation and retention of employee, screen 10",
+            1392,
+            2884
+          ],
+          [
+            "wf-239",
+            "Resignation and retention of employee, screen 11",
+            1392,
+            2323
+          ],
+          [
+            "wf-240",
+            "Resignation and retention of employee, screen 12",
+            1392,
+            1477
+          ],
+          [
+            "wf-241",
+            "Resignation and retention of employee, screen 13",
+            1392,
+            1786
+          ],
+          [
+            "wf-242",
+            "Resignation and retention of employee, screen 14",
+            1392,
+            1417
+          ],
+          [
+            "wf-243",
+            "Resignation and retention of employee, screen 15",
+            1392,
+            2070
+          ],
+          [
+            "wf-244",
+            "Resignation and retention of employee, screen 16",
+            1392,
+            1756
+          ],
+          [
+            "wf-264",
+            "Skill management, screen 1",
+            1392,
+            1321
+          ],
+          [
+            "wf-265",
+            "Skill management, screen 2",
+            1440,
+            1613
+          ],
+          [
+            "wf-266",
+            "Skill management, screen 3",
+            1392,
+            1422
+          ],
+          [
+            "wf-267",
+            "Skill management, screen 4",
+            1392,
+            1070
+          ],
+          [
+            "wf-321",
+            "Visiting card request, screen 1",
+            1392,
+            1125
+          ],
+          [
+            "wf-322",
+            "Visiting card request, screen 2",
+            1392,
+            1182
+          ],
+          [
+            "wf-323",
+            "Visiting card request, screen 3",
+            1392,
+            898
+          ],
+          [
+            "wf-325",
+            "Work from home - security pledge, screen 1",
+            1392,
+            1069
+          ],
+          [
+            "wf-326",
+            "Work from home - security pledge, screen 2",
+            1392,
+            1309
+          ],
+          [
+            "wf-327",
+            "Work from home - security pledge, screen 3",
+            1392,
+            1117
+          ],
+          [
+            "wf-328",
+            "Work from home - security pledge, screen 1",
+            1440,
+            874
+          ],
+          [
+            "wf-329",
+            "Work from home - security pledge, screen 2",
+            1392,
+            1149
+          ],
+          [
+            "wf-330",
+            "Work from home - security pledge, screen 3",
+            1395,
+            812
+          ],
+          [
+            "wf-331",
+            "Worklet creation, screen 1",
+            1440,
+            3077
+          ],
+          [
+            "wf-332",
+            "Worklet creation, screen 2",
+            1439,
+            3249
+          ],
+          [
+            "wf-333",
+            "Worklet creation, screen 3",
+            1439,
+            3182
+          ],
+          [
+            "wf-334",
+            "Worklet creation, screen 4",
+            1439,
+            2976
+          ],
+          [
+            "wf-335",
+            "Worklet creation, screen 1",
+            1392,
+            1992
+          ],
+          [
+            "wf-336",
+            "Worklet creation, screen 2",
+            1392,
+            1962
+          ],
+          [
+            "wf-337",
+            "Zero day check-in, screen 1",
+            1392,
+            1264
+          ],
+          [
+            "wf-338",
+            "Zero day check-in, screen 2",
+            1392,
+            1240
+          ],
+          [
+            "wf-339",
+            "Zero day check-in, screen 3",
+            1392,
+            1240
+          ],
+          [
+            "wf-340",
+            "Zero day check-in, screen 4",
+            1392,
+            1400
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: awards (37)",
+        "p": "Nominating people and teams for spot, annual and excellence awards, and how each nomination is reviewed.",
+        "img": [
+          [
+            "wf-003",
+            "Annual award recommendation, screen 1",
+            1392,
+            1750
+          ],
+          [
+            "wf-004",
+            "Annual award recommendation, screen 2",
+            1392,
+            1673
+          ],
+          [
+            "wf-005",
+            "Annual award recommendation, screen 3",
+            1392,
+            1258
+          ],
+          [
+            "wf-006",
+            "Annual award recommendation, screen 4",
+            1392,
+            1108
+          ],
+          [
+            "wf-007",
+            "Annual award recommendation, screen 5",
+            1395,
+            1388
+          ],
+          [
+            "wf-008",
+            "Annual award recommendation, screen 6",
+            1392,
+            1618
+          ],
+          [
+            "wf-009",
+            "Annual award recommendation, screen 7",
+            1392,
+            1178
+          ],
+          [
+            "wf-010",
+            "Annual award recommendation, screen 8",
+            1392,
+            1418
+          ],
+          [
+            "wf-011",
+            "Annual award recommendation, screen 9",
+            1395,
+            1750
+          ],
+          [
+            "wf-012",
+            "Annual award recommendation, screen 10",
+            1392,
+            1522
+          ],
+          [
+            "wf-268",
+            "Spot award request, screen 1",
+            1392,
+            699
+          ],
+          [
+            "wf-269",
+            "Spot award request, screen 2",
+            1392,
+            861
+          ],
+          [
+            "wf-270",
+            "Spot award request, screen 3",
+            1392,
+            884
+          ],
+          [
+            "wf-271",
+            "Spot award request, screen 4",
+            1392,
+            815
+          ],
+          [
+            "wf-272",
+            "Spot award request, screen 5",
+            1392,
+            861
+          ],
+          [
+            "wf-273",
+            "Spot award request, screen 6",
+            1392,
+            861
+          ],
+          [
+            "wf-274",
+            "Spot award request, screen 7",
+            1392,
+            981
+          ],
+          [
+            "wf-275",
+            "Spot award request, screen 1",
+            1392,
+            862
+          ],
+          [
+            "wf-276",
+            "Spot award request, screen 2",
+            1392,
+            1004
+          ],
+          [
+            "wf-277",
+            "Spot award request, screen 3",
+            1392,
+            1007
+          ],
+          [
+            "wf-278",
+            "Spot award request, screen 4",
+            1392,
+            1093
+          ],
+          [
+            "wf-279",
+            "Spot award request, screen 5",
+            1392,
+            815
+          ],
+          [
+            "wf-280",
+            "Spot award request, screen 6",
+            1392,
+            935
+          ],
+          [
+            "wf-281",
+            "Spot award request, screen 7",
+            1392,
+            866
+          ],
+          [
+            "wf-282",
+            "SRIB excellent award, screen 1",
+            1392,
+            1355
+          ],
+          [
+            "wf-283",
+            "SRIB excellent award, screen 2",
+            1392,
+            1410
+          ],
+          [
+            "wf-284",
+            "SRIB excellent award, screen 3",
+            1392,
+            1405
+          ],
+          [
+            "wf-285",
+            "SRIB excellent award, screen 4",
+            1392,
+            1839
+          ],
+          [
+            "wf-286",
+            "SRIB excellent award, screen 5",
+            1392,
+            1660
+          ],
+          [
+            "wf-287",
+            "SRIB excellent award, screen 6",
+            1392,
+            1687
+          ],
+          [
+            "wf-288",
+            "SRIB excellent award, screen 7",
+            1392,
+            1816
+          ],
+          [
+            "wf-289",
+            "SRIB excellent award, screen 8",
+            1392,
+            1826
+          ],
+          [
+            "wf-290",
+            "SRIB excellent award, screen 9",
+            1392,
+            1736
+          ],
+          [
+            "wf-291",
+            "SRIB excellent award, screen 10",
+            1392,
+            1543
+          ],
+          [
+            "wf-292",
+            "SRIB excellent award, screen 11",
+            1392,
+            1496
+          ],
+          [
+            "wf-293",
+            "SRIB excellent award, screen 12",
+            1392,
+            1146
+          ],
+          [
+            "wf-294",
+            "SRIB excellent award, screen 13",
+            1392,
+            798
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: health, fitness and day care (25)",
+        "p": "Health check-ups, physiotherapy, gym and group exercise registration, and day care reimbursement.",
+        "img": [
+          [
+            "wf-013",
+            "Annual health checkup, screen 1",
+            1440,
+            605
+          ],
+          [
+            "wf-014",
+            "Annual health checkup, screen 2",
+            1392,
+            1418
+          ],
+          [
+            "wf-015",
+            "Annual health checkup, screen 3",
+            1392,
+            1461
+          ],
+          [
+            "wf-016",
+            "Annual health checkup, screen 4",
+            1392,
+            1510
+          ],
+          [
+            "wf-017",
+            "Annual health checkup, screen 5",
+            1392,
+            1185
+          ],
+          [
+            "wf-018",
+            "Annual health checkup, screen 6",
+            1392,
+            1038
+          ],
+          [
+            "wf-060",
+            "Day care support reimbursement for OS, screen 1",
+            1393,
+            1180
+          ],
+          [
+            "wf-061",
+            "Day care support reimbursement for OS, screen 2",
+            1393,
+            904
+          ],
+          [
+            "wf-062",
+            "Day care support reimbursement for OS, screen 3",
+            1393,
+            671
+          ],
+          [
+            "wf-063",
+            "Day care support reimbursement(no note), state 1, employee initiation",
+            1440,
+            1603
+          ],
+          [
+            "wf-064",
+            "Day care support reimbursement, screen 1",
+            1392,
+            1316
+          ],
+          [
+            "wf-065",
+            "Day care support reimbursement, screen 2",
+            1392,
+            1084
+          ],
+          [
+            "wf-066",
+            "Day care support reimbursement, state 2, HR approval",
+            1440,
+            1381
+          ],
+          [
+            "wf-094",
+            "Fitness email 1",
+            1440,
+            1132
+          ],
+          [
+            "wf-095",
+            "Fitness email notification 1",
+            1000,
+            1550
+          ],
+          [
+            "wf-096",
+            "Fitness email notification 2",
+            1000,
+            1376
+          ],
+          [
+            "wf-112",
+            "Gym registration group exercise, state 1, employee",
+            1440,
+            1508
+          ],
+          [
+            "wf-113",
+            "Gym registration gym, state 1, employee",
+            1440,
+            1324
+          ],
+          [
+            "wf-114",
+            "Gym registration gym, state 1, employee",
+            1440,
+            1201
+          ],
+          [
+            "wf-183",
+            "Physiotherapy service request, screen 1",
+            1440,
+            1126
+          ],
+          [
+            "wf-184",
+            "Physiotherapy service request, screen 2",
+            1440,
+            1236
+          ],
+          [
+            "wf-185",
+            "Physiotherapy service request, screen 3",
+            1440,
+            1113
+          ],
+          [
+            "wf-186",
+            "Physiotherapy service request, screen 4",
+            1440,
+            1146
+          ],
+          [
+            "wf-187",
+            "Physiotherapy service request, screen 5",
+            1440,
+            2895
+          ],
+          [
+            "wf-188",
+            "Physiotherapy service request, screen 6",
+            1440,
+            2784
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: transport and travel (54)",
+        "p": "Bus passes, temporary passes, cabs, transport requests and invitation and visa processing.",
+        "img": [
+          [
+            "wf-024",
+            "Bus pass request, screen 1",
+            1392,
+            984
+          ],
+          [
+            "wf-025",
+            "Bus pass request, screen 2",
+            1392,
+            980
+          ],
+          [
+            "wf-026",
+            "Bus pass request, screen 3",
+            1392,
+            1163
+          ],
+          [
+            "wf-027",
+            "Bus pass request, screen 4",
+            1392,
+            990
+          ],
+          [
+            "wf-028",
+            "Bus pass request, screen 5",
+            1392,
+            1332
+          ],
+          [
+            "wf-029",
+            "Bus pass request, state 1, shuttle bus registration",
+            1440,
+            1454
+          ],
+          [
+            "wf-030",
+            "Bus pass request, state 1, shuttle bus registration",
+            1440,
+            2117
+          ],
+          [
+            "wf-031",
+            "Bus pass request, state 2, shuttle bus registration transport desk approve",
+            1440,
+            1444
+          ],
+          [
+            "wf-032",
+            "Cab service request, screen 1",
+            1416,
+            1258
+          ],
+          [
+            "wf-033",
+            "Cab service request, screen 2",
+            1394,
+            1622
+          ],
+          [
+            "wf-034",
+            "Cab service request, screen 3",
+            1440,
+            1392
+          ],
+          [
+            "wf-035",
+            "Cab service request, screen 4",
+            1413,
+            1335
+          ],
+          [
+            "wf-036",
+            "Cab service request, screen 5",
+            1439,
+            1716
+          ],
+          [
+            "wf-037",
+            "Cab service request, screen 6",
+            1439,
+            1372
+          ],
+          [
+            "wf-127",
+            "Invitation and visa processing(for me), state 1, employee",
+            1440,
+            2348
+          ],
+          [
+            "wf-128",
+            "Invitation and visa processing, screen 1",
+            1392,
+            1915
+          ],
+          [
+            "wf-129",
+            "Invitation and visa processing, screen 2",
+            1392,
+            1588
+          ],
+          [
+            "wf-130",
+            "Invitation and visa processing, screen 3",
+            1392,
+            804
+          ],
+          [
+            "wf-131",
+            "Invitation and visa processing, screen 4",
+            1392,
+            1786
+          ],
+          [
+            "wf-132",
+            "Invitation and visa processing, screen 5",
+            1392,
+            1936
+          ],
+          [
+            "wf-133",
+            "Invitation and visa processing, screen 6",
+            1392,
+            2163
+          ],
+          [
+            "wf-134",
+            "Invitation and visa processing, screen 7",
+            1392,
+            2036
+          ],
+          [
+            "wf-135",
+            "Invitation and visa processing, screen 8",
+            1392,
+            1940
+          ],
+          [
+            "wf-136",
+            "Invitation and visa processing, screen 1",
+            1392,
+            2063
+          ],
+          [
+            "wf-137",
+            "Invitation and visa processing, screen 2",
+            1392,
+            1751
+          ],
+          [
+            "wf-138",
+            "Invitation and visa processing, screen 3",
+            1392,
+            791
+          ],
+          [
+            "wf-139",
+            "Invitation and visa processing, screen 4",
+            1392,
+            1882
+          ],
+          [
+            "wf-140",
+            "Invitation and visa processing, screen 5",
+            1392,
+            2088
+          ],
+          [
+            "wf-141",
+            "Invitation and visa processing, screen 6",
+            1392,
+            2223
+          ],
+          [
+            "wf-142",
+            "Invitation and visa processing, screen 7",
+            1392,
+            2110
+          ],
+          [
+            "wf-143",
+            "Invitation and visa processing, screen 8",
+            1392,
+            1849
+          ],
+          [
+            "wf-295",
+            "Temporary bus pass-drop",
+            1440,
+            955
+          ],
+          [
+            "wf-296",
+            "Temporary bus pass-note",
+            1440,
+            997
+          ],
+          [
+            "wf-297",
+            "Transport request, screen 1",
+            975,
+            815
+          ],
+          [
+            "wf-298",
+            "Transport request, screen 2",
+            976,
+            1223
+          ],
+          [
+            "wf-299",
+            "Transport request, screen 3",
+            975,
+            987
+          ],
+          [
+            "wf-300",
+            "Transport request, screen 4",
+            975,
+            968
+          ],
+          [
+            "wf-301",
+            "Transport request, screen 5",
+            975,
+            852
+          ],
+          [
+            "wf-302",
+            "Transport request, screen 6",
+            975,
+            852
+          ],
+          [
+            "wf-303",
+            "Transport request, screen 7",
+            975,
+            743
+          ],
+          [
+            "wf-304",
+            "Transport request, screen 8",
+            975,
+            871
+          ],
+          [
+            "wf-305",
+            "Transport request, screen 9",
+            975,
+            967
+          ],
+          [
+            "wf-306",
+            "Transport request, screen 10",
+            975,
+            821
+          ],
+          [
+            "wf-307",
+            "Transport request, screen 11",
+            975,
+            995
+          ],
+          [
+            "wf-308",
+            "Transport request, screen 12",
+            975,
+            1364
+          ],
+          [
+            "wf-309",
+            "Transport request, screen 13",
+            975,
+            724
+          ],
+          [
+            "wf-310",
+            "Transport request, screen 14",
+            975,
+            725
+          ],
+          [
+            "wf-311",
+            "Transport request, screen 15",
+            975,
+            903
+          ],
+          [
+            "wf-312",
+            "Transport request, screen 16",
+            975,
+            1095
+          ],
+          [
+            "wf-313",
+            "Transport request, screen 17",
+            975,
+            1372
+          ],
+          [
+            "wf-314",
+            "Transport request, screen 18",
+            975,
+            887
+          ],
+          [
+            "wf-315",
+            "Transport request, screen 19",
+            975,
+            578
+          ],
+          [
+            "wf-316",
+            "Transport request, screen 20",
+            975,
+            890
+          ],
+          [
+            "wf-317",
+            "Transport request, screen 21",
+            974,
+            837
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: outsourced staff (14)",
+        "p": "Weekly activities, resource evaluation and deregistration for outsourced staff.",
+        "img": [
+          [
+            "wf-155",
+            "OS deregistration, screen 1",
+            1392,
+            1262
+          ],
+          [
+            "wf-156",
+            "OS deregistration, screen 2",
+            1392,
+            1384
+          ],
+          [
+            "wf-157",
+            "OS deregistration, screen 3",
+            1392,
+            1111
+          ],
+          [
+            "wf-158",
+            "OS deregistration, screen 4",
+            1392,
+            1309
+          ],
+          [
+            "wf-159",
+            "OS deregistration, screen 5",
+            1392,
+            1225
+          ],
+          [
+            "wf-160",
+            "OS deregistration, screen 6",
+            1392,
+            1184
+          ],
+          [
+            "wf-161",
+            "OS deregistration, screen 7",
+            1392,
+            1087
+          ],
+          [
+            "wf-162",
+            "OS deregistration, screen 8",
+            1392,
+            2241
+          ],
+          [
+            "wf-163",
+            "OS deregistration, screen 9",
+            1392,
+            1901
+          ],
+          [
+            "wf-164",
+            "OS resource evaluation, screen 1",
+            1392,
+            1262
+          ],
+          [
+            "wf-165",
+            "OS resource evaluation, screen 2",
+            1392,
+            1448
+          ],
+          [
+            "wf-166",
+            "OS resource evaluation, screen 3",
+            1392,
+            638
+          ],
+          [
+            "wf-167",
+            "OS-Weekly activities, screen 1",
+            1392,
+            1617
+          ],
+          [
+            "wf-168",
+            "OS-Weekly activities, screen 2",
+            1392,
+            1617
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: IT assets and access (64)",
+        "p": "Creating, allocating, repairing and disposing of assets, laptops on day zero, SIM cards, data stores, Wi-Fi and VM access, and dataset requests.",
+        "img": [
+          [
+            "wf-001",
+            "Accessory request, screen 1",
+            1392,
+            866
+          ],
+          [
+            "wf-002",
+            "Accessory request, screen 2",
+            1392,
+            706
+          ],
+          [
+            "wf-058",
+            "Data store access",
+            819,
+            690
+          ],
+          [
+            "wf-059",
+            "Data store access",
+            819,
+            690
+          ],
+          [
+            "wf-067",
+            "DMT asset management review, screen 1",
+            1440,
+            1551
+          ],
+          [
+            "wf-068",
+            "DMT asset management review, screen 2",
+            1440,
+            1637
+          ],
+          [
+            "wf-069",
+            "DMT asset management review, screen 3",
+            1440,
+            1301
+          ],
+          [
+            "wf-070",
+            "DMT datapoint allocation, screen 1",
+            1440,
+            972
+          ],
+          [
+            "wf-071",
+            "DMT datapoint allocation, screen 2",
+            1440,
+            860
+          ],
+          [
+            "wf-072",
+            "DMT new dataset request, screen 1",
+            1440,
+            1556
+          ],
+          [
+            "wf-073",
+            "DMT new dataset request, screen 2",
+            1440,
+            1556
+          ],
+          [
+            "wf-074",
+            "DMT new dataset request, screen 3",
+            1440,
+            2319
+          ],
+          [
+            "wf-075",
+            "DMT new dataset request, screen 4",
+            1440,
+            2140
+          ],
+          [
+            "wf-076",
+            "DMT new dataset request, screen 5",
+            1440,
+            1270
+          ],
+          [
+            "wf-077",
+            "DMT new dataset request, screen 6",
+            1440,
+            2247
+          ],
+          [
+            "wf-078",
+            "DMT new dataset request, screen 7",
+            1440,
+            2649
+          ],
+          [
+            "wf-079",
+            "DMT new dataset request, screen 8",
+            1440,
+            3183
+          ],
+          [
+            "wf-115",
+            "Hardware sample verification, screen 1",
+            1392,
+            839
+          ],
+          [
+            "wf-116",
+            "Hardware sample verification, screen 2",
+            1392,
+            839
+          ],
+          [
+            "wf-117",
+            "Hardware sample verification, screen 3",
+            1392,
+            611
+          ],
+          [
+            "wf-144",
+            "IT store disposal request, screen 1",
+            1392,
+            939
+          ],
+          [
+            "wf-145",
+            "IT store disposal request, screen 2",
+            1392,
+            939
+          ],
+          [
+            "wf-146",
+            "IT store disposal request, screen 3",
+            1392,
+            939
+          ],
+          [
+            "wf-147",
+            "Jupiter request",
+            819,
+            781
+          ],
+          [
+            "wf-148",
+            "Mobi connect or jupiter request",
+            819,
+            781
+          ],
+          [
+            "wf-149",
+            "Mobi connect request",
+            819,
+            702
+          ],
+          [
+            "wf-195",
+            "Request for accessory creation, screen 1",
+            1392,
+            994
+          ],
+          [
+            "wf-196",
+            "Request for accessory creation, screen 2",
+            1392,
+            664
+          ],
+          [
+            "wf-197",
+            "Request for accessory creation, screen 3",
+            1392,
+            505
+          ],
+          [
+            "wf-198",
+            "Request for asset allocation, screen 1",
+            1392,
+            939
+          ],
+          [
+            "wf-199",
+            "Request for asset allocation, screen 2",
+            1392,
+            1000
+          ],
+          [
+            "wf-200",
+            "Request for asset allocation, screen 3",
+            1392,
+            1224
+          ],
+          [
+            "wf-201",
+            "Request for asset allocation, screen 4",
+            1392,
+            782
+          ],
+          [
+            "wf-202",
+            "Request for asset allocation, screen 5",
+            1392,
+            782
+          ],
+          [
+            "wf-203",
+            "Request for asset allocation, screen 6",
+            1392,
+            782
+          ],
+          [
+            "wf-204",
+            "Request for asset creation, screen 1",
+            1440,
+            1136
+          ],
+          [
+            "wf-205",
+            "Request for asset creation, screen 2",
+            1406,
+            608
+          ],
+          [
+            "wf-206",
+            "Request for asset creation, screen 3",
+            1406,
+            432
+          ],
+          [
+            "wf-219",
+            "Request for repair replacement, screen 1",
+            1392,
+            751
+          ],
+          [
+            "wf-220",
+            "Request for repair replacement, screen 2",
+            1392,
+            1032
+          ],
+          [
+            "wf-221",
+            "Request for repair replacement, screen 3",
+            1392,
+            1256
+          ],
+          [
+            "wf-222",
+            "Request for repair replacement, screen 4",
+            1392,
+            1256
+          ],
+          [
+            "wf-223",
+            "Request for repair replacement, screen 5",
+            1392,
+            1438
+          ],
+          [
+            "wf-224",
+            "Request for repair replacement, screen 6",
+            1392,
+            1665
+          ],
+          [
+            "wf-225",
+            "Request for repair replacement, screen 7",
+            1392,
+            1231
+          ],
+          [
+            "wf-226",
+            "Request for repair replacement, screen 8",
+            1392,
+            1869
+          ],
+          [
+            "wf-227",
+            "Request for repair replacement, screen 9",
+            1392,
+            1552
+          ],
+          [
+            "wf-228",
+            "Request for repair replacement, screen 10",
+            1392,
+            1658
+          ],
+          [
+            "wf-255",
+            "Sim card purchase, screen 1",
+            1392,
+            1150
+          ],
+          [
+            "wf-256",
+            "Sim card purchase, screen 2",
+            1392,
+            1150
+          ],
+          [
+            "wf-257",
+            "Sim card purchase, screen 3",
+            1392,
+            1358
+          ],
+          [
+            "wf-258",
+            "Sim card purchase, screen 4",
+            1392,
+            970
+          ],
+          [
+            "wf-259",
+            "Sim card transfer, screen 1",
+            1392,
+            854
+          ],
+          [
+            "wf-260",
+            "Sim card transfer, screen 2",
+            1392,
+            816
+          ],
+          [
+            "wf-261",
+            "Sim card transfer, screen 3",
+            1392,
+            716
+          ],
+          [
+            "wf-262",
+            "Sim card transfer, screen 4",
+            1392,
+            901
+          ],
+          [
+            "wf-263",
+            "Sim card transfer, screen 5",
+            1392,
+            901
+          ],
+          [
+            "wf-324",
+            "VM connect - glass",
+            1440,
+            689
+          ],
+          [
+            "wf-341",
+            "Zero day laptop, screen 1",
+            1396,
+            1676
+          ],
+          [
+            "wf-342",
+            "Zero day laptop, screen 2",
+            1392,
+            1404
+          ],
+          [
+            "wf-343",
+            "Zero day laptop, screen 3",
+            1392,
+            848
+          ],
+          [
+            "wf-344",
+            "Zero day laptop, screen 4",
+            1392,
+            989
+          ],
+          [
+            "wf-345",
+            "Zero day laptop, screen 1",
+            1392,
+            852
+          ],
+          [
+            "wf-346",
+            "Zero day laptop, screen 2",
+            1392,
+            1408
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: security and compliance (29)",
+        "p": "Security exceptions, shared access, unauthorised software, phishing training, NDAs, incident reports and compliance tracking.",
+        "img": [
+          [
+            "wf-089",
+            "Finance compliance tracker, screen 1",
+            1392,
+            665
+          ],
+          [
+            "wf-090",
+            "Finance compliance tracker, screen 2",
+            1392,
+            957
+          ],
+          [
+            "wf-091",
+            "Finance compliance tracker, screen 3",
+            1392,
+            1126
+          ],
+          [
+            "wf-092",
+            "Finance compliance tracker, screen 4",
+            1392,
+            1126
+          ],
+          [
+            "wf-093",
+            "Finance compliance tracker, screen 5",
+            1392,
+            1126
+          ],
+          [
+            "wf-123",
+            "Incident report, screen 1",
+            1440,
+            904
+          ],
+          [
+            "wf-124",
+            "Incident report, screen 2",
+            1392,
+            1407
+          ],
+          [
+            "wf-125",
+            "Incident report, screen 3",
+            1392,
+            1758
+          ],
+          [
+            "wf-126",
+            "Incident report, screen 4",
+            1392,
+            1516
+          ],
+          [
+            "wf-150",
+            "NDA, screen 1",
+            1392,
+            888
+          ],
+          [
+            "wf-151",
+            "NDA, screen 2",
+            1392,
+            623
+          ],
+          [
+            "wf-152",
+            "NDA, state 1, employee agreement",
+            1440,
+            1232
+          ],
+          [
+            "wf-153",
+            "NDA, state 2, report",
+            1440,
+            1043
+          ],
+          [
+            "wf-180",
+            "Phishing awareness training, screen 1",
+            1392,
+            1055
+          ],
+          [
+            "wf-181",
+            "Phishing awareness training, screen 2",
+            1392,
+            1122
+          ],
+          [
+            "wf-182",
+            "Phishing awareness training, screen 3",
+            1392,
+            1162
+          ],
+          [
+            "wf-245",
+            "SBPA, screen 1",
+            1392,
+            1257
+          ],
+          [
+            "wf-246",
+            "SBPA, screen 2",
+            1392,
+            1843
+          ],
+          [
+            "wf-247",
+            "SBPA, screen 3",
+            1392,
+            1486
+          ],
+          [
+            "wf-248",
+            "SBPA, screen 4",
+            1392,
+            1500
+          ],
+          [
+            "wf-249",
+            "Security exception request, screen 1",
+            1392,
+            1880
+          ],
+          [
+            "wf-250",
+            "Security exception request, screen 2",
+            1392,
+            1906
+          ],
+          [
+            "wf-251",
+            "Security exception request, screen 3",
+            1392,
+            1372
+          ],
+          [
+            "wf-252",
+            "Security exception request, state 1, employee submit",
+            1440,
+            2163
+          ],
+          [
+            "wf-253",
+            "Security exception request, state 1, employee submit",
+            1440,
+            1894
+          ],
+          [
+            "wf-254",
+            "Shared access, screen 1",
+            1407,
+            1370
+          ],
+          [
+            "wf-318",
+            "Unauthorized software installation, screen 1",
+            1392,
+            679
+          ],
+          [
+            "wf-319",
+            "Unauthorized software installation, screen 2",
+            1392,
+            769
+          ],
+          [
+            "wf-320",
+            "Unauthorized software installation, screen 3",
+            1393,
+            1076
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Workflow screens: notifications and details (18)",
+        "p": "Workflow emails and notifications, the work declaration editor, room booking and logo explorations.",
+        "img": [
+          [
+            "wf-080",
+            "Email notification",
+            809,
+            530
+          ],
+          [
+            "wf-081",
+            "Email notification",
+            809,
+            530
+          ],
+          [
+            "wf-097",
+            "Work declaration editor",
+            1344,
+            515
+          ],
+          [
+            "wf-098",
+            "Work declaration editor, expanded",
+            1344,
+            651
+          ],
+          [
+            "wf-099",
+            "Book a room",
+            632,
+            632
+          ],
+          [
+            "wf-100",
+            "Gym deregistration, screen 1",
+            1440,
+            1163
+          ],
+          [
+            "wf-101",
+            "Gym deregistration, screen 2",
+            1440,
+            1461
+          ],
+          [
+            "wf-102",
+            "Gym deregistration, screen 3",
+            1440,
+            908
+          ],
+          [
+            "wf-103",
+            "Gym deregistration, screen 4",
+            1423,
+            1208
+          ],
+          [
+            "wf-104",
+            "Gym deregistration, screen 5",
+            1440,
+            1202
+          ],
+          [
+            "wf-105",
+            "Gym deregistration, screen 6",
+            1440,
+            1018
+          ],
+          [
+            "wf-106",
+            "Gym deregistration, screen 7",
+            1440,
+            1073
+          ],
+          [
+            "wf-107",
+            "Gym deregistration, screen 8",
+            1439,
+            840
+          ],
+          [
+            "wf-108",
+            "Gym deregistration, screen 9",
+            1440,
+            1162
+          ],
+          [
+            "wf-109",
+            "Gym deregistration, screen 10",
+            1440,
+            1310
+          ],
+          [
+            "wf-110",
+            "Gym deregistration, screen 11",
+            1440,
+            1260
+          ],
+          [
+            "wf-111",
+            "Gym deregistration, screen 12",
+            1439,
+            1045
+          ],
+          [
+            "wf-154",
+            "Nest logo explorations",
+            1338,
+            659
           ]
         ]
       },
