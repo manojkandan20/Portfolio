@@ -3,116 +3,179 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Résumé | Manoj Kandan Mohan</title>
-    <meta name="description" content="Résumé of Manoj Kandan Mohan, lead UX and product designer in Bangalore." />
+    <title>Manoj Kandan Mohan | Lead Product Designer Résumé</title>
+    <meta name="description" content="Résumé of Manoj Kandan Mohan, Lead Product Designer for Generative AI and B2B SaaS, Bangalore." />
     <link rel="canonical" href="https://manojkandan.vercel.app/resume.html" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <style>
-      :root { --ink: #11131a; --mute: #4b5163; --blue: #1540d8; --line: #d9dce4; }
+      :root { --ink: #111; --mute: #333; --blue: #1f4fbf; }
       * { box-sizing: border-box; }
-      body { margin: 0; font: 15px/1.5 "Segoe UI", Arial, Helvetica, sans-serif; color: var(--ink); background: #eef0f5; }
-      .page { max-width: 820px; margin: 24px auto; padding: 40px 48px; background: #fff; border-radius: 12px; }
-      .bar { max-width: 820px; margin: 24px auto 0; display: flex; gap: 12px; flex-wrap: wrap; }
-      .bar a { padding: 10px 16px; border-radius: 8px; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none; }
+      body { margin: 0; font: 15px/1.5 Arial, Helvetica, sans-serif; color: var(--ink); background: #eef0f5; }
+      .page { max-width: 840px; margin: 20px auto; padding: 40px 48px; background: #fff; border-radius: 10px; }
+      .bar { max-width: 840px; margin: 20px auto 0; display: flex; gap: 12px; flex-wrap: wrap; }
+      .bar a { padding: 10px 16px; border-radius: 8px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; }
       .bar a + a { background: #fff; color: var(--blue); box-shadow: inset 0 0 0 1.5px var(--blue); }
-      h1 { margin: 0; font-size: 30px; line-height: 1.15; }
-      .role { margin: 4px 0 10px; font-size: 17px; font-weight: 600; color: var(--blue); }
-      .contact { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; list-style: none; color: var(--mute); }
-      .contact a { color: inherit; }
-      h2 { margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--ink); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
-      p { margin: 0 0 6px; }
-      .job { display: grid; grid-template-columns: 150px 1fr; gap: 2px 16px; margin-bottom: 8px; break-inside: avoid; }
-      .job .when { color: var(--mute); font-size: 14px; }
-      .job h3 { margin: 0; font-size: 15px; }
-      .job p { color: var(--mute); }
-      ul.dots { margin: 0; padding-left: 18px; }
-      ul.dots li { margin-bottom: 4px; }
-      .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; }
-      .skills b { display: block; }
-      .skills span { color: var(--mute); }
+      h1 { margin: 0; font-size: 28px; text-align: center; }
+      .title { margin: 4px 0 6px; font-size: 15px; font-weight: 700; color: var(--blue); text-align: center; }
+      .contact { margin: 0; text-align: center; color: var(--mute); font-size: 14px; }
+      .contact a { color: var(--blue); }
+      h2 { margin: 18px 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid var(--blue); color: var(--blue); font-size: 15px; text-transform: uppercase; letter-spacing: 0.03em; }
+      h3 { margin: 10px 0 0; font-size: 14.5px; display: flex; justify-content: space-between; gap: 12px; }
+      h3 span { white-space: nowrap; }
+      .org { margin: 0; font-style: italic; color: var(--mute); }
+      p { margin: 0 0 4px; }
+      ul { margin: 3px 0 0; padding-left: 18px; }
+      li { margin-bottom: 2px; }
+      .sk p { margin-bottom: 3px; }
       @media (max-width: 640px) {
-        .page { padding: 24px 20px; margin: 12px; }
-        .job, .skills { grid-template-columns: 1fr; }
+        .page { padding: 22px 18px; margin: 10px; }
+        h3 { flex-direction: column; gap: 0; }
       }
-      @page { size: A4; margin: 10mm 13mm; }
+      @page { size: A4; margin: 11mm 13mm; }
       @media print {
-        body { background: #fff; font-size: 11px; line-height: 1.36; }
+        body { background: #fff; font-size: 10.6px; line-height: 1.38; }
         .bar { display: none; }
         .page { margin: 0; padding: 0; max-width: none; border-radius: 0; }
-        h1 { font-size: 24px; }
-        .role { font-size: 14px; }
-        h2 { margin: 10px 0 5px; font-size: 11px; }
-        .job { grid-template-columns: 120px 1fr; margin-bottom: 3px; }
-        .job .when { font-size: 11px; }
-        .job h3 { font-size: 12px; }
-        a { color: inherit; text-decoration: none; }
+        h1 { font-size: 21px; }
+        .title, .contact { font-size: 10.8px; }
+        h2 { margin: 9px 0 4px; font-size: 11.5px; }
+        h3 { margin: 6px 0 0; font-size: 10.9px; }
+        a { color: var(--blue); }
       }
     </style>
   </head>
   <body>
     <nav class="bar" aria-label="Résumé actions">
-      <a href="resume.pdf" download>Download PDF</a><a href="./">Back to the portfolio</a>
+      <a href="resume.pdf" download="Manoj-Kandan-Mohan-Lead-Product-Designer-Resume.pdf">Download PDF</a><a href="./">Back to the portfolio</a>
     </nav>
     <main class="page">
-      <header>
-        <h1>Manoj Kandan Mohan</h1>
-        <p class="role">Lead UX and product designer · AI and enterprise software</p>
-        <ul class="contact">
-          <li>Bangalore, India</li>
-          <li><a href="mailto:manojkandan20@gmail.com">manojkandan20@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/manoj-kandan-mohan-9940a870">linkedin.com/in/manoj-kandan-mohan-9940a870</a></li>
-          <li><a href="https://manojkandan.vercel.app">manojkandan.vercel.app</a></li>
-        </ul>
-      </header>
+      <h1>Manoj Kandan Mohan</h1>
+      <p class="title">Lead Product Designer | Generative AI &amp; B2B SaaS | Design Leadership | AI-Native Product Builder</p>
+      <p class="contact">Bangalore, India<!--PHONE--> | <a href="mailto:manojkandan20@gmail.com">manojkandan20@gmail.com</a></p>
+      <p class="contact">LinkedIn: <a href="https://linkedin.com/in/manoj-kandan-mohan-9940a870">https://linkedin.com/in/manoj-kandan-mohan-9940a870</a> | Portfolio: <a href="https://manojkandan.vercel.app">https://manojkandan.vercel.app</a></p>
+      <p class="contact">Live apps: Ahara <a href="https://manojkandan20-ahara.expo.app">https://manojkandan20-ahara.expo.app</a> | Yatra Explorer <a href="https://yatra-explorer.vercel.app">https://yatra-explorer.vercel.app</a></p>
 
-      <section>
-        <h2>Summary</h2>
-        <p>
-          Lead UX and product designer with 10+ years in enterprise platforms, conversational AI and data
-          dashboards, for teams including Samsung R&amp;D Institute, World Bank Group, Skillsoft, British Telecom
-          and Philips Healthcare. I take products from research to shipped screens: interviews and analytics,
-          flows and information architecture, high-fidelity design, design systems, testing and design QA.
-          Available full-time; open to relocating within India or working remotely.
-        </p>
-      </section>
+      <h2>Professional Summary</h2>
+      <p>
+        Lead Product Designer with 10+ years of end-to-end product design experience across B2B and Enterprise SaaS, Generative
+        AI (LLM) and Agentic AI products, design systems, and data-driven user experiences in fintech, cybersecurity, EdTech,
+        healthcare, telecom, and automotive. Leads design from research and discovery to launch: designed trustworthy
+        human-in-the-loop (HITL) AI patterns that raised enterprise productivity by 30%+, cut usability drop-off by 25%, and
+        mentored a team of 3 designers through regular design reviews at Samsung R&amp;D Institute. Works AI-natively every day,
+        designing and prototyping with LLMs; designed and shipped two live consumer apps end to end with Claude: Ahara, an AI
+        health and nutrition app (React Native, Expo, Supabase), and Yatra Explorer, an offline-first, multilingual AI travel guide
+        (Progressive Web App and Android, on Vercel).
+      </p>
 
-      <section>
-        <h2>Selected work</h2>
-        <ul class="dots">
-          <li><b>Nest, AI employee workspace (Samsung R&amp;D Institute):</b> led design of the platform and its AI agents for HR, IT, transport and approvals; 25 user interviews; usability testing reported a 96% task success rate and a SUS score of 91.</li>
-          <li><b>Verano, executive briefing:</b> redesigned a monthly business review dashboard so leaders can see what matters within two minutes of opening it.</li>
-          <li><b>Percipio (Skillsoft):</b> led product UX strategy for an enterprise learning platform with 5M+ active learners.</li>
-          <li><b>World Bank Group investment platforms (Mindtree):</b> clearer financial dashboards and simpler regulatory workflows.</li>
-        </ul>
-      </section>
+      <h2>Skills</h2>
+      <div class="sk">
+        <p><b>Product &amp; UX Design:</b> Product Design, UX Design, UI Design, User-Centered Design, End-to-End Product Design, Mobile-First Design, Enterprise SaaS, B2B Platforms, Consumer Mobile Apps, Information Architecture, User Flows, Wireframing, Prototyping, Interaction Design, Data Visualization</p>
+        <p><b>AI &amp; Emerging Tech:</b> Generative AI / LLM UI Patterns, Agentic AI Interfaces, Agent Workflows, Conversational UX, AI Companions, Multi-Modal UX, Human-in-the-Loop (HITL), Prompt Architecture, Explainable AI (XAI), Trust &amp; Transparency in AI, AI Prototyping</p>
+        <p><b>AI-Assisted Building:</b> Claude, React Native (Expo), Supabase, Progressive Web Apps (PWA), Offline-First Design, Vercel, Localization (i18n), Razorpay Payments</p>
+        <p><b>Design Systems &amp; Accessibility:</b> Design Systems, Component Libraries, Design Tokens, Component Library Governance, Material Design 3, WCAG 2.2 AA/AAA, Accessibility</p>
+        <p><b>Research &amp; Analytics:</b> User Research, Usability Testing, Heuristic Evaluation, Journey Mapping, Behavioral Analytics, Quantitative Analysis, Qualitative Analysis, KPI Analysis, User/Product Metrics</p>
+        <p><b>Leadership &amp; Collaboration:</b> Product Strategy, Design Strategy, Design Leadership, Design Mentoring, Design Reviews, Stakeholder Management and Presentations, Cross-Functional Collaboration (AI Engineers, PMs), Design Thinking Workshops, Agile/Scrum</p>
+        <p><b>Tools:</b> Figma, FigJam, Sketch, Adobe XD, Adobe Creative Cloud, Miro, Jira, Maze, UserTesting, Hotjar, Amplitude, Mixpanel, Google Analytics</p>
+        <p><b>Data Skills:</b> SQL, Excel, Tableau, Power BI, Python</p>
+        <p><b>Domains:</b> Fintech, Cybersecurity, EdTech, Healthcare, Health &amp; Wellness, Travel &amp; Tourism, Telecom, Automotive</p>
+      </div>
 
-      <section>
-        <h2>Experience</h2>
-        <div class="job"><span class="when">Feb 2025 – May 2026</span><div><h3>Lead UI/UX Designer, Human Factors Research &amp; Design</h3><p>Client: Samsung R&amp;D Institute Bangalore. Led design of the Nest platform, mentored three designers and ran design reviews.</p></div></div>
-        <div class="job"><span class="when">Jun 2024 – Jan 2025</span><div><h3>Senior UI/UX Designer, Skillsoft</h3><p>Led product UX strategy for Percipio, an enterprise learning platform with 5M+ active learners.</p></div></div>
-        <div class="job"><span class="when">Sep 2022 – Jun 2024</span><div><h3>Career break</h3><p>Planned break for personal commitments, UX and AI upskilling, and independent design projects.</p></div></div>
-        <div class="job"><span class="when">Nov 2020 – Sep 2022</span><div><h3>Technical Lead, UI/UX, Mindtree</h3><p>Client: World Bank Group. Redesigned investment platforms with clearer financial dashboards and simpler regulatory workflows.</p></div></div>
-        <div class="job"><span class="when">Feb 2020 – Aug 2020</span><div><h3>Senior Consultant, UI/UX, Virtusa Polaris</h3><p>Client: British Telecom. Designed responsive billing and diagnostic platforms.</p></div></div>
-        <div class="job"><span class="when">Oct 2015 – Oct 2019</span><div><h3>Associate Tech Specialist, UI/UX, Tech Mahindra</h3><p>Designed automotive diagnostic, infotainment and mobile banking apps, and shared components across six client portfolios.</p></div></div>
-        <div class="job"><span class="when">Jun 2014 – Oct 2015</span><div><h3>Senior Process Executive, UI/UX, Infosys</h3><p>Client: Philips Healthcare. Audited clinical workflows and designed healthcare management dashboards.</p></div></div>
-        <div class="job"><span class="when">Mar 2013 – May 2014</span><div><h3>Project Coordinator and Graphic Visualizer, Divyakruti Planners</h3><p>Produced user flows, wireframes and high-fidelity designs for client sign-off.</p></div></div>
-        <div class="job"><span class="when">Aug 2008 – Mar 2012</span><div><h3>Software Engineer, CADD Center</h3><p>Built CRM, ERP and supply chain software.</p></div></div>
-      </section>
+      <h2>Work Experience</h2>
+      <h3>Lead UI/UX Designer <span>Feb 2025 – May 2026</span></h3>
+      <p class="org">Human Factors Research &amp; Design (Client: Samsung R&amp;D Institute) | Bangalore, India</p>
+      <ul>
+        <li>Led and mentored a team of 3 designers: ran regular design reviews, gave feedback on UX workflows and design quality, coached user-centered problem solving, and kept work consistent with the design system.</li>
+        <li>Drove a 30%+ productivity gain across global teams by designing AI-powered enterprise intranet applications in Figma and FigJam.</li>
+        <li>Reduced engineering handoff errors by 35% by establishing component library governance aligned with WCAG 2.2 and information architecture standards.</li>
+        <li>Optimized 15+ enterprise AI workflows through qualitative discovery, behavioral analytics, usability evaluations, and heuristic audits.</li>
+        <li>Architected multi-modal conversational UX and agentic AI interaction patterns, including transparent human-in-the-loop (HITL) prompt-handling frameworks that build user trust.</li>
+        <li>Partnered with AI engineers and Product Managers to turn complex LLM capabilities into intuitive, accessible user journeys.</li>
+      </ul>
 
-      <section>
-        <h2>Skills</h2>
-        <div class="skills">
-          <p><b>Research</b><span>Interviews, contextual inquiry, usability testing, heuristic evaluation, behavioural analytics</span></p>
-          <p><b>AI and interaction</b><span>Agentic workflows, conversational UX, human review steps, information architecture</span></p>
-          <p><b>Systems</b><span>Design systems, WCAG accessibility, governance, developer handoff, design QA</span></p>
-          <p><b>Tools</b><span>Figma, FigJam, Adobe XD, Miro, Jira, Notion</span></p>
-        </div>
-      </section>
+      <h3>Senior UI/UX Designer <span>Jun 2024 – Jan 2025</span></h3>
+      <p class="org">Skillsoft Software Services | Bangalore, India</p>
+      <ul>
+        <li>Cut usability drop-off by 25% and raised platform adoption by 18% through quantitative testing and iterative prototyping on Percipio, an enterprise learning SaaS platform with 5M+ active learners.</li>
+        <li>Led product UX strategy, restructuring information architecture and personalized user flows to lift learner engagement.</li>
+        <li>Enforced scalable design tokens and interface security standards in Figma to meet enterprise data protection rules.</li>
+      </ul>
 
-      <section>
-        <h2>Education</h2>
-        <div class="job"><span class="when">Graduated 2007</span><div><h3>B.Tech, Information Technology</h3><p>Muthayammal Engineering College</p></div></div>
-      </section>
+      <h3>Career Break – Professional Development <span>Sep 2022 – Jun 2024</span></h3>
+      <p class="org">Planned career transition</p>
+      <ul>
+        <li>Planned break for personal commitments; upgraded UX skills, explored emerging AI technologies, and ran independent design initiatives.</li>
+      </ul>
+
+      <h3>Technical Lead, UI/UX <span>Nov 2020 – Sep 2022</span></h3>
+      <p class="org">Mindtree (Client: World Bank Group)</p>
+      <ul>
+        <li>Accelerated analyst decision-making by 15% by overhauling enterprise investment platforms with clearer financial data visualization and dashboard usability.</li>
+        <li>Improved compliance accuracy by simplifying complex financial and regulatory workflows with a revamped information architecture.</li>
+        <li>Presented strategy roadmaps and accessibility metrics to senior executives across international divisions.</li>
+      </ul>
+
+      <h3>Senior Consultant, UI/UX <span>Feb 2020 – Aug 2020</span></h3>
+      <p class="org">Virtusa Polaris (Client: British Telecom)</p>
+      <ul>
+        <li>Increased task completion rates by 22% through targeted journey optimizations and end-to-end usability testing.</li>
+        <li>Crafted responsive telecom billing and diagnostic platforms using modular component libraries and interactive prototyping.</li>
+      </ul>
+
+      <h3>Associate Tech Specialist, UI/UX <span>Oct 2015 – Oct 2019</span></h3>
+      <p class="org">Tech Mahindra</p>
+      <ul>
+        <li>Architected automotive diagnostic apps, infotainment systems, and mobile banking apps serving 1M+ total active users.</li>
+        <li>Unified visual consistency across 6 client portfolios with multi-platform component systems spanning IoT, AR, and AI.</li>
+        <li>Facilitated design thinking workshops with global cross-functional teams to speed up ideation and wireframing.</li>
+      </ul>
+
+      <h3>Senior Process Executive, UI/UX <span>Jun 2014 – Oct 2015</span></h3>
+      <p class="org">Infosys (Client: Philips Healthcare)</p>
+      <ul>
+        <li>Decreased system navigation time by 18% by auditing clinical workflows to improve patient data visibility.</li>
+        <li>Built healthcare management dashboards aligned with international clinical regulations and WCAG accessibility standards.</li>
+      </ul>
+
+      <h3>Project Coordinator / Graphic Visualizer <span>Mar 2013 – May 2014</span></h3>
+      <p class="org">Divyakruti Planners</p>
+      <ul>
+        <li>Boosted client sign-off speed by 25% with end-to-end user flows, wireframes, and high-fidelity interaction patterns.</li>
+      </ul>
+
+      <h3>Software Engineer <span>Aug 2008 – Mar 2012</span></h3>
+      <p class="org">CADD Center</p>
+      <ul>
+        <li>Engineered CRM, ERP, and supply chain software, with peer code reviews and cross-functional collaboration.</li>
+      </ul>
+
+      <h2>Featured Projects</h2>
+      <h3>Yatra Explorer – AI Travel Guide App | Founder, Product Designer &amp; Builder <span>2026</span></h3>
+      <p class="org">Personal product | Web (PWA) and Android | https://yatra-explorer.vercel.app</p>
+      <ul>
+        <li>Designed and shipped a one-stop travel guide end to end, from product concept, information architecture and UX flows to a live Progressive Web App and Android app deployed on Vercel, covering 244 countries and 34,000+ cities on a live map.</li>
+        <li>Structured the product into five core journeys (Explore, Route, Seasons, Stories, My Trip): nearby temples, treks, food and stays; temples and fuel stations along a route; best season to visit; train info; and shareable trip stories.</li>
+        <li>Designed Joshi, a conversational AI travel guide with an animated mascot, plus SOS help, a first-run onboarding tour, and multi-language support (i18n localization).</li>
+        <li>Built offline-first: service-worker caching, GPS location without internet, and clear network-status feedback; designed a freemium model with in-app Razorpay payments on a Material Design 3 system with light and dark themes.</li>
+      </ul>
+      <h3>Ahara – AI Health &amp; Nutrition App | Founder, Product Designer &amp; Builder <span>2026</span></h3>
+      <p class="org">Personal product | Web and Android | https://manojkandan20-ahara.expo.app</p>
+      <ul>
+        <li>Designed and shipped a complete health and nutrition app end to end with Claude, from concept, information architecture and UX flows to a live React Native (Expo) app on web and Android, backed by Supabase.</li>
+        <li>Designed Chiku Joshi, a friendly conversational AI companion powered by Claude that helps users plan their day, handle stress and log meals simply by chatting.</li>
+        <li>Reduced the effort of daily food tracking with one-tap meal logging ("same as yesterday", saved meals, home recipes) built around Indian foods and portion sizes.</li>
+        <li>Designed diet-based suggestions (veg, Jain, vegan, egg) and game-like habit tracking with a home-screen widget.</li>
+      </ul>
+
+      <h2>Education</h2>
+      <p><b>Bachelor of Technology (B.Tech), Information Technology</b> – Muthayammal Engineering College | 2007</p>
+
+      <h2>Certifications</h2>
+      <ul>
+        <li>Google UX Design Specialization – Google</li>
+        <li>UX Principles &amp; Processes; Understanding User Needs – University of Michigan</li>
+        <li>UX Design Fundamentals – CalArts</li>
+        <li>Certified Data Analyst – DataMites (in progress)</li>
+      </ul>
     </main>
   </body>
 </html>
