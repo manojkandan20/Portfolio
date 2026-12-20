@@ -1,6 +1,8 @@
 // Views, likes and shares for each project, kept in Upstash Redis (connected through the Vercel dashboard).
 // GET returns every count. POST {id, kind} records one event; kind is view, like, unlike or share.
 // Each visitor is known only by a salted hash of their IP, so a reload or repeat click is not counted twice.
+// Each counted view also adds one to its country (Vercel's two-letter x-vercel-ip-country header).
+// Only the country code is kept: no IP address, city or identity is stored.
 const crypto = require("crypto");
 const IDS = new Set(require("./_ids.json"));
 const KINDS = { view: "views", like: "likes", unlike: "likes", share: "shares" };
@@ -44,9 +46,17 @@ module.exports = async (req, res) => {
   }
   try {
     if (req.method === "GET") {
-      const [v, l, s] = await redis([["HGETALL", "views"], ["HGETALL", "likes"], ["HGETALL", "shares"]]);
+      const ids = [...IDS];
+      const [v, l, s, ...c] = await redis([["HGETALL", "views"], ["HGETALL", "likes"], ["HGETALL", "shares"], ...ids.map((id) => ["HGETALL", `countries:${id}`])]);
+      const countries = {};
+      ids.forEach((id, i) => {
+        const m = {};
+        const flat = c[i] || [];
+        for (let j = 0; j + 1 < flat.length; j += 2) if (/^[A-Z]{2}$/.test(flat[j])) m[flat[j]] = Math.max(0, Number(flat[j + 1]) || 0);
+        if (Object.keys(m).length) countries[id] = m;
+      });
       res.setHeader("Cache-Control", "public, s-maxage=20, stale-while-revalidate=60");
-      return res.end(JSON.stringify({ views: toMap(v), likes: toMap(l), shares: toMap(s) }));
+      return res.end(JSON.stringify({ views: toMap(v), likes: toMap(l), shares: toMap(s), countries }));
     }
     if (req.method !== "POST") {
       res.statusCode = 405;
@@ -73,7 +83,11 @@ module.exports = async (req, res) => {
       if (changed) await redis([["HINCRBY", field, id, -1]]);
     } else {
       [changed] = await redis([HOLD[kind] ? ["SET", mark, "1", "NX", "EX", HOLD[kind]] : ["SET", mark, "1", "NX"]]);
-      if (changed) await redis([["HINCRBY", field, id, 1]]);
+      if (changed) {
+        const cc = String(req.headers["x-vercel-ip-country"] || "").toUpperCase();
+        const extra = kind === "view" && /^[A-Z]{2}$/.test(cc) ? [["HINCRBY", `countries:${id}`, cc, 1]] : [];
+        await redis([["HINCRBY", field, id, 1], ...extra]);
+      }
     }
     const [n] = await redis([["HGET", field, id]]);
     res.setHeader("Cache-Control", "no-store");

@@ -2,13 +2,30 @@
 // Nothing is shown until the counts load, so the site looks the same when the API is not set up.
 (() => {
   const API = window.STATS_API || "/api/stats";
-  const data = { views: {}, likes: {}, shares: {} };
+  const data = { views: {}, likes: {}, shares: {}, countries: {} };
   let on = false;
   const liked = new Set(JSON.parse(localStorage.getItem("liked") || "[]"));
   const fmt = new Intl.NumberFormat("en", { notation: "compact" });
   const n = (field, id) => data[field][id] || 0;
   const word = (v, one, many) => `${fmt.format(v)} ${v === 1 ? one : many}`;
   const sum = (field) => Object.values(data[field]).reduce((a, b) => a + b, 0);
+  // Where readers are: country counts per project, as two-letter codes
+  let names;
+  try {
+    names = new Intl.DisplayNames(["en"], { type: "region" });
+  } catch {}
+  const cname = (cc) => {
+    try {
+      return names?.of(cc) || cc;
+    } catch {
+      return cc;
+    }
+  };
+  const byCountry = (id) =>
+    Object.entries(id ? data.countries?.[id] || {} : Object.values(data.countries || {}).reduce((a, m) => {
+      for (const [k, v] of Object.entries(m)) a[k] = (a[k] || 0) + v;
+      return a;
+    }, {})).sort((a, b) => b[1] - a[1]);
   const idOf = (cardEl) => (cardEl.querySelector("h3 a")?.getAttribute("href") || "").slice(1);
   const ICON = {
     view: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>',
@@ -69,7 +86,14 @@
               )
               .join("")}</ol>`
           : "<p>No views counted yet.</p>"
-      }</div>`;
+      }</div>${
+        byCountry().length
+          ? `<div class="an-top an-where"><h3>Where readers are</h3><ol>${byCountry()
+              .slice(0, 6)
+              .map(([cc, v]) => `<li><span>${cname(cc)}</span><span class="an-n">${fmt.format(v)}</span></li>`)
+              .join("")}</ol></div>`
+          : ""
+      }`;
   }
 
   function cardLine(cardEl) {
@@ -81,7 +105,9 @@
       p.className = "st";
       cardEl.querySelector(".tags")?.after(p);
     }
-    p.innerHTML = `<span title="Views">${ICON.view}${fmt.format(n("views", id))}</span><span title="Likes">${ICON.like}${fmt.format(n("likes", id))}</span><span title="Shares">${ICON.share}${fmt.format(n("shares", id))}</span>`;
+    p.innerHTML = `<span title="Views">${ICON.view}${fmt.format(n("views", id))}</span><span title="Likes">${ICON.like}${fmt.format(n("likes", id))}</span><span title="Shares">${ICON.share}${fmt.format(n("shares", id))}</span>${
+      byCountry(id).length ? `<span class="st-flags" title="Read in ${byCountry(id).map(([cc]) => cname(cc)).join(", ")}">${cname(byCountry(id)[0][0])}${byCountry(id).length > 1 ? ` +${byCountry(id).length - 1}` : ""}</span>` : ""
+    }`;
     p.setAttribute("aria-label", `${word(n("views", id), "view", "views")}, ${word(n("likes", id), "like", "likes")}, ${word(n("shares", id), "share", "shares")}`);
   }
 
@@ -98,7 +124,14 @@
     const isLiked = liked.has(id);
     bar.innerHTML = `<span class="st-v">${ICON.view}${word(n("views", id), "view", "views")}</span>
       <button type="button" data-like aria-pressed="${isLiked}">${ICON.like}<span>${isLiked ? "Liked" : "Like"}</span> · ${fmt.format(n("likes", id))}</button>
-      <button type="button" data-share>${ICON.share}<span>Share</span> · ${fmt.format(n("shares", id))}</button>`;
+      <button type="button" data-share>${ICON.share}<span>Share</span> · ${fmt.format(n("shares", id))}</button>${
+        byCountry(id).length
+          ? `<span class="st-where">Read in ${byCountry(id)
+              .slice(0, 5)
+              .map(([cc, v]) => `${cname(cc)} ${fmt.format(v)}`)
+              .join(" · ")}${byCountry(id).length > 5 ? ` and ${byCountry(id).length - 5} more` : ""}</span>`
+          : ""
+      }`;
   }
 
   function paint() {

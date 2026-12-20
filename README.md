@@ -23,6 +23,11 @@ You can also double-click `index.html` to open it in a browser.
 | Screenshots | `img/` as WebP (keep the same file names) |
 | Résumé page and PDF | `resume.html`; print it to `resume.pdf` (one A4 page) |
 | Views, likes and shares | `js/stats.js` and `api/stats.js` (Upstash Redis on Vercel) |
+| Page listing views, likes and shares for every project | `views.html` |
+| Design process sections added to case studies that lacked a stage | `js/process.js` |
+| 60-second summary and design process steps at the top of every case study | `js/steps.js` and `css/steps.css` |
+| Short on time? tour for recruiters on the home page | `index.html` (section `#tour`) and `css/steps.css` |
+| Countries that each project was read in | `api/stats.js` (country code only) and `js/stats.js` |
 | Skip link, at-a-glance box, small-image sizing | `js/extras.js` |
 | Share preview, search details | `og.jpg`, `favicon.svg`, `robots.txt`, `sitemap.xml`, the `<head>` of `index.html` |
 
