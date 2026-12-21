@@ -107,7 +107,7 @@ addEventListener("keydown", (e) => e.key === "Enter" && origin(innerWidth / 2, i
 let filter = "all";
 const card = (id, big, text = BLURB[id]) => {
   const c = CASES[id];
-  return `<article class="card ${big ? "big" : ""}"><a class="shot" href="#${id}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="${cover(id)}" alt=""></a><h3><a href="#${id}">${c.name}</a></h3><p>${text}${note(c)}</p><p class="tags">${TAGS[id].map((t) => `<span>${LABEL[t]}</span>`).join("")}</p><a class="go" href="#${id}" aria-label="Read the ${c.name} case study">Read case study</a>${live(c)}</article>`;
+  return `<article class="card ${big ? "big" : ""}"><a class="shot" href="#${id}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="${cover(id)}" alt=""></a>${caseLogos(id)}<h3><a href="#${id}">${c.name}</a></h3><p>${text}${note(c)}</p><p class="tags">${TAGS[id].map((t) => `<span>${LABEL[t]}</span>`).join("")}</p><a class="go" href="#${id}" aria-label="Read the ${c.name} case study">Read case study</a>${live(c)}</article>`;
 };
 function renderFilters() {
   $("filters").innerHTML = FILTERS.map(
@@ -249,7 +249,7 @@ function casePage(id) {
     )
     .join("")}</ol></section>`;
   const present = `<button type="button" data-present="${id}"><span aria-hidden="true">▶</span> Present this case study</button>`;
-  return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a><h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}<p class="readmeta">${stats(id)} · ${groups.length} process ${groups.length === 1 ? "stage" : "stages"}</p><div class="btns">${c.live ? `<a href="${c.live[0]}">${c.live[1]}</a>` : ""}${present}</div>
+  return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a>${caseLogos(id, 2600, 34)}<h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}<p class="readmeta">${stats(id)} · ${groups.length} process ${groups.length === 1 ? "stage" : "stages"}</p><div class="btns">${c.live ? `<a href="${c.live[0]}">${c.live[1]}</a>` : ""}${present}</div>
     <dl class="meta">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div></div>
     <div class="case-hero"><div class="w">${figure(c.hero, true)}</div></div>
     <div class="w case-body">${toc}<div class="case-main">${c.nums ? nums(c.nums) : ""}${groups.length > 1 ? process : ""}${sections.map(section).join("")}</div></div>
@@ -644,7 +644,7 @@ new MutationObserver(() =>
 const strip = document.querySelector(".marquee ul");
 strip.insertAdjacentHTML(
   "beforeend",
-  strip.innerHTML.replace(/<li>/g, '<li aria-hidden="true">'),
+  strip.innerHTML.replace(/<li\b/g, '<li aria-hidden="true"'),
 );
 
 // Clicks

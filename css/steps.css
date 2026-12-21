@@ -202,3 +202,64 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Company logos (js/logos.js): white tiles keep brand colours readable in both themes */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 11px;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(12 26 70 / 0.12);
+}
+.logo img {
+  display: block;
+  max-width: none;
+  border-radius: 0;
+}
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.card .logos {
+  margin: 14px 0 -4px;
+}
+.case-top .logos {
+  margin: 22px 0 -6px;
+}
+.marquee li[data-logo] {
+  display: flex;
+  align-items: center;
+  padding: 4px 9px;
+}
+.marquee li[data-logo]::before {
+  content: none;
+}
+.marquee .logo {
+  min-height: 72px;
+  padding: 12px 22px;
+  border-radius: 14px;
+}
+.jobs li > .logos {
+  grid-column: 1;
+  align-self: start;
+}
+.jobs li[data-logo] > div:last-child {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+.jobs li[data-logo] {
+  grid-template-rows: auto 1fr;
+}
+@media (max-width: 600px) {
+  .jobs li[data-logo] > div:last-child {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .marquee .logo {
+    min-height: 60px;
+    padding: 10px 16px;
+  }
+}
