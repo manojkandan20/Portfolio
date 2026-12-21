@@ -7878,6 +7878,399 @@ const CASES = {
       }
     ]
   },
+  kuyil: {
+    "name": "Kuyil",
+    "title": "Kuyil: a small music player with a click wheel and a singing bird",
+    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio and free songs in many languages, saved songs play without internet, and a bird sings one new song a day.",
+    "facts": [
+      [
+        "Role",
+        "Designer and builder"
+      ],
+      [
+        "Platform",
+        "Android"
+      ],
+      [
+        "Languages",
+        "English, Hindi, Kannada, Tamil, Telugu"
+      ],
+      [
+        "Model",
+        "Free, with no ads and no account"
+      ]
+    ],
+    "live": [
+      "https://kuyil-music.vercel.app",
+      "Get Kuyil for Android"
+    ],
+    "hero": [
+      "kuyil",
+      "The AI DJ, the home screen with the day's song, and the Tamil interface at night"
+    ],
+    "sections": [
+      {
+        "stage": "Discover",
+        "h": "The problem: too much on screen for one simple wish",
+        "p": [
+          "Someone on a night bus wants soft Tamil songs. The signal comes and goes. A typical music app opens on rows of covers, offers a plan, and expects a search. The older the listener or the weaker the signal, the longer it takes to hear anything.",
+          "Kuyil is the Tamil name for the koel, the bird whose call people in India know from early summer mornings. It gave the app its name, its colours and its voice."
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Desk research",
+        "p": "This project started with a review of familiar ways to listen. No interviews have been done yet, so what listeners want is still an assumption to test.",
+        "table": [
+          [
+            "Way to listen",
+            "What it does well",
+            "What it leaves open"
+          ],
+          [
+            "Streaming apps",
+            "Almost every song, and good suggestions",
+            "Busy screens, and saving songs usually needs a paid plan"
+          ],
+          [
+            "Radio apps",
+            "Something is playing in seconds",
+            "Nothing works without internet"
+          ],
+          [
+            "The click-wheel players of the 2000s",
+            "One control for everything, used without looking closely",
+            "Songs had to be copied from a computer"
+          ]
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Who it is for",
+        "cols": [
+          [
+            "The traveller",
+            "Has patchy signal and one free hand. Wants songs saved before the trip."
+          ],
+          [
+            "The parent at home",
+            "Reads Tamil or Kannada more easily than English. Wants devotional or old songs without searching."
+          ],
+          [
+            "The curious listener",
+            "Wants to know what is new this week, in one line and not a feed."
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Design goals",
+        "cols": [
+          [
+            "One control",
+            "The wheel moves, chooses and sets the volume. Touch works everywhere too."
+          ],
+          [
+            "Your language first",
+            "The interface and the music each have their own language setting."
+          ],
+          [
+            "Offline is normal",
+            "Saved songs are a main menu item. When the signal goes, the app offers what still plays."
+          ],
+          [
+            "News, not noise",
+            "One song a day from the bird. Notifications stay off until someone turns them on."
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "User flow: find, keep, hear what is new",
+        "p": "Three short paths cover the main reasons to open the app. Each has one decision, and both answers lead to music.",
+        "steps": [
+          "Find: turn the wheel to a list, or tell the DJ what you feel like.",
+          "Keep: save one song, or the next ten in a language, while there is internet.",
+          "Hear what is new: the bird names a song, and a tap opens the chart."
+        ],
+        "img": [
+          [
+            "kuyil-flow",
+            "User flow for finding, saving and discovering music",
+            1400,
+            637
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "App structure",
+        "p": "Ten items sit on the first screen, in the order they are likely to be needed. Most music is two or three steps away.",
+        "img": [
+          [
+            "kuyil-ia",
+            "Everything in the menu, and what is always within reach",
+            1400,
+            684
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Wireframes",
+        "p": "The screen and the wheel share the phone. The wireframes settle how much room each gets before any colour is chosen. The numbers mark the main decisions.",
+        "cols": [
+          [
+            "Home",
+            "1. The bird sits inside the menu, so it never covers a button. 2. The AI DJ is near the top. 3. The chosen row is solid. 4. The wheel stays in the thumb's reach. 5. The middle button opens the row."
+          ],
+          [
+            "AI DJ",
+            "1. A sentence is enough. 2. One switch: radio or full songs. 3. A choice for right now, for people who don't want to choose. 4. Moods for a quick start."
+          ],
+          [
+            "Now playing",
+            "1. The name is larger than the cover. 2. Time played and time left. 3. Four actions only. 4. Here the wheel sets the volume. 5. The middle button likes the song."
+          ],
+          [
+            "Full songs",
+            "1. Ten songs can be saved in one press. 2. A tick means it plays offline. 3. Progress shows as a number. 4. The arrow saves one song."
+          ]
+        ],
+        "img": [
+          [
+            "kuyil-wire-home",
+            "Home",
+            600,
+            1298
+          ],
+          [
+            "kuyil-wire-dj",
+            "AI DJ",
+            600,
+            1298
+          ],
+          [
+            "kuyil-wire-now",
+            "Now playing",
+            600,
+            1298
+          ],
+          [
+            "kuyil-wire-offline",
+            "Full songs",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "The click wheel",
+        "p": "The wheel had to feel physical on flat glass. Each step gives a short vibration, and a turn never counts as a press by mistake.",
+        "img": [
+          [
+            "kuyil-wheel",
+            "What each part of the wheel does",
+            1400,
+            528
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "The singing bird",
+        "p": [
+          "On the first day the bird explains the wheel. After that it sings one new or trending song a day, in the listener's language. A tap opens the whole list.",
+          "The names come from a public chart. The songs in that chart are under copyright, so the app opens them in YouTube Music and doesn't play copies."
+        ],
+        "img": [
+          [
+            "kuyil-bird",
+            "The bird listening, singing and at night",
+            1400,
+            400
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "What is new, once a day",
+        "p": "The first screen teaches one gesture. The next shows the day's song above the menu. A tap opens the chart, with a label on songs that came out in the last 60 days.",
+        "img": [
+          [
+            "kuyil-first",
+            "The first visit",
+            600,
+            1298
+          ],
+          [
+            "kuyil-home",
+            "The day's song",
+            600,
+            1298
+          ],
+          [
+            "kuyil-trend",
+            "Trending songs",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Listening, with help from AI",
+        "p": "“Soft Tamil songs for a night drive” becomes a language and a mood. The phone matches them to stations and songs, and learns from likes and skips without sending them anywhere. A larger AI model can read harder requests, and that part is built but not switched on yet.",
+        "img": [
+          [
+            "kuyil-dj",
+            "Ask in words, or pick a mood",
+            600,
+            1298
+          ],
+          [
+            "kuyil-now",
+            "Now playing",
+            600,
+            1298
+          ],
+          [
+            "kuyil-languages",
+            "Songs by language, each in its own script",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Offline songs",
+        "p": "561 full songs with open licences can be played and saved, and each one links to its licence. Songs already on the phone play too. With no signal, the DJ mixes from what is saved.",
+        "img": [
+          [
+            "kuyil-offline",
+            "Saved songs",
+            600,
+            1298
+          ],
+          [
+            "kuyil-finish",
+            "Six colours for the player",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: colour",
+        "p": "The body of the player can be any of six colours, like the metal players it borrows from. The text sits on its own screen, so the choice of colour never lowers the contrast. Every text pair passes the 4.5:1 needed for WCAG AA.",
+        "img": [
+          [
+            "kuyil-ds-colour",
+            "Player colours, screen colours and their contrast",
+            1400,
+            693
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: type",
+        "p": "Four sizes do all the work. Words in Tamil and Kannada run longer than in English, so menu words wrap and rows grow to fit.",
+        "img": [
+          [
+            "kuyil-ds-type",
+            "Type styles, and one row in five languages",
+            1400,
+            631
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: components",
+        "p": "Almost every screen is a list, so the row is the main component. Its states are resting, chosen, playing, saving and saved.",
+        "img": [
+          [
+            "kuyil-ds-parts",
+            "Rows, downloads, chart, DJ form, news and messages",
+            1400,
+            631
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Accessibility",
+        "p": "A wheel can shut people out if it is the only way in. Here it is one of three: turn, tap, or use a screen reader or keyboard.",
+        "list": [
+          "Rows are at least 50 pixels high, and every button has a spoken name.",
+          "When a screen opens, focus moves to its title, so TalkBack users know where they are.",
+          "Saved, playing and chosen are shown with a symbol or a label as well as colour.",
+          "Light and dark follow the phone. The bird gets lighter feathers at night.",
+          "With reduced motion switched on, the bird stays still."
+        ],
+        "img": [
+          [
+            "kuyil-tamil",
+            "Tamil, at night",
+            600,
+            1298
+          ],
+          [
+            "kuyil-hindi",
+            "Trending songs in Hindi",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Testing so far",
+        "p": "The checks so far are technical, on a simulated phone. Nobody outside the project has used it yet.",
+        "cols": [
+          [
+            "Full walkthrough",
+            "A script turns the wheel, plays, likes, saves ten songs, cuts the internet and keeps listening. It passes from start to finish."
+          ],
+          [
+            "Accessibility checks",
+            "Automatic checks on nine screens, in light, dark, English, Tamil and Kannada, found no open issues."
+          ],
+          [
+            "What the checks changed",
+            "The DJ box ran off small screens when the keyboard opened. Messages covered the play button. Both are fixed."
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "What shipped, and what comes next",
+        "p": "Version 1.0 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
+        "cols": [
+          [
+            "Next: real phones",
+            "Try playback, lock-screen controls and downloads on several phones, old and new."
+          ],
+          [
+            "Next: usability test",
+            "Watch five to eight people find and save a song, half of them new to a click wheel."
+          ],
+          [
+            "Next: more songs",
+            "Add openly licensed recordings in Kannada, Gujarati, Marathi and Odia."
+          ],
+          [
+            "What to measure",
+            "Time to first song, songs saved before a trip, and how many people keep the daily song on."
+          ]
+        ]
+      }
+    ]
+  },
 };
 const ORDER = [
   "nest",
@@ -7888,6 +8281,7 @@ const ORDER = [
   "yatra",
   "remainder",
   "pangat",
+  "kuyil",
   "ibrd",
   "ida",
   "clock",

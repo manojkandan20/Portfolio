@@ -21,6 +21,8 @@ const GROUPS = [
         "A reminder app for things that expire, renew or fall due. Type one line, such as “Netflix 649 monthly on 12”, and it warns you in time.",
       pangat:
         "A food donation app. Restaurants, canteens and wedding halls list surplus food, and ashrams and shelters nearby collect it while it is still safe to eat.",
+      kuyil:
+        "A small Android music player with a click wheel. Live radio and free songs in many languages, offline songs, an AI DJ, and a bird that sings what is new.",
     },
   ],
   [
@@ -70,6 +72,7 @@ const TAGS = {
   yatra: ["AI", "Mobile", "Live"],
   remainder: ["Mobile", "Live"],
   pangat: ["Mobile", "Live"],
+  kuyil: ["AI", "Mobile", "Live"],
   ibrd: ["Data", "Enterprise"],
   ida: ["Data", "Mobile"],
   clock: ["AI", "Enterprise"],
