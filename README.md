@@ -33,4 +33,5 @@ You can also double-click `index.html` to open it in a browser.
 
 ## Put it online
 
-Import the GitHub repository in Vercel with the Other preset and no build command.
+Every push to `main` is published to https://manojkandan.vercel.app by Vercel, usually within a minute.
+To set it up again elsewhere, import the GitHub repository in Vercel with the Other preset and no build command.
