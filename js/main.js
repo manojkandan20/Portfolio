@@ -19,6 +19,8 @@ const GROUPS = [
         "A travel companion for 244 countries and 34,000+ cities, with nearby places, route planning, an AI guide and one-tap SOS.",
       remainder:
         "A reminder app for things that expire, renew or fall due. Type one line, such as “Netflix 649 monthly on 12”, and it warns you in time.",
+      pangat:
+        "A food donation app. Restaurants, canteens and wedding halls list surplus food, and ashrams and shelters nearby collect it while it is still safe to eat.",
     },
   ],
   [
@@ -67,6 +69,7 @@ const TAGS = {
   ahara: ["AI", "Mobile", "Live"],
   yatra: ["AI", "Mobile", "Live"],
   remainder: ["Mobile", "Live"],
+  pangat: ["Mobile", "Live"],
   ibrd: ["Data", "Enterprise"],
   ida: ["Data", "Mobile"],
   clock: ["AI", "Enterprise"],

@@ -41,7 +41,7 @@
     "Final render": ["Deliver"],
   };
   const GROUP = {};
-  for (const id of ["nest", "nestai", "nestall", "verano", "ahara", "yatra", "remainder"]) GROUP[id] = "lead";
+  for (const id of ["nest", "nestai", "nestall", "verano", "ahara", "yatra", "remainder", "pangat"]) GROUP[id] = "lead";
   for (const id of ["clock", "shop", "rest", "voda", "robin", "vlog"]) GROUP[id] = "ux";
   if (typeof MORE_GROUPS !== "undefined") {
     const key = { "World Bank Group": "wb", "UX case studies": "ux", "Enterprise and automotive": "ent", "Web and app interfaces": "web", "Architecture and 3D": "viz" };
@@ -92,6 +92,9 @@
       Research: ["Everyday things people forget, from trials to passports"],
       Handoff: ["None needed: designed and built by one person"],
     },
+    pangat: {
+      Handoff: ["None needed: designed and built by one person"],
+    },
     verano: { Research: ["Questions leaders bring to the monthly review"], Users: ["Leaders in a 45-minute monthly review"] },
   };
 
@@ -129,6 +132,7 @@
   const FILLER = /^(more|every|project cover|the full|from the case study|what is here)/i;
   // Problem statements written by hand where the first sentence of the case study is not one
   const PROBLEM = {
+    pangat: "Kitchens throw away good food because they don't know who could take it in time, or whether it is still safe to give.",
     remainder: "Trials, bills, food and documents all have dates that are easy to forget until it is too late to act.",
     nestai: "Employees switched between HR, IT, finance, transport and learning portals to get simple things done.",
     nestall: "Employees switched between HR, IT, finance, transport and learning portals to get simple things done.",
@@ -137,6 +141,7 @@
     research: "Teams often choose a solution before they agree on the problem.",
   };
   const OUTCOME = {
+    pangat: "The web app is live to look around and an Android version is built. Joining isn't open yet.",
     remainder: "Version 1.2.0 is built for Android and can be downloaded from GitHub.",
     nest: "Usability testing showed 96% task success and a SUS score of 91, and the design meets WCAG 2.1 AA.",
   };

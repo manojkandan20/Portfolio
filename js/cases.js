@@ -7461,6 +7461,423 @@ const CASES = {
       { stage: "Design", h: "Onboarding and sign in", img: [["vlog-onboarding", "Welcome, sign in and verification"]] },
     ],
   },
+  pangat: {
+    "name": "Pangat",
+    "title": "Pangat: surplus food from kitchens, collected for ashrams and shelters",
+    "lead": "Restaurants, canteens and wedding halls list the food they have left. Ashrams, children's homes and shelters nearby accept it, collect it and say how many people ate. The app won't list food that is past its safe time.",
+    "facts": [
+      [
+        "Role",
+        "Designer and builder"
+      ],
+      [
+        "Platform",
+        "Web app and Android"
+      ],
+      [
+        "Languages",
+        "English"
+      ],
+      [
+        "Model",
+        "Free to give and receive, with a plan for businesses"
+      ]
+    ],
+    "live": [
+      "https://pangat-food.vercel.app",
+      "Open Pangat"
+    ],
+    "hero": [
+      "pangat",
+      "Food nearby, the handover code and the kitchen waste diary"
+    ],
+    "sections": [
+      {
+        "stage": "Discover",
+        "h": "The problem: good food is left over, and time runs out",
+        "p": [
+          "A wedding hall finishes service with 80 meals untouched. An ashram two kilometres away is about to cook. The hall doesn't know who could take the food, whether it is still safe, or who would be blamed if someone fell ill. Throwing it away is quicker.",
+          "A pangat is a row of people sitting down to eat together. The app is named after that row, and its logo is three plates side by side."
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Desk research",
+        "p": "This project started with published reports and a review of existing services. No interviews have been done yet, so what donors and ashrams feel is still an assumption to test. The figures are from the <a href=\"https://www.unep.org/resources/publication/food-waste-index-report-2024\">UNEP Food Waste Index 2024</a>.",
+        "cols": [
+          [
+            "1.05 billion tonnes",
+            "Food wasted in 2022 by homes, shops and food service."
+          ],
+          [
+            "290 million tonnes",
+            "The part that came from food service."
+          ],
+          [
+            "783 million people",
+            "Affected by hunger, according to the same report."
+          ]
+        ],
+        "table": [
+          [
+            "Type of service",
+            "What it does well",
+            "What it leaves open"
+          ],
+          [
+            "Discount apps, such as Too Good To Go",
+            "Sell surplus quickly to nearby shoppers",
+            "The food goes to people who can pay"
+          ],
+          [
+            "Business donation services, such as Goodr and Copia",
+            "Arrange pickups and give reports to companies",
+            "Built around businesses in the United States"
+          ],
+          [
+            "Kitchen measuring tools, such as Winnow and Leanpath",
+            "Show kitchens what they waste, and why",
+            "Measuring is the main job, not handing food over"
+          ],
+          [
+            "Volunteer groups, such as Robin Hood Army",
+            "Bring trust and people who can carry food",
+            "Depend on volunteers being free at the right time"
+          ]
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Who it is for",
+        "cols": [
+          [
+            "The kitchen",
+            "A restaurant, canteen, hotel or caterer at the end of a shift. Hands are busy, and the food has to go tonight."
+          ],
+          [
+            "The ashram",
+            "An ashram, children's home, old age home or shelter that plans meals for a known number of people, with its own diet rules."
+          ],
+          [
+            "The company office",
+            "Needs figures for a sustainability report and proof of where the food went. This is the part that can pay."
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Design goals",
+        "cols": [
+          [
+            "Safe before fast",
+            "The app works out the eat-by time and refuses food that is past it."
+          ],
+          [
+            "Quick at the end of a shift",
+            "One short form, with taps in place of typing where possible, and food given often already filled in."
+          ],
+          [
+            "Trust on both sides",
+            "Ashrams are checked before they can accept. Phone numbers are shared only after a match."
+          ],
+          [
+            "Close the loop",
+            "Every handover ends with the number of people who ate."
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Service map: what each side does, and what a donor may worry about",
+        "p": "Each step answers one worry. The worries are assumptions from desk research, shown with dashed lines until interviews confirm them.",
+        "img": [
+          [
+            "pangat-blueprint",
+            "Six steps, from food being left to a report",
+            1400,
+            707
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "User flow: list, collect, close the loop",
+        "p": "The flow crosses between two people who have never met. The 4-digit code is the point where they meet.",
+        "steps": [
+          "List: the donor says what the food is, how it was kept and when it was cooked. The app checks that it is still safe.",
+          "Collect: the first ashram to accept sees the address and phone number, says who is coming, and enters the code at the door.",
+          "Close the loop: the ashram says how many people ate. The donor sees it, and the record is filed."
+        ],
+        "img": [
+          [
+            "pangat-flow",
+            "User flow for the donor and the ashram",
+            1400,
+            674
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "App structure",
+        "p": "Donors and ashrams see different tabs, so neither has to look past screens meant for the other.",
+        "img": [
+          [
+            "pangat-ia",
+            "What sits under each tab, for each kind of person",
+            1400,
+            751
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Wireframes",
+        "p": "The wireframes show the layout without colour, so the order of information is easy to judge. The numbers mark the main decisions.",
+        "cols": [
+          [
+            "Donor home",
+            "1. Giving food comes first. 2. Time left is written in words. 3. Four steps show where the food is. 4. The code sits on the card, ready to read out. 5. One tap calls the person collecting."
+          ],
+          [
+            "Give food",
+            "1. How it was kept sets the safe time. 2. Quick answers save typing a time. 3. The result appears before the form is sent. 4. The donor confirms the food was never served on a plate."
+          ],
+          [
+            "Food nearby",
+            "1. The amount comes first, because it decides whether a trip is worth it. 2. Then the time left. 3. Then the distance. 4. Accept is on the card, with no extra screen."
+          ],
+          [
+            "Kitchen waste",
+            "1. Weight and cost sit together. 2. Reasons are ranked. 3. One suggestion, for the biggest reason only."
+          ]
+        ],
+        "img": [
+          [
+            "pangat-wire-home",
+            "Donor home",
+            600,
+            1298
+          ],
+          [
+            "pangat-wire-give",
+            "Give food",
+            600,
+            1298
+          ],
+          [
+            "pangat-wire-near",
+            "Food nearby",
+            600,
+            1298
+          ],
+          [
+            "pangat-wire-waste",
+            "Kitchen waste",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "The safety check",
+        "p": [
+          "Kept hot, food has four hours from cooking. In the fridge it has 24, and at room temperature two. Sealed packets run to their expiry date. Inside the limit the form shows an eat-by time. Past it, the food can't be listed.",
+          "The limits are cautious working values. A food safety professional still has to approve them."
+        ],
+        "img": [
+          [
+            "pangat-give",
+            "What the food is and how much",
+            600,
+            1298
+          ],
+          [
+            "pangat-safe",
+            "Inside the limit, with the eat-by time",
+            600,
+            1298
+          ],
+          [
+            "pangat-unsafe",
+            "Past the limit, so it can't be listed",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "From match to handover",
+        "p": "The ashram sees only food that suits its diet rules. After accepting, both sides see each other's name and number, and the code proves that the right person has come.",
+        "img": [
+          [
+            "pangat-near",
+            "Food nearby, for an ashram",
+            600,
+            1298
+          ],
+          [
+            "pangat-code",
+            "The code, on the donor's screen",
+            600,
+            1298
+          ],
+          [
+            "pangat-pickup",
+            "Address, directions and who is coming",
+            600,
+            1298
+          ],
+          [
+            "pangat-collect",
+            "Entering the code at the door",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "For the food business",
+        "p": "Giving food away helps after the fact. The waste diary helps a kitchen cook less of what it throws away. The handover note keeps the time, temperature and names for each donation.",
+        "img": [
+          [
+            "pangat-waste",
+            "What was wasted, why, and what to change first",
+            600,
+            1298
+          ],
+          [
+            "pangat-note",
+            "The record of one handover",
+            600,
+            1298
+          ],
+          [
+            "pangat-invite",
+            "Restaurants nearby to invite. Sample places shown",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: colour",
+        "p": "The palette comes from an Indian kitchen: steel plates, brinjal, turmeric, banana leaf and chilli. Green and red are kept for safe and unsafe. The main text pairs in both themes pass the 4.5:1 contrast needed for WCAG AA.",
+        "img": [
+          [
+            "pangat-ds-colour",
+            "Colours, their jobs and their contrast",
+            1400,
+            788
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: type",
+        "p": "Anek Latin can change its width as well as its weight. Headings are narrow, so long food names fit on a phone. Reading text keeps its full width.",
+        "img": [
+          [
+            "pangat-ds-type",
+            "Type styles and the three text sizes",
+            1400,
+            786
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: components",
+        "p": "The row of plates is the part people should remember. It shows the size of a donation at a glance, one plate for every ten meals, next to the number.",
+        "img": [
+          [
+            "pangat-ds-parts",
+            "Buttons, fields, plates, progress, code and safety result",
+            1400,
+            870
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Accessibility",
+        "p": "The app was designed for a noisy kitchen, wet hands, bright light and older eyes. The same choices help people who use a screen reader or a keyboard.",
+        "list": [
+          "Text comes in three sizes. The largest was checked on a screen 320 pixels wide.",
+          "Light and dark themes follow the phone, or can be set in the app.",
+          "Colour never carries meaning alone. Diet marks, steps and safety results also use words and shapes.",
+          "A form with mistakes lists them at the top, and each one links to its field.",
+          "Every step can be done with a keyboard, and the focus ring is easy to see."
+        ],
+        "img": [
+          [
+            "pangat-dark",
+            "Dark theme",
+            600,
+            1298
+          ],
+          [
+            "pangat-large",
+            "The largest text size",
+            600,
+            1298
+          ],
+          [
+            "pangat-errors",
+            "Mistakes listed at the top of the form",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Testing so far",
+        "p": "The checks so far are technical. Nobody outside the project has tested it yet.",
+        "cols": [
+          [
+            "Full walkthrough",
+            "A script joins as a donor and an ashram, lists food, collects it with the code and reads the record. It passes from start to finish."
+          ],
+          [
+            "Accessibility checks",
+            "Automatic checks in light, dark and largest text, plus keyboard use on four screens, found no open issues."
+          ],
+          [
+            "What the checks changed",
+            "A message covered the main button. Large text overflowed on small phones. The time field had no focus ring. All three are fixed."
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "What shipped, and what comes next",
+        "p": "The web app is live to look around, and an Android version is built. Joining isn't open yet, so there are no real donations to report.",
+        "cols": [
+          [
+            "Next: interviews",
+            "Talk to kitchens and ashrams in one city, and test the worries in the service map."
+          ],
+          [
+            "Next: usability test",
+            "Watch five to eight people list and collect food, and time how long a listing takes."
+          ],
+          [
+            "Next: a small pilot",
+            "Open to a few kitchens and ashrams, with safety limits approved by a professional."
+          ],
+          [
+            "What to measure",
+            "Share of listed meals that are eaten, time from listing to accepting, and problems reported."
+          ]
+        ]
+      }
+    ]
+  },
 };
 const ORDER = [
   "nest",
@@ -7470,6 +7887,7 @@ const ORDER = [
   "ahara",
   "yatra",
   "remainder",
+  "pangat",
   "ibrd",
   "ida",
   "clock",
