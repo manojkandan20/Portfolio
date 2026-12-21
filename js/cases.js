@@ -6785,6 +6785,82 @@ const CASES = {
       },
     ],
   },
+  before: {
+    name: "Before",
+    title: "Before: catch things before they expire, renew or fall due",
+    lead: "A phone app that keeps bills, free trials, food, documents and appointments in one list. You add something by typing one line, and it reminds you in time to act.",
+    facts: [
+      ["Role", "Designer and builder"],
+      ["Platform", "Android, built with React Native and Expo"],
+      ["Languages", "English, Spanish, Portuguese, French, German, Hindi, Indonesian"],
+      ["Model", "Free for up to 12 items, with a Plus plan"],
+    ],
+    live: ["https://github.com/manojkandan20/Remainder/releases/latest", "Download for Android"],
+    hero: ["before", "Money, the main list and ready-made reminders"],
+    sections: [
+      {
+        stage: "Discover",
+        h: "The problem: most things we forget have a date on them",
+        p: "The trial that turns into a charge. The bill. The curd at the back of the fridge. The passport you only check at the airport. Each one lives in a different place, and none of them warns you early enough.",
+      },
+      {
+        stage: "Define",
+        h: "Design goals",
+        cols: [
+          ["Adding takes one line", "Type it the way you would say it. The app works out the date, price and type."],
+          ["One reminder a day", "A single daily message, sent only on days when something needs you. Items with a time get their own alert."],
+          ["Early enough to act", "Documents warn 60 days ahead. Bills and trials warn 3 days ahead."],
+          ["Private by default", "The list stays on the phone. No account, no ads and no tracking."],
+        ],
+      },
+      {
+        stage: "Design",
+        h: "Type one line",
+        p: "“Gym 799 monthly on 5” becomes a subscription with a price, a date and a repeat. A preview above the keyboard shows what the app understood before anything is saved, and one tap opens the full form.",
+        img: [
+          ["before-empty", "The first screen offers examples to tap", 600, 1298],
+          ["before-type", "The typed line, understood before saving", 600, 1298],
+          ["before-item", "The full form, for anything the line left out", 600, 1298],
+        ],
+      },
+      {
+        stage: "Design",
+        h: "Day dots",
+        p: "Commercial kitchens put a coloured sticker on food for each day of the week. Before borrows the idea: every weekday has its own colour, used in the week strip and on every row. The day and date are always written too, so colour is never the only cue.",
+        img: [
+          ["before-home", "The week at a glance, then the list", 600, 1298],
+          ["before-dark", "The same list in the dark theme", 600, 1298],
+        ],
+      },
+      {
+        stage: "Design",
+        h: "Money and everyday reminders",
+        p: "Money shows this month against a limit you set, the next six months, price rises, and what cancelling has saved. For people who don't know where to start, 36 ready-made reminders cover health, bills, home, family, vehicle and documents.",
+        img: [
+          ["before-money", "This month, price rises and the months ahead", 600, 1298],
+          ["before-ideas", "Ready-made reminders to add in a tap", 600, 1298],
+        ],
+      },
+      {
+        stage: "Design",
+        h: "Language, access and privacy",
+        p: "Typing, reminders and every screen work in seven languages. The app can lock with a fingerprint, face or PIN, and can hide names in notifications.",
+        img: [
+          ["before-hindi", "The list in Hindi", 600, 1298],
+          ["before-settings", "Reminder time, app lock and language", 600, 1298],
+        ],
+      },
+      {
+        stage: "Deliver",
+        h: "What shipped, and what comes next",
+        p: "Version 1.2.0 is built for Android. Automated tests check the typed-line reader, reminders, translations and colour contrast on every change.",
+        cols: [
+          ["Next: Google Play", "Publish the app on the Play Store."],
+          ["Next: native speakers", "Have each translation checked by someone who speaks the language."],
+        ],
+      },
+    ],
+  },
   ibrd: {
     name: "IBRD Capital Dashboard",
     title: "IBRD Capital Dashboard: who has subscribed, and what is still due",
@@ -7329,6 +7405,7 @@ const ORDER = [
   "verano",
   "ahara",
   "yatra",
+  "before",
   "ibrd",
   "ida",
   "clock",

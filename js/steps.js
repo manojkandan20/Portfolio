@@ -41,7 +41,7 @@
     "Final render": ["Deliver"],
   };
   const GROUP = {};
-  for (const id of ["nest", "nestai", "nestall", "verano", "ahara", "yatra"]) GROUP[id] = "lead";
+  for (const id of ["nest", "nestai", "nestall", "verano", "ahara", "yatra", "before"]) GROUP[id] = "lead";
   for (const id of ["clock", "shop", "rest", "voda", "robin", "vlog"]) GROUP[id] = "ux";
   if (typeof MORE_GROUPS !== "undefined") {
     const key = { "World Bank Group": "wb", "UX case studies": "ux", "Enterprise and automotive": "ent", "Web and app interfaces": "web", "Architecture and 3D": "viz" };
@@ -88,6 +88,14 @@
       Testing: ["Used as a reference on live projects"],
       Handoff: ["Shared with product teams"],
     },
+    before: {
+      Research: ["Everyday things people forget, from trials to passports"],
+      Users: ["Anyone with bills, trials, food or papers to keep track of"],
+      Flows: ["Type a line, check the preview, get reminded, mark it done"],
+      Wireframes: ["Worked out directly in the running app"],
+      Testing: ["Automated checks of logic, translations and contrast"],
+      Handoff: ["None needed: designed and built by one person"],
+    },
     verano: { Research: ["Questions leaders bring to the monthly review"], Users: ["Leaders in a 45-minute monthly review"] },
   };
 
@@ -125,6 +133,7 @@
   const FILLER = /^(more|every|project cover|the full|from the case study|what is here)/i;
   // Problem statements written by hand where the first sentence of the case study is not one
   const PROBLEM = {
+    before: "Trials, bills, food and documents all have dates that are easy to forget until it is too late to act.",
     nestai: "Employees switched between HR, IT, finance, transport and learning portals to get simple things done.",
     nestall: "Employees switched between HR, IT, finance, transport and learning portals to get simple things done.",
     ida: "Staff needed IDA allocation figures by window, region and country away from the desktop portal.",

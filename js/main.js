@@ -17,6 +17,8 @@ const GROUPS = [
         "An Indian-first nutrition app. Meals log in one tap or by chatting with Chiku Joshi, an AI companion, using local dishes, portions and diets.",
       yatra:
         "A travel companion for 244 countries and 34,000+ cities, with nearby places, route planning, an AI guide and one-tap SOS.",
+      before:
+        "A reminder app for things that expire, renew or fall due. Type one line, such as “Netflix 649 monthly on 12”, and it warns you in time.",
     },
   ],
   [
@@ -64,6 +66,7 @@ const TAGS = {
   verano: ["Data", "Enterprise"],
   ahara: ["AI", "Mobile", "Live"],
   yatra: ["AI", "Mobile", "Live"],
+  before: ["Mobile", "Live"],
   ibrd: ["Data", "Enterprise"],
   ida: ["Data", "Mobile"],
   clock: ["AI", "Enterprise"],
