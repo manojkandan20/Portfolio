@@ -146,7 +146,7 @@
   };
   const OUTCOME = {
     kuyil: "Version 1.0 is built for Android and can be downloaded from its website.",
-    pangat: "The web app is live to look around and an Android version is built. Joining isn't open yet.",
+    pangat: "The web app is live and open to join, and an Android version is built. No real donations yet.",
     remainder: "Version 1.2.0 is built for Android and can be downloaded from GitHub.",
     nest: "Usability testing showed 96% task success and a SUS score of 91, and the design meets WCAG 2.1 AA.",
   };

@@ -7856,7 +7856,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "The web app is live to look around, and an Android version is built. Joining isn't open yet, so there are no real donations to report.",
+        "p": "The web app is live and open to join, and an Android version is built. No kitchens or ashrams have used it yet, so there are no real donations to report.",
         "cols": [
           [
             "Next: interviews",
