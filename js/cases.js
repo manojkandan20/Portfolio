@@ -6785,9 +6785,9 @@ const CASES = {
       },
     ],
   },
-  before: {
-    name: "Before",
-    title: "Before: catch things before they expire, renew or fall due",
+  remainder: {
+    name: "Remainder",
+    title: "Remainder: catch things before they expire, renew or fall due",
     lead: "A phone app that keeps bills, free trials, food, documents and appointments in one list. You add something by typing one line, and it reminds you in time to act.",
     facts: [
       ["Role", "Designer and builder"],
@@ -6796,7 +6796,7 @@ const CASES = {
       ["Model", "Free for up to 12 items, with a Plus plan"],
     ],
     live: ["https://github.com/manojkandan20/Remainder/releases/latest", "Download for Android"],
-    hero: ["before", "Money, the main list and ready-made reminders"],
+    hero: ["remainder", "Money, the main list and ready-made reminders"],
     sections: [
       {
         stage: "Discover",
@@ -6818,18 +6818,18 @@ const CASES = {
         h: "Type one line",
         p: "“Gym 799 monthly on 5” becomes a subscription with a price, a date and a repeat. A preview above the keyboard shows what the app understood before anything is saved, and one tap opens the full form.",
         img: [
-          ["before-empty", "The first screen offers examples to tap", 600, 1298],
-          ["before-type", "The typed line, understood before saving", 600, 1298],
-          ["before-item", "The full form, for anything the line left out", 600, 1298],
+          ["remainder-empty", "The first screen offers examples to tap", 600, 1298],
+          ["remainder-type", "The typed line, understood before saving", 600, 1298],
+          ["remainder-item", "The full form, for anything the line left out", 600, 1298],
         ],
       },
       {
         stage: "Design",
         h: "Day dots",
-        p: "Commercial kitchens put a coloured sticker on food for each day of the week. Before borrows the idea: every weekday has its own colour, used in the week strip and on every row. The day and date are always written too, so colour is never the only cue.",
+        p: "Commercial kitchens put a coloured sticker on food for each day of the week. Remainder borrows the idea: every weekday has its own colour, used in the week strip and on every row. The day and date are always written too, so colour is never the only cue.",
         img: [
-          ["before-home", "The week at a glance, then the list", 600, 1298],
-          ["before-dark", "The same list in the dark theme", 600, 1298],
+          ["remainder-home", "The week at a glance, then the list", 600, 1298],
+          ["remainder-dark", "The same list in the dark theme", 600, 1298],
         ],
       },
       {
@@ -6837,8 +6837,8 @@ const CASES = {
         h: "Money and everyday reminders",
         p: "Money shows this month against a limit you set, the next six months, price rises, and what cancelling has saved. For people who don't know where to start, 36 ready-made reminders cover health, bills, home, family, vehicle and documents.",
         img: [
-          ["before-money", "This month, price rises and the months ahead", 600, 1298],
-          ["before-ideas", "Ready-made reminders to add in a tap", 600, 1298],
+          ["remainder-money", "This month, price rises and the months ahead", 600, 1298],
+          ["remainder-ideas", "Ready-made reminders to add in a tap", 600, 1298],
         ],
       },
       {
@@ -6846,8 +6846,8 @@ const CASES = {
         h: "Language, access and privacy",
         p: "Typing, reminders and every screen work in seven languages. The app can lock with a fingerprint, face or PIN, and can hide names in notifications.",
         img: [
-          ["before-hindi", "The list in Hindi", 600, 1298],
-          ["before-settings", "Reminder time, app lock and language", 600, 1298],
+          ["remainder-hindi", "The list in Hindi", 600, 1298],
+          ["remainder-settings", "Reminder time, app lock and language", 600, 1298],
         ],
       },
       {
@@ -7405,7 +7405,7 @@ const ORDER = [
   "verano",
   "ahara",
   "yatra",
-  "before",
+  "remainder",
   "ibrd",
   "ida",
   "clock",
