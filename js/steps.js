@@ -90,10 +90,6 @@
     },
     remainder: {
       Research: ["Everyday things people forget, from trials to passports"],
-      Users: ["Anyone with bills, trials, food or papers to keep track of"],
-      Flows: ["Type a line, check the preview, get reminded, mark it done"],
-      Wireframes: ["Worked out directly in the running app"],
-      Testing: ["Automated checks of logic, translations and contrast"],
       Handoff: ["None needed: designed and built by one person"],
     },
     verano: { Research: ["Questions leaders bring to the monthly review"], Users: ["Leaders in a 45-minute monthly review"] },
@@ -141,6 +137,7 @@
     research: "Teams often choose a solution before they agree on the problem.",
   };
   const OUTCOME = {
+    remainder: "Version 1.2.0 is built for Android and can be downloaded from GitHub.",
     nest: "Usability testing showed 96% task success and a SUS score of 91, and the design meets WCAG 2.1 AA.",
   };
   function summaryFor(id) {

@@ -6804,6 +6804,16 @@ const CASES = {
         p: "The trial that turns into a charge. The bill. The curd at the back of the fridge. The passport you only check at the airport. Each one lives in a different place, and none of them warns you early enough.",
       },
       {
+        stage: "Discover",
+        h: "Who it is for",
+        p: "The app is for anyone whose week is full of small dates. The features cover three common situations.",
+        cols: [
+          ["Paying for subscriptions","Wants to know before a trial turns into a charge, and what everything costs over a year."],
+          ["Running a home","Has bills, food in the fridge, a water filter to change and birthdays to remember."],
+          ["Keeping papers and health in order","Needs early notice for a passport, and exact times for medicine and appointments."],
+        ],
+      },
+      {
         stage: "Define",
         h: "Design goals",
         cols: [
@@ -6812,6 +6822,31 @@ const CASES = {
           ["Early enough to act", "Documents warn 60 days ahead. Bills and trials warn 3 days ahead."],
           ["Private by default", "The list stays on the phone. No account, no ads and no tracking."],
         ],
+      },
+      {
+        stage: "Define",
+        h: "User flow: add, remind, act",
+        p: "Every item follows the same three steps. The flow has one rule: never ask a question the typed line already answered.",
+        steps: ["Add: type a line and check the preview. If the date is missing, pick one with a tap.","Remind: one daily message covers everything due. Items with a time also get their own alert.","Act: finish or snooze from the notification or the list. Repeating items move to their next date by themselves."],
+        img: [["remainder-flow","User flow from typing a line to finishing the item",1400,641]],
+      },
+      {
+        stage: "Define",
+        h: "App structure",
+        p: "Three tabs keep the app small. The list answers what needs doing, Money answers what it costs, and Settings holds everything set once.",
+        img: [["remainder-ia","What sits under each tab",1400,847]],
+      },
+      {
+        stage: "Design",
+        h: "Wireframes",
+        p: "The wireframes show the layout without colour, so the order of information is easy to judge. The numbers mark the main decisions.",
+        cols: [
+          ["My list","1. A plain sentence says how much needs doing. 2. The week strip shows busy days. 3. Items are grouped by how soon they are due. 4. The add line stays at the bottom, within reach of the thumb."],
+          ["Adding","1. The preview sits right above the text field, so mistakes are seen before saving. 2. One field replaces a form."],
+          ["Acting","1. The row opens in place, so the list is never lost. 2. The buttons fit the type of item, such as cancel or keep. 3. Undo appears after each action."],
+          ["Money","1. This month comes first, against your limit. 2. Price rises are called out. 3. The months ahead show what is coming."],
+        ],
+        img: [["remainder-wire-list","My list",600,1298],["remainder-wire-add","Adding by typing one line",600,1298],["remainder-wire-act","Opening an item to act on it",600,1298],["remainder-wire-money","Money",600,1298]],
       },
       {
         stage: "Design",
@@ -6834,6 +6869,17 @@ const CASES = {
       },
       {
         stage: "Design",
+        h: "Reminders that stay quiet",
+        p: "Too many alerts get ignored, so the app follows clear rules about when not to interrupt.",
+        cols: [
+          ["One message, most urgent first","Everything due is grouped into a single daily message. Days with nothing due stay silent."],
+          ["Notice that fits the item","Documents start 60 days ahead, medicines 14, birthdays 7, bills and trials 3, and food 2."],
+          ["No double alerts","A daily pill has its own alert, so it stays out of the morning message."],
+          ["Safe buttons","Notifications offer simple answers such as paid or done. Cancelling something needs the app."],
+        ],
+      },
+      {
+        stage: "Design",
         h: "Money and everyday reminders",
         p: "Money shows this month against a limit you set, the next six months, price rises, and what cancelling has saved. For people who don't know where to start, 36 ready-made reminders cover health, bills, home, family, vehicle and documents.",
         img: [
@@ -6851,11 +6897,29 @@ const CASES = {
         ],
       },
       {
+        stage: "Design",
+        h: "Accessibility",
+        p: "Accessibility rules are built into the shared components, so every screen gets them.",
+        cols: [
+          ["Contrast","Text meets 4.5:1 and control outlines meet 3:1, in light and dark themes."],
+          ["Touch and keyboard","Every control is at least 48 points high and shows a clear focus ring."],
+          ["Larger text","Most text follows the phone’s font size, up to twice the normal size."],
+          ["Screen readers","An item can be finished straight from its row, and Undo waits until it is dismissed."],
+        ],
+      },
+      {
+        stage: "Deliver",
+        h: "Testing",
+        p: "The app has 120 automated tests, and they run on GitHub before every release. They check the rules behind the design, not only the code.",
+        list: ["Typed lines are read correctly in all seven languages","Reminders are grouped, on time and never sent twice","Colour contrast passes in both themes","A bill can’t be paid twice from an old notification","A damaged backup is refused instead of loaded"],
+      },
+      {
         stage: "Deliver",
         h: "What shipped, and what comes next",
-        p: "Version 1.2.0 is built for Android. Automated tests check the typed-line reader, reminders, translations and colour contrast on every change.",
+        p: "Version 1.2.0 is built for Android. It can be downloaded from GitHub.",
         cols: [
           ["Next: Google Play", "Publish the app on the Play Store."],
+          ["Next: usability test", "Watch five to eight people add and finish items, and time how long a first reminder takes."],
           ["Next: native speakers", "Have each translation checked by someone who speaks the language."],
         ],
       },
