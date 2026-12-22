@@ -7880,8 +7880,8 @@ const CASES = {
   },
   kuyil: {
     "name": "Kuyil",
-    "title": "Kuyil: a small music player with a click wheel and a singing bird",
-    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio and free songs in many languages, saved songs play without internet, and a bird sings one new song a day.",
+    "title": "Kuyil: a small music player with a click wheel and a dancing peacock",
+    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio and free songs in many languages, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
     "facts": [
       [
         "Role",
@@ -8164,6 +8164,75 @@ const CASES = {
       },
       {
         "stage": "Design",
+        "h": "Version 1.4: a classic player, a dancing peacock",
+        "p": "People asked for the look of the old click-wheel players. The screen grew and the wheel shrank. Home splits in two, with the menu on the left and the cover of what is playing on the right. Now playing puts a big cover in the middle, and one button turns it into bars that move with the music. The bird became a peacock: it perches only where it covers nothing, beside the wheel or in its nest on the home screen, and opens its fan and dances while music plays.",
+        "img": [
+          [
+            "kuyil-v14-home",
+            "Home: the menu, and the cover of what is playing",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v14-now",
+            "Now playing, with a big cover",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v14-viz",
+            "The cover turned into a visualizer",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Live radio or a full song?",
+        "p": "Listeners could not tell a radio station from a song they could save. Now every row says Radio or Song, and a list that has both shows them under two headings that explain the difference: radio plays what is on air now, a song plays from the start and can be saved. Tamil hits run from the 1960s to today, each list checked against a public song catalogue.",
+        "img": [
+          [
+            "kuyil-v14-kinds",
+            "Radio and songs, under their own headings",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v14-eras",
+            "Tamil hits from the 60s to now",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Devotional songs with no internet, and listening together",
+        "p": "Seven devotional recordings, all public domain or openly licensed, now come inside the app, so they play with no signal. Listen together lets one phone start a room; friends join with a six-letter code or a link and hear the same song at the same moment, each on their own phone. Songs that are only on a phone are never sent.",
+        "img": [
+          [
+            "kuyil-v14-devo",
+            "Devotional songs inside the app",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v14-room",
+            "A room: the code, who is listening",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v14-guest",
+            "A friend in the room, in Tamil",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
         "h": "Design system: colour",
         "p": "The body of the player can be any of six colours, like the metal players it borrows from. The text sits on its own screen, so the choice of colour never lowers the contrast. Every text pair passes the 4.5:1 needed for WCAG AA.",
         "img": [
@@ -8209,8 +8278,9 @@ const CASES = {
           "Rows are at least 50 pixels high, and every button has a spoken name.",
           "When a screen opens, focus moves to its title, so TalkBack users know where they are.",
           "Saved, playing and chosen are shown with a symbol or a label as well as colour.",
-          "Light and dark follow the phone. The bird gets lighter feathers at night.",
-          "With reduced motion switched on, the bird stays still."
+          "Light and dark follow the phone.",
+          "Every row says Radio or Song in words, not only with a red dot.",
+          "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen."
         ],
         "img": [
           [
