@@ -7882,7 +7882,7 @@ const CASES = {
   kuyil: {
     "name": "Kuyil",
     "title": "Kuyil: a small music player with a click wheel and a dancing peacock",
-    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio and free songs in many languages, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
+    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z and free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
     "facts": [
       [
         "Role",
@@ -8243,7 +8243,7 @@ const CASES = {
           ],
           [
             "Listen",
-            "Live radio and full songs, told apart on every row. A visualizer with bass modes, a sleep timer and lock-screen controls."
+            "Live radio, live TV and full songs, told apart on every row. A 10-band equaliser, Smart sound, even volume, a visualizer that follows the song, a sleep timer and lock-screen controls."
           ],
           [
             "Keep",
@@ -8355,6 +8355,220 @@ const CASES = {
         ]
       },
       {
+        "stage": "Discover",
+        "h": "Version 1.6: what listeners asked for next",
+        "p": [
+          "Two requests came after 1.5.1. One was to watch free live channels from A to Z, including what comes \"through satellite\". The other was sound that holds up anywhere: on a phone speaker in a quiet room, on a noisy bus, or with headphones late at night, at a volume that does not jump from song to song.",
+          "Both requests needed a plain answer first. A phone has no satellite receiver, so satellite TV cannot play on it. What does work is the free stream many channels put on their own official YouTube channel. Paid channels such as Sun or Star are not free, so they are left out and the screen says so."
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Desk research: how others handle it",
+        "p": "A look at how familiar apps handle live TV and loudness, to choose what to borrow and what to avoid.",
+        "table": [
+          [
+            "Area",
+            "What others do",
+            "What Kuyil takes from it"
+          ],
+          [
+            "Even volume",
+            "Streaming apps measure loudness in LUFS and turn every song to the same level. Spotify's settings are Quiet −19, Normal −14 and Loud −11 LUFS.",
+            "The same three levels and the same standard, ITU BS.1770, so one song never shouts over the next"
+          ],
+          [
+            "Equalisers",
+            "Phone makers each ship their own, with 5 bands on some phones and none on others",
+            "A 10-band equaliser inside the app that sounds the same on every phone"
+          ],
+          [
+            "Live TV apps",
+            "Most need an account or a plan, and many open on a grid of tiles",
+            "One A to Z list, two filters, no account, and an honest line about what is missing"
+          ],
+          [
+            "Visualizers",
+            "One look for every song, picked by hand",
+            "A look that follows the song, and a choice to fix one"
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Goals for 1.6",
+        "cols": [
+          [
+            "Say what it can't do",
+            "No satellite and no paid channels, explained before anyone has to wonder."
+          ],
+          [
+            "Same level, every song",
+            "Quiet and loud recordings land at the same loudness, with no clipping."
+          ],
+          [
+            "Fits the place",
+            "The sound changes for a speaker, headphones, a noisy place or night, by itself or by choice."
+          ],
+          [
+            "Nothing new to learn",
+            "TV and sound use the same rows, wheel and back button as the rest of the app."
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Live TV: A to Z, two filters, one player",
+        "p": "Live TV is its own menu, next to Live radio, so live things sit together and never mix with songs you can keep.",
+        "steps": [
+          "Pick: channels are listed A to Z under letter headings, and two filters narrow them by language and by kind: news, public, devotional, world or science.",
+          "Watch: the player opens full screen and the music pauses. A red Live label appears only once the picture is really live.",
+          "Move on: Previous and Next change channel without going back, and Back returns to the same place in the list."
+        ],
+        "list": [
+          "When a channel is not live right now, the screen says so in words and offers the next channel or YouTube, instead of a black box.",
+          "The phone finds each channel's live video itself. Tests showed that cloud servers are always told \"not live\", so the server is only a backup.",
+          "Turning the phone sideways fills the screen with the picture."
+        ],
+        "img": [
+          [
+            "kuyil-v16-tv-list",
+            "Live TV: A to Z with language and kind filters",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-tv-play",
+            "DD Tamil playing, channel 21 of 73",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-tv-off",
+            "A channel that is not live, said in words",
+            600,
+            1231
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Sound: one engine, measured like the big apps",
+        "p": "Version 1.6 swaps the phone's own sound effects, which differ from phone to phone, for one sound engine inside the app. It works on the music before it reaches the speaker and before the visualizer sees it, so what you see matches what you hear.",
+        "cols": [
+          [
+            "Equaliser",
+            "Ten bands from 31 Hz to 16 kHz, ±12 dB. Each slider reads out its value, such as +3 dB, and you hear the change at once."
+          ],
+          [
+            "Even volume",
+            "Loudness is measured as broadcasters do (LUFS, ITU BS.1770) and every song is brought to Quiet −19, Normal −14 or Loud −11."
+          ],
+          [
+            "Peak guard",
+            "A limiter keeps every peak under −1 dB, so raising a song never makes it crackle."
+          ],
+          [
+            "Where you're listening",
+            "Automatic follows the output: phone speaker, wired or USB headphones, or Bluetooth. Noisy place and Night can also be chosen."
+          ]
+        ],
+        "img": [
+          [
+            "kuyil-v16-snd",
+            "The live meter: −14.2 LUFS on the phone speaker",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-snd-eq",
+            "Ten bands, each with its value in words",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-snd-level",
+            "Even volume, in the same three levels as streaming apps",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-snd-place",
+            "Where you're listening",
+            600,
+            1231
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Smart sound and a visualizer that follows the song",
+        "p": "Smart sound listens to each song for about eight seconds, compares its balance with a natural curve, and corrects half the difference. A boomy song loses some bass, and a dull recording gets some sparkle. It is music analysis that runs on the phone, not an AI model, and the name says what it does.",
+        "list": [
+          "Smart sound is the second style in the list, under Normal, with a one-line description so nobody has to guess what it does.",
+          "Changes are small and slow: at most a few decibels, in steps too fine to notice as a jump.",
+          "Visualizer look on Automatic picks a beat pulse for strong bass and beat, a calm wave for soft songs, and bars for the rest. It holds a choice for eight seconds, so the screen never flickers between looks.",
+          "Anyone who prefers one look can fix it: Bars, Beat pulse or Calm wave."
+        ],
+        "img": [
+          [
+            "kuyil-v16-snd-smart",
+            "Smart sound chosen, with Noisy place and Loud",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-snd-look",
+            "Visualizer look, with Automatic explained",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-snd-pulse",
+            "The beat pulse while a song plays",
+            600,
+            1231
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Testing 1.6",
+        "p": "These checks ran on a computer and a simulated phone. The sound and Live TV still need a real phone.",
+        "cols": [
+          [
+            "Loudness, against the standard",
+            "A 997 Hz test tone at −23 dBFS measured −23.00 LUFS, as the standard requires. Songs at −24 and −8 LUFS both ended at −14.0."
+          ],
+          [
+            "Equaliser accuracy",
+            "+6 dB at 1 kHz measured +6.00 dB, and every band landed within limits. Peaks never went over −1 dB, and silence stayed silent."
+          ],
+          [
+            "Live TV",
+            "DD Tamil played live in both apps, the phone found the live video by itself, and a channel that was off air was explained in words."
+          ],
+          [
+            "Screens",
+            "Every new screen passed the walkthroughs and the automatic accessibility checks, in English and Tamil."
+          ]
+        ],
+        "img": [
+          [
+            "kuyil-v16-tv-ta",
+            "Live TV in Tamil",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v16-snd-ta",
+            "The equaliser in Tamil",
+            600,
+            1231
+          ]
+        ]
+      },
+      {
         "stage": "Design",
         "h": "Design system: colour",
         "p": "The body of the player can be any of six colours, like the metal players it borrows from. The text sits on its own screen, so the choice of colour never lowers the contrast. Every text pair passes the 4.5:1 needed for WCAG AA.",
@@ -8405,6 +8619,8 @@ const CASES = {
           "Every row says Radio or Song in words, not only with a red dot.",
           "Now playing text is 14 to 19 pixels, and the time bar is 44 pixels tall to touch, with the time read out as 1:20 of 3:19.",
           "Sing with music reads each step out once, and the microphone is used only after you tap Start singing.",
+          "Each equaliser slider reads its value aloud, such as 31 Hz, +6 dB, and the wheel or arrow keys move it.",
+          "Live TV says Live, or that a channel is not live, in words, and Previous and Next are full-width buttons.",
           "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen."
         ],
         "img": [
@@ -8444,7 +8660,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.5.1 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
+        "p": "Version 1.6 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
         "cols": [
           [
             "Next: real phones",
