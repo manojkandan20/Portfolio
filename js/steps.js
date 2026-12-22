@@ -145,7 +145,7 @@
     research: "Teams often choose a solution before they agree on the problem.",
   };
   const OUTCOME = {
-    kuyil: "Version 1.5 is built for Android and can be downloaded from its website.",
+    kuyil: "Version 1.5.1 is built for Android and can be downloaded from its website.",
     pangat: "The web app is live and open to join, and an Android version is built. No real donations yet.",
     remainder: "Version 1.2.0 is built for Android and can be downloaded from GitHub.",
     nest: "Usability testing showed 96% task success and a SUS score of 91, and the design meets WCAG 2.1 AA.",

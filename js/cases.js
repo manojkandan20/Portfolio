@@ -8325,6 +8325,36 @@ const CASES = {
       },
       {
         "stage": "Design",
+        "h": "Version 1.5.1: listening to feedback",
+        "p": "The split home from version 1.4 did not land: the cover took space and the menu felt cramped. Home is one full-width menu again, with a short news band and the peacock perched at its end. Three more changes came from the same review.",
+        "list": [
+          "Search moved to the top. It is the quickest way to any song, it is reached without scrolling, and a screen reader says it first.",
+          "Live radio got its own menu. Radio and full songs no longer share a list: the radio menu says up front that stations play what is on air, need internet and can't be saved.",
+          "The peacock is a third bigger, and its flights bend around the screen instead of across it, so it never covers the menu while it moves."
+        ],
+        "img": [
+          [
+            "kuyil-v151-home",
+            "One menu again, with Search first",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v151-radio",
+            "Live radio, its own menu",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v151-stations",
+            "Tamil stations, each marked Radio",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
         "h": "Design system: colour",
         "p": "The body of the player can be any of six colours, like the metal players it borrows from. The text sits on its own screen, so the choice of colour never lowers the contrast. Every text pair passes the 4.5:1 needed for WCAG AA.",
         "img": [
@@ -8413,7 +8443,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.5 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
+        "p": "Version 1.5.1 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
         "cols": [
           [
             "Next: real phones",
