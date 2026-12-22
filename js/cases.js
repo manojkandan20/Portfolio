@@ -7882,7 +7882,7 @@ const CASES = {
   kuyil: {
     "name": "Kuyil",
     "title": "Kuyil: a small music player with a click wheel and a dancing peacock",
-    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
+    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
     "facts": [
       [
         "Role",
@@ -7890,7 +7890,7 @@ const CASES = {
       ],
       [
         "Platform",
-        "Android"
+        "Android app, and a web app for iPhone"
       ],
       [
         "Languages",
@@ -7904,6 +7904,10 @@ const CASES = {
     "live": [
       "https://kuyil-music.vercel.app",
       "Get Kuyil for Android"
+    ],
+    "app": [
+      "https://kuyil-music.vercel.app/app/",
+      "Open on iPhone"
     ],
     "hero": [
       "kuyil",
@@ -8661,6 +8665,25 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.9: Kuyil on iPhone",
+        "p": "Kuyil was Android only, and many people use iPhones. A native iPhone app has to be built on a Mac and needs a paid Apple developer account, so the first iPhone version is a web app: it opens in Safari, and Add to Home Screen gives it its own icon and a full screen, like any app.",
+        "list": [
+          "The same app, not a copy: the screens, menus and languages are the Android app's own files. Only the player underneath is new. On Android it is Java; on iPhone the browser plays the sound.",
+          "The sound follows the same rules as on Android: the 10-band equaliser, Smart sound, even volume measured in LUFS and the -1 dB peak guard, built with the browser's Web Audio. Tests check that both give the same bands and loudness aims.",
+          "iPhones can't play the Ogg files most free songs come in, so Kuyil plays the MP3 copy Wikimedia makes of each one, and the devotional songs come as M4A.",
+          "Apple's guidance for iPhone: the iPhone's own font, room for the notch and the home bar, 44-point touch targets, no double-tap zoom, and light or dark to match the phone.",
+          "Safari gives web pages no install button, so a card shows once and says how: tap Share, then Add to Home Screen. It speaks all five languages.",
+          "What is honest to say: phone notifications need the Android app, radio stations that don't allow it play without the equaliser, and the iPhone may pause music when the screen locks while Kuyil is open in Safari."
+        ],
+        "img": [
+          ["kuyil-v19-home", "On iPhone: how to add Kuyil to the Home Screen", 600, 1298],
+          ["kuyil-v19-now", "Now playing, from the iPhone copy of a devotional song", 600, 1298],
+          ["kuyil-v19-sound", "Sound, with the loudness meter in LUFS", 600, 1298],
+          ["kuyil-v19-ta", "The same card, in Tamil", 600, 1298]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -8766,7 +8789,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.8.1 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
+        "p": "Version 1.9 is built for Android, and the same app opens on iPhone at kuyil-music.vercel.app/app. Some languages have only a few full songs so far, and radio fills the gap.",
         "cols": [
           [
             "Next: real phones",
