@@ -6680,6 +6680,7 @@ const CASES = {
       ["Model", "Free, with a Premium plan"],
     ],
     live: ["https://yatra-explorer.vercel.app", "Open Yatra Explorer"],
+    app: ["https://yatra-explorer.vercel.app/android.html", "Get the Android app"],
     hero: ["yatra-explore", "Explore opens on what is good nearby right now"],
     sections: [
       {

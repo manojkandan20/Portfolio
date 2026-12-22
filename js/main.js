@@ -87,7 +87,7 @@ const LABEL = { AI: "AI", Enterprise: "Enterprise", Data: "Data and dashboards",
 const FILTERS = [["all", "All work"], ...Object.entries(LABEL)];
 
 const $ = (id) => document.getElementById(id);
-const live = (c) => (c.live ? `<a class="go" href="${c.live[0]}">${c.live[1]}</a>` : "");
+const live = (c) => [c.live, c.app].filter(Boolean).map(([u, t]) => `<a class="go" href="${u}">${t}</a>`).join(""); // the site, and the Android app when there is one
 const note = (c) => (c.note ? `<em>${c.note}</em>` : "");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 // Animate a DOM change with the View Transitions API where the browser has it
@@ -258,7 +258,7 @@ function casePage(id) {
     )
     .join("")}</ol></section>`;
   const present = `<button type="button" data-present="${id}"><span aria-hidden="true">▶</span> Present this case study</button>`;
-  return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a>${caseLogos(id, 2600, 34)}<h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}<p class="readmeta">${stats(id)} · ${groups.length} process ${groups.length === 1 ? "stage" : "stages"}</p><div class="btns">${c.live ? `<a href="${c.live[0]}">${c.live[1]}</a>` : ""}${present}</div>
+  return `<div class="case-top"><div class="w"><a class="back" href="#work">All work</a>${caseLogos(id, 2600, 34)}<h1 tabindex="-1">${c.title}</h1><p class="lead">${c.lead}</p>${note(c)}<p class="readmeta">${stats(id)} · ${groups.length} process ${groups.length === 1 ? "stage" : "stages"}</p><div class="btns">${[c.live, c.app].filter(Boolean).map(([u, t]) => `<a href="${u}">${t}</a>`).join("")}${present}</div>
     <dl class="meta">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div></div>
     <div class="case-hero"><div class="w">${figure(c.hero, true)}</div></div>
     <div class="w case-body">${toc}<div class="case-main">${c.nums ? nums(c.nums) : ""}${groups.length > 1 ? process : ""}${sections.map(section).join("")}</div></div>
