@@ -8233,6 +8233,98 @@ const CASES = {
       },
       {
         "stage": "Design",
+        "h": "Everything it does, in one place",
+        "p": "Kuyil grew one request at a time, so the home menu was sorted again by what people do most: find, listen, keep, share and make. Search stays near the top, and new things go lower down so nothing anyone has learned moves.",
+        "cols": [
+          [
+            "Find",
+            "Pick a language and it plays at once. Search with filters, ask by voice or by mood, Tamil hits from the 60s to now, Yanni, and trending songs."
+          ],
+          [
+            "Listen",
+            "Live radio and full songs, told apart on every row. A visualizer with bass modes, a sleep timer and lock-screen controls."
+          ],
+          [
+            "Keep",
+            "Save songs for no internet, play the songs already on the phone, and seven devotional recordings that come inside the app."
+          ],
+          [
+            "Share",
+            "Send a song over Bluetooth or Nearby Share, open music files from other apps, and listen together with friends in a room."
+          ],
+          [
+            "Make",
+            "Sing with music: record a voice, and the phone adds music that fits the tune."
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.5: Now playing, like the classic player",
+        "p": "People said the middle of Now playing felt crowded. It now follows the classic player they asked for: the cover on the left; the title, singer, language, liked and '6 of 14' on the right; then a wide time bar with the time gone and the time left. Things used less often moved behind one More options button. The words got bigger and the time bar thicker, so it is easy to read and to drag with a thumb. A small bars badge on the cover shows that tapping it turns the cover into a visualizer.",
+        "img": [
+          [
+            "kuyil-v15-now",
+            "Now playing: cover, song details and the time bar",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v15-more",
+            "More options, one tap away",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v15-viz",
+            "The cover turned into a visualizer",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Sing with music",
+        "p": "A request from the user: sing into the phone and have music join in. Karaoke apps need a backing track for a song that already exists; here people often sing their own tunes, devotional songs or lullabies that have no track. So Kuyil listens instead. It finds the key and the speed of the voice, picks a chord for each bar from the notes that were sung, and plays one of four styles with it: tanpura and tabla, piano, film strings or a lo-fi beat.",
+        "list": [
+          "Research: singing apps upload the voice to a server. This one does it all on the phone, so it works with no internet and nothing is uploaded. The screen says so before you start.",
+          "Honest naming: it is called Sing with music, not AI. It is music analysis on the phone, and the screen explains what it does.",
+          "Three steps, one screen: Start singing; Stop and add music; then hear it right away. Changing the style or the music volume plays the new mix at once, so people compare by ear.",
+          "Feedback while recording: a red dot, the time out of 1:30 and a level bar show the phone can hear you.",
+          "The microphone is used only after Start singing is tapped, and the phone asks first.",
+          "Keep it or not: Save to my songs puts it with the Offline songs, and Share sends the file to any app.",
+          "Accessibility: the step you are on is read out once, not every second; the level bar is hidden from screen readers."
+        ],
+        "img": [
+          [
+            "kuyil-v15-sing",
+            "Before singing: what will happen",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v15-rec",
+            "Recording: the time and a level bar",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v15-ready",
+            "Your key and chords, four styles to try",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v15-sing-ta",
+            "The same, in Tamil at night",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
         "h": "Design system: colour",
         "p": "The body of the player can be any of six colours, like the metal players it borrows from. The text sits on its own screen, so the choice of colour never lowers the contrast. Every text pair passes the 4.5:1 needed for WCAG AA.",
         "img": [
@@ -8280,6 +8372,8 @@ const CASES = {
           "Saved, playing and chosen are shown with a symbol or a label as well as colour.",
           "Light and dark follow the phone.",
           "Every row says Radio or Song in words, not only with a red dot.",
+          "Now playing text is 14 to 19 pixels, and the time bar is 44 pixels tall to touch, with the time read out as 1:20 of 3:19.",
+          "Sing with music reads each step out once, and the microphone is used only after you tap Start singing.",
           "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen."
         ],
         "img": [
@@ -8319,7 +8413,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.0 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
+        "p": "Version 1.5 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
         "cols": [
           [
             "Next: real phones",
