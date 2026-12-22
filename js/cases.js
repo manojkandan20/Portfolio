@@ -7882,7 +7882,7 @@ const CASES = {
   kuyil: {
     "name": "Kuyil",
     "title": "Kuyil: a small music player with a click wheel and a dancing peacock",
-    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z and free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
+    "lead": "An Android music player that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
     "facts": [
       [
         "Role",
@@ -8570,6 +8570,110 @@ const CASES = {
       },
       {
         "stage": "Design",
+        "h": "Version 1.7: Kids, in nine languages",
+        "p": "Parents asked for songs and shows for children in their own language. Openly licensed kids' songs in Indian languages barely exist, and kids' radio is mostly European, so Kuyil gathers 43 official kids' channels instead: ChuChu TV, Pebbles, KidsOne, Videogyan, PBS KIDS, Sesame Street and more.",
+        "list": [
+          "Kids is its own home row, after Live TV, with three ways in: Kids TV, kids radio, and songs for kids by language.",
+          "Songs for kids plays each channel's most-watched videos, so the best-known rhymes come first.",
+          "Most kids' channels post videos rather than stream all day. When a channel isn't live, its latest videos play instead of a black screen. This now works for every channel, news included.",
+          "One plain line tells parents that YouTube can suggest other videos at the end, so they should stay close to young children."
+        ],
+        "img": [
+          [
+            "kuyil-v17-kids",
+            "Kids: TV, radio, and songs by language",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v17-kids-ta",
+            "Six Tamil kids' channels",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v17-kids-play",
+            "ChuChu TV Tamil playing its most-watched rhymes",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.7.1: smoother and lighter",
+        "p": "The next request was for an app that never lags and moves smoothly. Measuring came first, so changes went where the time was actually spent.",
+        "cols": [
+          [
+            "Motion with meaning",
+            "Screens slide in from the right going deeper and from the left coming back, in 0.2 seconds. With reduced motion on, they simply appear."
+          ],
+          [
+            "Measured, not guessed",
+            "On a test phone every screen opened in 5 to 70 milliseconds, and nothing blocked the app after it started."
+          ],
+          [
+            "A visualizer that rests",
+            "It read the screen's colours 33 times a second and kept drawing while paused. Now it reads them once a second and draws nothing while paused, which saves battery."
+          ],
+          [
+            "Less to carry",
+            "About 30 style rules left over from the old bird and the old Now playing were removed."
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.8: listening together, and hearing from people",
+        "p": "Listen together worked, but it sat in a menu of its own, where few would find it. The way in now starts from what people are already doing: listening to a song.",
+        "list": [
+          "Listen with friends is the second item under More options. One tap starts a room with the current song and opens the share sheet for WhatsApp.",
+          "While in a room, Now playing shows one line, \"Listening together · VJN ZNE · 2 here\", and tapping it opens the room. A short note says when a friend joins.",
+          "Devotional songs come inside every copy of Kuyil, so rooms now share them too.",
+          "Tell us what you think, in Settings: three faces with words under them, and a box for a few words. No name or number is asked for, and the screen says so.",
+          "The feedback is read on a private page that needs a reading key, which is not in the app. Share Kuyil with a friend sits next to it."
+        ],
+        "img": [
+          [
+            "kuyil-v18-more",
+            "Listen with friends, from the song",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v18-now",
+            "The room line on Now playing",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v18-fb",
+            "Tell us what you think",
+            600,
+            1231
+          ],
+          [
+            "kuyil-v18-fb-ta",
+            "The same, in Tamil",
+            600,
+            1231
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "See it working: a 70-second demo",
+        "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
+        "video": [
+          "kuyil-demo",
+          "Kuyil demo: the wheel, Live TV, Kids, sound, Listen together and feedback",
+          "kuyil-demo",
+          780,
+          1688
+        ]
+      },
+      {
+        "stage": "Design",
         "h": "Design system: colour",
         "p": "The body of the player can be any of six colours, like the metal players it borrows from. The text sits on its own screen, so the choice of colour never lowers the contrast. Every text pair passes the 4.5:1 needed for WCAG AA.",
         "img": [
@@ -8621,6 +8725,8 @@ const CASES = {
           "Sing with music reads each step out once, and the microphone is used only after you tap Start singing.",
           "Each equaliser slider reads its value aloud, such as 31 Hz, +6 dB, and the wheel or arrow keys move it.",
           "Live TV says Live, or that a channel is not live, in words, and Previous and Next are full-width buttons.",
+          "Screens slide in and back, and with reduced motion on they simply appear.",
+          "The feedback faces have words under them, and the chosen one is announced as pressed.",
           "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen."
         ],
         "img": [
@@ -8660,7 +8766,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.6 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
+        "p": "Version 1.8.1 is built and can be downloaded from its website. Some languages have only a few full songs so far, and radio fills the gap.",
         "cols": [
           [
             "Next: real phones",
@@ -8676,7 +8782,7 @@ const CASES = {
           ],
           [
             "What to measure",
-            "Time to first song, songs saved before a trip, and how many people keep the daily song on."
+            "Time to first song, songs saved before a trip, how many people keep the daily song on, and what people say in Tell us what you think."
           ]
         ]
       }

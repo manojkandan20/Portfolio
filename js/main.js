@@ -182,6 +182,11 @@ function section(s) {
     );
   }
   if (s.nums) body.push(nums(s.nums));
+  // A short screen recording: plays only when asked, with a still picture first
+  if (s.video) {
+    const [file, caption, poster, w, h] = s.video;
+    body.push(`<figure class="demo"><video controls playsinline preload="none" poster="${src(poster)}" width="${w}" height="${h}" aria-label="${caption}"><source src="img/${file}.mp4" type="video/mp4"></video><figcaption>${caption}</figcaption></figure>`);
+  }
   if (s.cols)
     body.push(
       `<div class="cols">${s.cols.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>`,

@@ -2890,3 +2890,7 @@ html.vt-circle::view-transition-new(root) {
     stroke-dashoffset: 0;
   }
 }
+/* A demo video inside a case study */
+.demo { margin: 20px 0 0; }
+.demo video { display: block; width: 100%; max-width: 340px; height: auto; border-radius: 22px; background: #000; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.demo figcaption { max-width: 340px; }
