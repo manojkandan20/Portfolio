@@ -8876,6 +8876,83 @@ const CASES = {
         ]
       },
       {
+        "stage": "Discover",
+        "h": "Version 1.23: what the big apps added lately",
+        "p": "A second look at the newest features of the big music apps, to find what Kuyil was still missing.",
+        "table": [
+          [
+            "App",
+            "Recent feature",
+            "Kuyil's answer"
+          ],
+          [
+            "Deezer",
+            "Flow moods: endless music in one mood",
+            "Mood flow, in eight moods that suit Indian listening, from Love to Morning bhakti"
+          ],
+          [
+            "Spotify",
+            "Smart Shuffle and Snooze: what you skip shapes what plays next",
+            "Two quick skips and Mood flow moves to the next mood by itself, with a short note"
+          ],
+          [
+            "JioSaavn",
+            "Music Profile, and a Replay recap inspired by ragas",
+            "Your raga this week, from the mood you play most"
+          ],
+          [
+            "YouTube Music",
+            "Ask Music: radio from a typed prompt",
+            "Already there: the AI DJ"
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.23: a screen that lives with your day",
+        "p": "The brief asked for some magic on screen that also makes the app easier to use. The answer was a background that tells the time and the weather at a glance, while the menu stays calm and readable.",
+        "list": [
+          "A living sky behind the glass: warm at dawn, blue by day, pink and violet at dusk, deep at night.",
+          "The last known weather adds slanting rain, slow clouds or twinkling stars. It needs only the clock and the last weather, so it works offline.",
+          "Light on every phone: the sky is one layer of CSS animation. It pauses when Kuyil is in the background, and stays still on modest phones, so the glass never has to be blurred again every frame.",
+          "Home rows glide in one after another, and rows answer a press. Anyone who asks the phone for reduced motion gets none of it.",
+          "Text size: Normal, Large and Largest. At bigger sizes the words wrap instead of being cut off.",
+          "Mood flow sits in Music and in Right now. It only changes Kuyil's own mixes, never a playlist the listener picked."
+        ],
+        "img": [
+          [
+            "kuyil-v123-rain",
+            "A rainy day: rain behind the glass",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v123-night",
+            "Night, in dark mode, with stars",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v123-flow",
+            "Mood flow",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v123-raga",
+            "Your raga this week",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v123-big-ta",
+            "Largest text, in Tamil",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -8945,7 +9022,8 @@ const CASES = {
           "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen.",
           "Swara practice says In tune, or how many cents high or low, in words. The needle and the trace add to the words and are hidden from screen readers.",
           "Right now's greeting and the moment line are read out as a status when the screen opens.",
-          "Everything Kuyil learns can be seen in What Kuyil knows, and wiped with one button."
+          "Everything Kuyil learns can be seen in What Kuyil knows, and wiped with one button.",
+          "Text size goes up to Largest, and words wrap rather than being cut. The living sky is hidden from screen readers and still with reduced motion."
         ],
         "img": [
           [
@@ -8996,7 +9074,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.22 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.23 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
