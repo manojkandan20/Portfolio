@@ -9257,6 +9257,53 @@ const CASES = {
         "p": "67 screens open in a phone-sized browser with no script errors. A scripted run made a station from Now playing, recorded an intro with a pretend microphone, played the intro then the song, moved to the next song when one ended, sent a station, opened the sent file as a second phone would, turned down a wrong file, and switched Smart return off. 52 unit tests pass, including that a tampered station file can't slip in anything but audio. The run also caught \"1 songs\", now \"1 song\" in all five languages. Smart return on a real call, and the microphone on a real phone, still need a check on a device."
       },
       {
+        "stage": "Design",
+        "h": "Version 1.34: a studio finish on every song",
+        "p": "The sound already had an equaliser, even volume measured in LUFS and Smart sound. A mastering engineer would still have found four gaps: the peak guard cut the gain on the loud sample itself, sound went back to 16 bits by rounding, Night promised \"no sudden loud parts\" without a compressor, and old film songs mixed with the drums in one ear tire you on earphones. Bose and Sony were the reference for what people expect; their own methods aren't public, so the finish uses open engineering instead.",
+        "list": [
+          "A look-ahead limiter: it eases down 1.5 ms before a hit and also checks the peaks between samples, so a quiet old song turned up 9 dB came out at -0.95 dBTP against a -1 ceiling.",
+          "Dither on the way back to 16 bits, and true silence left silent.",
+          "A compressor for Night and noisy places: in a test with a quiet verse and a loud chorus, the gap fell from 18.4 dB to 13.8 dB at night.",
+          "Wide old stereo eased on earphones: only the low part of the side signal moves to the middle, so mono songs stay exactly mono. It stays off on the phone speaker.",
+          "Full sound at low volume, the idea behind Bose's volume-optimised EQ: bass and top come back as the phone's volume goes down, following the equal-loudness contours (ISO 226).",
+          "Equaliser changes glide instead of clicking. Sony's DSEE was left out: it is a private AI model, and a simple imitation tends to sound harsh."
+        ],
+        "img": [
+          [
+            "kuyil-v134-studio",
+            "Sound: the Studio finish switches, under Even volume",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.34: Chikku dances to the song it hears",
+        "p": "The bird's moves used to run at fixed speeds, whatever played. Now it reads the player's 16 live levels about 30 times a second. A jump in the bass is a beat, and the gaps between beats give the tempo, so the hop and the nod land on the beat and the sway takes two beats. The beak opens with the voice band and moves with each syllable, and it shuts in instrumental gaps. In tests it found 80, 100, 128 and 150 BPM to within 2 BPM with every hop on the beat. The mood still sets the style, and a song it can't hear, such as a YouTube video, keeps its own dance.",
+        "img": [
+          [
+            "kuyil-v134-dance",
+            "Home: the bird mid-hop, singing along",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.35: Tamil film BGM and remixes",
+        "p": "Two new lists in Music, after the decades: 67 background-score tracks from 35 Tamil films (Master, Vikram, Vikram Vedha, Kaithi, 96, Theri, Padaiyappa and more) and 20 official remixes. The names come from the iTunes catalogue rather than memory, and each plays from its official video. Fan remixes were left out, because the labels never licensed most of them. Spot checks found an official channel for every one, and they showed the search had been choosing the original song over the remix, so a search that asks for a remix or a theme now ranks that version first.",
+        "img": [
+          [
+            "kuyil-v135-bgm",
+            "Tamil film BGM: radio, YouTube Music, then the tracks with their films",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9378,7 +9425,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.33 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.35 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
