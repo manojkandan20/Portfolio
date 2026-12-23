@@ -7881,8 +7881,8 @@ const CASES = {
   },
   kuyil: {
     "name": "Kuyil",
-    "title": "Kuyil: a small music player with a click wheel and a dancing songbird",
-    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a fluffy songbird dances to the mood of the music and announces one new song a day, friends can play Antakshari, friends can listen together, singers can practise swaras with a tanpura, Right now picks happy songs for the weather in your city, and it learns your day without anything leaving the phone.",
+    "title": "Kuyil: a small music player with a click wheel and Chikku, a dancing bird",
+    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, Chikku the bird dances to the mood of the music and announces one new song a day, friends can play Antakshari, friends can listen together, singers can practise swaras with a tanpura, Right now picks happy songs for the weather in your city, and it learns your day without anything leaving the phone.",
     "facts": [
       [
         "Role",
@@ -9023,8 +9023,8 @@ const CASES = {
       },
       {
         "stage": "Design",
-        "h": "Version 1.25: a mascot that feels the music",
-        "p": "The peacock was handsome but stiff, and the brief asked for a cute, fluffy bird that entertains people to match their mood. The new bird is a round songbird drawn in code from overlapping puffs, so it stays sharp on any screen. It is drawn in profile, with one eye.",
+        "h": "Version 1.25: Chikku, a mascot that feels the music",
+        "p": "The peacock was handsome but stiff, and the brief asked for a bird that entertains people to match their mood. The new bird, Chikku, is a round songbird drawn in code from overlapping puffs, so it stays sharp on any screen. It is drawn in profile, with one eye.",
         "list": [
           "It reads the mood of the song, or of Mood flow, and moves to it: it hops to party songs, runs on the spot to road-trip songs, sways with floating hearts to love songs, and sings with its eyes closed to calm and devotional songs.",
           "It says a line for each mood, in all five languages, such as \"Aww, a love song 💛\".",
@@ -9034,7 +9034,7 @@ const CASES = {
         "img": [
           [
             "kuyil-v125-bird",
-            "The new songbird, swaying to a love song",
+            "Chikku, swaying to a love song",
             600,
             1298
           ]
@@ -9224,7 +9224,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.26 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.27 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
