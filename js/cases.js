@@ -9084,6 +9084,25 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.26: FM radio when there is no internet",
+        "p": "The listener asked to play FM radio with no internet. Many Android phones in India still have an FM chip, but Android lets only the phone maker's own app use it, so Kuyil can't tune it itself. The honest answer was to be the way in: Kuyil finds the phone's FM app and opens it.",
+        "list": [
+          "Radio and TV shows \"FM radio, no internet\" first when the phone is offline, with a line saying FM still works.",
+          "Kuyil knows the FM apps of the common phone makers, including Samsung, Xiaomi, Realme and Oppo, Vivo, Tecno and Infinix, Motorola and Nokia.",
+          "It pauses Kuyil's own music first, so the two don't play over each other, and reminds people that wired earphones are the aerial.",
+          "Phones without an FM app are told plainly that many new phones have no FM chip. iPhones have no FM, so the row doesn't show there."
+        ],
+        "img": [
+          [
+            "kuyil-v126-fm",
+            "No internet: FM radio comes first",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9205,7 +9224,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.25 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.26 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
