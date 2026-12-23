@@ -7882,7 +7882,7 @@ const CASES = {
   kuyil: {
     "name": "Kuyil",
     "title": "Kuyil: a small music player with a click wheel and a dancing peacock",
-    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, and friends can listen together.",
+    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, friends can listen together, singers can practise swaras with a tanpura, Right now picks happy songs for the weather in your city, and it learns your day without anything leaving the phone.",
     "facts": [
       [
         "Role",
@@ -8684,6 +8684,198 @@ const CASES = {
         ]
       },
       {
+        "stage": "Discover",
+        "h": "Versions 1.10 to 1.16: any song, without copying it",
+        "p": "The most asked-for thing was film songs. They belong to music labels, so a free app can't store them or hand them out. The design question became: how close can Kuyil get without copying anything?",
+        "list": [
+          "Search finds the song's official video and plays it inside Kuyil. Uploads from the labels come first, and covers and lofi versions last.",
+          "Lists of hits by decade and Trending, from Apple's chart for India, play inside the app too. Live TV gained the labels' own Tamil and Bollywood song channels.",
+          "Pop: today's pop charts for India and the world, K-pop, and 17 artists' own channels.",
+          "A free music library from the Internet Archive's netlabels and ccMixter, with no key or account. It plays in Kuyil's own player, and songs can be kept offline where the artist allows.",
+          "A request to download every Hindi and Tamil hit was turned down, because of copyright. Instead, Tamil and Hindi hits from the 80s to now became decade lists of about 30 songs each, and every song was checked against Apple's catalogue for India."
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Versions 1.17 and 1.18: information architecture",
+        "p": "Features grew faster than the menu. The feedback was plain: the menu felt scattered. Radio, tools, playlists and settings sat side by side in one long list.",
+        "cols": [
+          [
+            "What was wrong",
+            "Song channels sat under Live TV. Settings mixed sound with help. Fourteen items of different kinds shared one screen."
+          ],
+          [
+            "First try (1.17)",
+            "The same list under headings: Listen, Live, My music and More. Easier to scan, but still long."
+          ],
+          [
+            "The model (1.18)",
+            "The classic iPod: a short first menu where each item opens one kind of thing. Nothing moved more than one tap deeper."
+          ],
+          [
+            "The rules",
+            "Each thing lives in one place. Settings holds only settings. Live means on air now."
+          ]
+        ],
+        "img": [
+          [
+            "kuyil-v118-ia",
+            "The menu at version 1.22, with what is new since 1.9",
+            1400,
+            684
+          ],
+          [
+            "kuyil-v118-music",
+            "Music, one tap from home",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "A clear glass look",
+        "p": "The first glass finish, in deep purple and gold, was turned down as too heavy. The brief became Apple's newest look: clear frosted glass, with soft colour showing through.",
+        "list": [
+          "The screen and the wheel are frosted panels with bright edges, over soft blue, pink and green light.",
+          "The chosen row is a blue rounded pill, so it stands out without a heavy colour.",
+          "It follows the phone's light or dark mode.",
+          "Phones that can't blur get a solid screen instead, which still reads well.",
+          "Anyone who had picked the purple finish moved to Glass automatically."
+        ],
+        "img": [
+          [
+            "kuyil-v118-home",
+            "Home in Glass, light",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v118-dark",
+            "The same, in dark mode",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Version 1.19: what music apps around the world do",
+        "p": "A review of music apps from India and other countries, to find what listeners expect and Kuyil did not yet have. A script also walked every screen of Kuyil three levels deep, to find the rough edges.",
+        "table": [
+          [
+            "Apps",
+            "What they do well",
+            "What Kuyil took from them"
+          ],
+          [
+            "JioSaavn, Gaana, Wynk, Hungama (India)",
+            "Indian languages, devotional music, podcasts",
+            "Podcasts in six Indian languages, and devotional songs by deity"
+          ],
+          [
+            "Spotify, Apple Music, YouTube Music, Amazon Music",
+            "Your own playlists, artist pages, recent searches",
+            "Playlists, Singers with all their songs, recent searches"
+          ],
+          [
+            "Anghami, Boomplay, Deezer, Melon",
+            "Strong local charts, saving for offline",
+            "Local charts, and offline as a main menu item, which Kuyil already had"
+          ]
+        ],
+        "list": [
+          "Left out on purpose: song lyrics, because showing them needs a licence.",
+          "The walk through every screen found two empty screens that said only that nothing was there. They now tell people what to do next.",
+          "Seven devotional recordings inside the app became Tamil devotional songs by deity, from official uploads. The app went from 21 MB to 2.3 MB."
+        ],
+        "img": [
+          [
+            "kuyil-v119-pods",
+            "Top podcasts in India",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v119-singers",
+            "Singers",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v119-devo",
+            "Devotional songs, by deity",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.20: something other music apps don't do",
+        "p": "The brief was to show a technology that other music apps in the market don't have. Two ideas came from Indian listening habits: practising a raga, and music that suits the day.",
+        "cols": [
+          [
+            "Swara practice",
+            "Sing, and Kuyil shows the swara against your Sa, in Carnatic or Hindustani names. A needle shows how many cents sharp or flat you are, and a line traces the last few seconds of your voice. A tanpura plays along. When you stop, you get a score for tuning and steadiness."
+          ],
+          [
+            "Right now",
+            "Songs for this moment: the time of day, a festival that is near, and the weather if the listener allows it."
+          ],
+          [
+            "Offline first",
+            "During this version came a new rule: everything should work offline where it can. Swara practice works fully offline. Right now plays saved songs when there is no signal."
+          ],
+          [
+            "Private by design",
+            "The voice is analysed on the phone and never recorded or sent."
+          ]
+        ],
+        "img": [
+          [
+            "kuyil-v120-swara",
+            "Swara practice: a sung C reads as Sa, in tune",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Versions 1.21 and 1.22: intelligence that stays on the phone",
+        "p": "The next brief was to make the app more intelligent, and to make people feel happy. Here, intelligence means learning from the listener, and nothing it learns leaves the phone.",
+        "list": [
+          "Learns your day: each song or video heard for over a minute is remembered with the time of day, and whether it was a weekday or the weekend. After five songs at a given time, Right now and the AI DJ play what you really play then.",
+          "Your usual at this time: one tap plays the songs you keep coming back to at this hour.",
+          "Smart downloads: songs played three times are saved for offline, only on Wi-Fi, and only where the artist allows it.",
+          "What Kuyil knows shows everything it has learned, with a switch for smart downloads and a Forget button. Learning you can see is easier to trust.",
+          "Happy songs for your place: the nearest city is found on the phone from a list of 50, with no internet needed. Kuyil greets you to match the weather, for example \"Rain in Chennai. Here are happy songs to go with it\", and offers happy songs in your language and the city's.",
+          "The last weather is kept for six hours, so the greeting still works offline.",
+          "After a minute of happy songs, and after ten minutes of listening in a day, Kuyil says thank you."
+        ],
+        "img": [
+          [
+            "kuyil-v122-happy",
+            "Right now: rain in Chennai, a happy list, and a thank-you",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v122-happy-ta",
+            "The same, in Tamil",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v121-knows",
+            "What Kuyil knows",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -8750,7 +8942,10 @@ const CASES = {
           "Live TV says Live, or that a channel is not live, in words, and Previous and Next are full-width buttons.",
           "Screens slide in and back, and with reduced motion on they simply appear.",
           "The feedback faces have words under them, and the chosen one is announced as pressed.",
-          "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen."
+          "With reduced motion switched on, the peacock stays still. It is hidden from screen readers, because the same news is on the home screen.",
+          "Swara practice says In tune, or how many cents high or low, in words. The needle and the trace add to the words and are hidden from screen readers.",
+          "Right now's greeting and the moment line are read out as a status when the screen opens.",
+          "Everything Kuyil learns can be seen in What Kuyil knows, and wiped with one button."
         ],
         "img": [
           [
@@ -8783,13 +8978,25 @@ const CASES = {
           [
             "What the checks changed",
             "The DJ box ran off small screens when the keyboard opened. Messages covered the play button. Both are fixed."
+          ],
+          [
+            "Every screen, three levels deep",
+            "Since 1.19, a script opens every screen and goes back. All 24 feature checks pass, from podcasts to playlists."
+          ],
+          [
+            "A fake microphone",
+            "A recorded tone played into a simulated microphone reads as Sa, in tune, so Swara practice is tested without a singer."
+          ],
+          [
+            "Offline and in Tamil",
+            "With the network cut, Right now keeps the last weather and plays saved songs. The new screens were checked in English and Tamil, with no errors."
           ]
         ]
       },
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.9 is built for Android, and the same app opens on iPhone at kuyil-music.vercel.app/app. Some languages have only a few full songs so far, and radio fills the gap.",
+        "p": "Version 1.22 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
@@ -8800,8 +9007,8 @@ const CASES = {
             "Watch five to eight people find and save a song, half of them new to a click wheel."
           ],
           [
-            "Next: more songs",
-            "Add openly licensed recordings in Kannada, Gujarati, Marathi and Odia."
+            "Next: test the learning",
+            "Ask real listeners whether Your usual feels right, and whether What Kuyil knows feels clear rather than intrusive."
           ],
           [
             "What to measure",
