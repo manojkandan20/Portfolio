@@ -9024,7 +9024,7 @@ const CASES = {
       {
         "stage": "Design",
         "h": "Version 1.25: Chikku, a mascot that feels the music",
-        "p": "The peacock was handsome but stiff, and the brief asked for a bird that entertains people to match their mood. The new bird, Chikku, is a singing robin drawn in code, so it stays sharp on any screen. Version 1.28 took its colours from a photo of a European robin: an orange face and breast edged in grey, brown wings, a white belly and an open beak. It is drawn in profile, with one eye.",
+        "p": "The peacock was handsome but stiff, and the brief asked for a bird that entertains people to match their mood. The new bird, Chikku, is a blue cartoon bird drawn in code, so it stays sharp on any screen. It is drawn in profile with one big eye, a yellow beak that opens when it sings, and a purple microphone (version 1.29).",
         "list": [
           "It reads the mood of the song, or of Mood flow, and moves to it: it hops to party songs, runs on the spot to road-trip songs, sways with floating hearts to love songs, and sings with its eyes closed to calm and devotional songs.",
           "It says a line for each mood, in all five languages, such as \"Aww, a love song 💛\".",
@@ -9034,7 +9034,7 @@ const CASES = {
         "img": [
           [
             "kuyil-v125-bird",
-            "Chikku the robin, singing a love song",
+            "Chikku singing a love song into its microphone",
             600,
             1298
           ]
@@ -9224,7 +9224,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.28 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.29 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
