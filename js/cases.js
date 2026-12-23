@@ -7881,8 +7881,8 @@ const CASES = {
   },
   kuyil: {
     "name": "Kuyil",
-    "title": "Kuyil: a small music player with a click wheel and a dancing peacock",
-    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a peacock dances to the music and announces one new song a day, friends can listen together, singers can practise swaras with a tanpura, Right now picks happy songs for the weather in your city, and it learns your day without anything leaving the phone.",
+    "title": "Kuyil: a small music player with a click wheel and a dancing songbird",
+    "lead": "A music player for Android and iPhone that works with one thumb. Turn the wheel to find a song and press the middle to play it. It has live radio, free live TV channels from A to Z, kids' songs in nine languages, free songs in many languages, sound that stays even and fits the place, saved songs play without internet, a fluffy songbird dances to the mood of the music and announces one new song a day, friends can play Antakshari, friends can listen together, singers can practise swaras with a tanpura, Right now picks happy songs for the weather in your city, and it learns your day without anything leaving the phone.",
     "facts": [
       [
         "Role",
@@ -9022,6 +9022,68 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.25: a mascot that feels the music",
+        "p": "The peacock was handsome but stiff, and the brief asked for a cute, fluffy bird that entertains people to match their mood. The new bird is a round songbird drawn in code from overlapping puffs, so it stays sharp on any screen. It is drawn in profile, with one eye.",
+        "list": [
+          "It reads the mood of the song, or of Mood flow, and moves to it: it hops to party songs, runs on the spot to road-trip songs, sways with floating hearts to love songs, and sings with its eyes closed to calm and devotional songs.",
+          "It says a line for each mood, in all five languages, such as \"Aww, a love song 💛\".",
+          "When nothing plays it blinks and looks around. It still flies around the wheel and calls when tapped.",
+          "Anyone who asks the phone for reduced motion sees it still."
+        ],
+        "img": [
+          [
+            "kuyil-v125-bird",
+            "The new songbird, swaying to a love song",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.25: Antakshari, a reason to open Kuyil with friends",
+        "p": "The listener asked for a way to play with friends using Kuyil's song suggestions. Antakshari is the song game Indian families and friends already play, so Kuyil hosts it instead of inventing a new one. It works on one phone passed around, with no accounts and no internet.",
+        "list": [
+          "2 to 4 teams, a turn timer of 20 to 60 seconds, and song ideas in Tamil, Hindi or both.",
+          "A big letter, the team whose turn it is, a ticking clock and the scores stay at the top.",
+          "Stuck? \"Song ideas\" lists hits from Kuyil's own lists that start with that letter. Tapping the one the team sang gives the point, and the next letter is the sound that song ends on, as the game is traditionally played (Kesariya → Y).",
+          "When the clock runs out, the phone buzzes and the turn passes to the next team with the same letter."
+        ],
+        "img": [
+          [
+            "kuyil-v125-antakshari",
+            "Antakshari: the letter, the clock and song ideas",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.25: smaller jobs done the way people expect",
+        "p": "Three requests were about control: deleting offline songs, the song options people know from Spotify, and suggestions that arrive at the right hour.",
+        "list": [
+          "Offline songs: each song now has a small delete button, named for screen readers (\"Remove download: song name\").",
+          "Now playing → More: Up next (the queue, tap to jump), Song radio (songs like this one), More by the artist, and a sleep timer that shows the minutes left.",
+          "Mood buddy (Settings): up to four phone notifications a day, between 7 am and 10 pm, each suggesting the mood the listener usually wants at that hour, learned on the phone. Tapping one starts Mood flow in that mood. It is off until switched on."
+        ],
+        "img": [
+          [
+            "kuyil-v125-offline",
+            "Offline songs with a small delete button",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v125-more",
+            "Now playing → More, with Spotify-style options",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9143,7 +9205,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.24 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.25 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
