@@ -9168,6 +9168,56 @@ const CASES = {
         "p": "Every screen was opened in a phone-sized browser with a pretend phone player and microphone: 63 screens open with no script errors, and the four that start empty say what to do. Scripted runs covered adding a memory with a recorded story, the timeline, story-then-song, deleting, the anniversary row, and each recommendation rule. The new screens pass axe accessibility checks in light and dark mode, and all 43 unit tests pass. Two problems were found and fixed: an empty Memories screen said nothing, and a mix description was cut off on small screens."
       },
       {
+        "stage": "Design",
+        "h": "Version 1.32: a song quiz that works with no internet",
+        "p": "Of the remaining ideas, a music game was the quickest to make well. Kuyil already has lists of 357 Tamil and Hindi hits with their film and decade, so the quiz needs no internet and no song clips, which would raise rights questions.",
+        "list": [
+          "Two kinds of question: \"Which film is this song from?\" and \"When did this song come out?\" Wrong answers come from the same language and nearby decades, so the right one is never obvious from the script or the era.",
+          "Today's challenge is the same 10 questions on every phone that day, so friends can compare scores without accounts or a leaderboard server. It counts once a day; playing again is just for fun.",
+          "After a pick, the app says \"It was …\" and the highlight moves to the right answer, so a wrong pick never looks right.",
+          "A score to share, a day streak, and five badges (first quiz, perfect ten, three days, a whole week, film buff).",
+          "It sits in Extras beside Antakshari, and in the No internet screen."
+        ],
+        "img": [
+          [
+            "kuyil-v132-quiz",
+            "A question after a wrong pick: the right answer is highlighted",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v132-quiz-end",
+            "The end of a round: score, a new badge and Share",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.32: nature sounds under any song",
+        "p": "Rain, ocean waves, forest and birds, distant thunder, a fireplace and a river can play under the music. Recorded sounds would need licences and make the app bigger, so they are made on the phone instead, from shaped noise and short synthesized bird calls.",
+        "list": [
+          "Choose one or more, with their own volume.",
+          "\"Follow the song\": they step back when the song is loud and come forward when it is quiet, using the levels the visualizer already reads.",
+          "They stop with the sleep timer, so they work for falling asleep.",
+          "Found in Extras beside the sleep timer, and in Now playing → More options, which shows what is playing."
+        ],
+        "img": [
+          [
+            "kuyil-v132-nature",
+            "Nature sounds: rain and forest on, with a volume slider",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Version 1.32: checking it end to end",
+        "p": "65 screens open in a phone-sized browser with no script errors. Scripted runs played a full daily round, checked that a second try the same day isn't counted, shared a score, earned a badge, turned nature sounds on and off from both places, and opened both with the phone offline. The new screens pass axe checks, and 48 unit tests pass, including that every daily round has one right answer among four. The browser test also caught that a wrong pick stayed highlighted, which was fixed. The sounds themselves still need a listen on a real phone."
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9289,7 +9339,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.31 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.32 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
