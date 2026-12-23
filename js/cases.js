@@ -8953,6 +8953,75 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.24: one app that fits every country",
+        "p": "The brief was to change the app for every country. Asking people where they live adds a step and a privacy question, so Kuyil works it out on the phone instead: first from the time zone, then from the region in the phone's language setting. Many phones in India are set to US English, so the time zone comes first. No internet and no location permission are needed, and Settings → Country lets anyone choose another.",
+        "list": [
+          "Trending follows the country's own chart. India keeps its charts by language.",
+          "Radio and TV starts with \"Stations in {country}\": the country's most-liked stations.",
+          "Top podcasts follow the country too.",
+          "Right now knows each country's festivals: Lunar New Year in Singapore, Halloween and Thanksgiving in the US, Carnival in Brazil, Eid in Gulf countries, alongside India's festivals.",
+          "Outside India, mornings offer good morning songs instead of morning prayers, so the app doesn't assume a listener's faith.",
+          "About 55 world cities were added to the offline city list, so the weather greeting names the right city abroad."
+        ],
+        "img": [
+          [
+            "kuyil-v124-country",
+            "Settings → Country, worked out from the phone",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v124-live-us",
+            "A phone in the US: its stations come first",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v124-now-us",
+            "Right now in the US: good morning songs",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.24: devotional songs people asked for by name",
+        "p": "The listener asked for Murugan, Shiva and Hanuman Chalisa songs. People look for well-known prayers by name, not only by deity, so the list now holds those prayers as rows of their own. Like the rest of Kuyil, they play from uploads on YouTube, and nothing is copied onto the phone.",
+        "list": [
+          "New rows: Kanda Sashti Kavasam, Shiva mantras and stotrams, Hanuman Chalisa, Ram bhajans and Sai Baba songs.",
+          "Murugan, Shiva, Krishna and Morning bhakti draw on more searches, including Suprabhatam and Vishnu Sahasranamam by M. S. Subbulakshmi.",
+          "All 16 devotional lists were opened in a browser test, and each found songs."
+        ],
+        "img": [
+          [
+            "kuyil-v124-devo",
+            "Devotional songs, by deity and by prayer",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v124-hanuman",
+            "Hanuman Chalisa",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Version 1.24: checking every feature end to end",
+        "p": "Before the release, a script walked the whole app in a browser like a listener would: every home row and every row one level down, about 70 screens. It also played a devotional video, a trending song and a radio station, and repeated the main paths on a phone set to the United States.",
+        "list": [
+          "No script errors on any screen.",
+          "Three screens were empty, as they should be on a new phone: Playlists, Favourites and Offline songs, each with a hint on how to fill it.",
+          "Two problems found and fixed: Podcasts still said \"Top podcasts in India\" on a US phone, and Right now offered morning prayers outside India.",
+          "The iPhone web version was checked in Tamil.",
+          "35 automated tests pass, including new ones for the country logic and world festivals."
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9074,7 +9143,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.23 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.24 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
