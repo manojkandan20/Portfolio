@@ -12,6 +12,8 @@ const CASES = {
       ["Users", "Employees, managers and leadership"],
       ["Tools", "Figma, FigJam, Miro, Jira, Notion"],
     ],
+    live: ["https://nest-suhavi.vercel.app", "Try Nest live"],
+    app: ["https://nest-suhavi.vercel.app/download/nest.apk", "Get the Android app"],
     hero: ["nest", "Nest home with the Suhavi assistant and its agents"],
     nums: [
       ["80%", "increase in self-service adoption"],
@@ -194,6 +196,7 @@ const CASES = {
         h: "Testing",
         p: [
           "Employees, managers, HR, finance and transport staff tested leave, cab, gym, letter and bus pass tasks.",
+          'I later rebuilt the design as <a href="https://nest-suhavi.vercel.app">a working demo you can try</a>, on the web and Android. It is my own version with made-up people and data, separate from the system used at Samsung.',
           'Every wireframe, agent and dashboard from the design file is in <a href="#nestai">Nest, screen by screen</a>.',
         ],
         nums: [
