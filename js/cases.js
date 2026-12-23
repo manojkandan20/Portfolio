@@ -9221,6 +9221,42 @@ const CASES = {
         "p": "65 screens open in a phone-sized browser with no script errors. Scripted runs played a full daily round, checked that a second try the same day isn't counted, shared a score, earned a badge, turned nature sounds on and off from both places, and opened both with the phone offline. The new screens pass axe checks, and 48 unit tests pass, including that every daily round has one right answer among four. The browser test also caught that a wrong pick stayed highlighted, which was fixed. The sounds themselves still need a listen on a real phone."
       },
       {
+        "stage": "Design",
+        "h": "Version 1.33: Home Radio, your voice between songs",
+        "p": "A playlist becomes a gift when it carries a voice. You make a station for someone, and each song gets a short intro you record: \"Amma, this one is from our Ooty trip.\" Kuyil plays a soft chime, your voice, then the song, like a radio host. It came first among the new ideas because it is easy to explain in one line and every station is made to be sent to someone.",
+        "list": [
+          "Found in My music beside Memories, and in Now playing → More options → Add to Home Radio. Adding a song opens its intro straight away, so the recording is never a separate errand.",
+          "Intros are up to 30 seconds and work before any song, film songs included: the voice plays, then the song or video starts.",
+          "Send to family packs the station into one .kuyil file for WhatsApp or any app, so there are still no accounts and no server holding anyone's voice.",
+          "Only songs that can travel go in the file. Songs saved only on this phone stay out, and the app says so, and the station screen marks them as playing only on this phone.",
+          "Opening a file someone sent checks it first: a file that isn't a Kuyil station is turned down kindly, and voices that aren't audio are dropped."
+        ],
+        "img": [
+          [
+            "kuyil-v133-intro",
+            "Adding a song opens its intro: record up to 30 seconds",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v133-station",
+            "A station: play it, its songs with their intros, and Send to family",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.33: Smart return after a call",
+        "p": "When a call interrupts a song, the last few seconds before it are lost. Now Kuyil goes back 5 seconds when the call ends, and 10 seconds after a pause of ten minutes or more, so you pick up the thread. It skips live radio, where there is nothing to go back to, and can be turned off in Settings → Sound. On Android this is in the native player, so it works with the screen off. Going back to the start of a lyric line would need lyric timings, which Kuyil doesn't have."
+      },
+      {
+        "stage": "Deliver",
+        "h": "Version 1.33: checking it end to end",
+        "p": "67 screens open in a phone-sized browser with no script errors. A scripted run made a station from Now playing, recorded an intro with a pretend microphone, played the intro then the song, moved to the next song when one ended, sent a station, opened the sent file as a second phone would, turned down a wrong file, and switched Smart return off. 52 unit tests pass, including that a tampered station file can't slip in anything but audio. The run also caught \"1 songs\", now \"1 song\" in all five languages. Smart return on a real call, and the microphone on a real phone, still need a check on a device."
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9342,7 +9378,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.32 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.33 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
