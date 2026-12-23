@@ -9103,6 +9103,71 @@ const CASES = {
         ]
       },
       {
+        "stage": "Discover",
+        "h": "Version 1.31: 15 new ideas, checked against what Kuyil already does",
+        "p": "The listener brought a list of 15 ideas for music apps, from mood sliders to humming a tune to find a song. Before building anything, each idea was checked against Kuyil's code. Seven were already there in some form (Listen together, Mood flow, Right now, What Kuyil knows, Antakshari, the visualizer, Sing with music). Five needed things Kuyil can't use honestly: song recognition is a paid service, and separate tracks, lyrics and verified song facts need licences. That left two worth building now.",
+        "list": [
+          "Built: a personal and family time capsule of songs, and control over recommendations.",
+          "Left for later, with the reason written down: Hum to discover (paid recognition), Song X-Ray and Music DNA (no rights to separate tracks), Language Bridge and Storyteller (lyrics and facts need licences)."
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.31: Memories, a song for each moment of life",
+        "p": "A song can bring back a year of someone's life. Memories ties a song to a year, a few words and, if the listener wants, their own voice telling the story. A parent can record why a song mattered to them, and years later the children hear that story first, then the song.",
+        "list": [
+          "Where it lives: My music → Memories, and Now playing → More options → Add a memory, right after Add to playlist, where people already go to keep a song.",
+          "The form asks one question in plain words (\"What does this song remind you of?\"): a year, a few words, and a story of up to two minutes recorded with one button that turns red while recording.",
+          "The timeline runs from the oldest year, under year headings. A memory offers \"Hear the story, then the song\" first.",
+          "On the anniversary of a memory, Home shows \"A memory from 2016\" once that day.",
+          "Private by design: nothing is uploaded. Sharing sends the song, the year and the words, and the voice stays on the phone. Sharing voices across a family would need accounts, so it waits for a reason to add them."
+        ],
+        "img": [
+          [
+            "kuyil-v131-memory-add",
+            "Add a memory: year, a few words and a recorded story",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v131-memories",
+            "Memories: a timeline under year headings",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v131-memory",
+            "One memory: the story first, then the song",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.31: Your recommendations, the listener sets the rules",
+        "p": "Kuyil already learned from likes and skips. Now the listener can see and change the rules the DJ, Mood flow and Right now follow, instead of the app guessing. It sits in What Kuyil knows, beside what Kuyil has learned, so the place to look at the learning is also the place to steer it.",
+        "list": [
+          "Your mix: Mostly familiar, Balanced or Discover new, each showing its promise as numbers (70% known · 20% similar · 10% new).",
+          "Rules: fewer repeats, new artists, one more language in each mix, and a fresh start for a day that ignores what was learned without deleting it.",
+          "Leave out these moods: a mood left out stays out of mixes unless nothing else is there; choosing a mood directly still plays it.",
+          "The rules are plain points added to Kuyil's song ranking on the phone, with unit tests for each one."
+        ],
+        "img": [
+          [
+            "kuyil-v131-recs",
+            "Your recommendations: the mix and the rules",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Version 1.31: checking it end to end",
+        "p": "Every screen was opened in a phone-sized browser with a pretend phone player and microphone: 63 screens open with no script errors, and the four that start empty say what to do. Scripted runs covered adding a memory with a recorded story, the timeline, story-then-song, deleting, the anniversary row, and each recommendation rule. The new screens pass axe accessibility checks in light and dark mode, and all 43 unit tests pass. Two problems were found and fixed: an empty Memories screen said nothing, and a mix description was cut off on small screens."
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9224,7 +9289,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.30 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.31 is built for Android at 2.3 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
