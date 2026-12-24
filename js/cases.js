@@ -9347,6 +9347,25 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.38: the bird stays home, and the kids follow the song",
+        "p": "On the home screen, Chikku used to fly off when the menu scrolled, leaving its spot empty. Now the bird's row stays fixed at the top while the menu scrolls under it, and the bird keeps to its nest while home is showing and flies back when you return. In the Glass look the row is solid, so menu text doesn't show through it. The two kids now dance to the shape of the song as well as its beat: slow songs sway, fast ones jump, loud parts such as a chorus raise their arms, and a big rise after a quiet stretch gets a twirl. They also dance under song videos: they move while the video plays, stop when it pauses, and dress for the kind of song from its title, so a remix gets party clothes and a devotional song festive ones. An app can't hear YouTube's sound, so under a video they keep their own dance rather than following the beat.",
+        "img": [
+          [
+            "kuyil-v138-home",
+            "Home scrolled down: the bird's row stays at the top, menu sliding under it",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v138-video",
+            "The kids in party clothes dancing under a Tamil remix video",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9468,7 +9487,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.37 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.38 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
