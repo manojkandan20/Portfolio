@@ -6583,6 +6583,7 @@ const CASES = {
       ["Year", "2026"],
     ],
     live: ["https://manojkandan20-ahara.expo.app", "Open Ahara"],
+    app: ["https://manojkandan20-ahara--android.expo.app", "Get the Android app"],
     hero: ["ahara", "Home, Chiku chat and snack suggestions"],
     sections: [
       {
