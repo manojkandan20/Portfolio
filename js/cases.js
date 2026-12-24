@@ -9392,6 +9392,25 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.41: Song letters, a voice inside a song",
+        "p": "Memories already kept a voice story with a song, but the song stopped while the story played. A song letter plays at one exact moment instead: when the song reaches that line, the music eases down to a quarter, your voice plays over it (\u201cAmma, this line is you\u201d) and the music swells back. You can move the moment five seconds either way, say who it is for, and keep it locked until a birthday. It works in Kuyil's own player and in film-song videos, where YouTube's player reports its time and is eased down and back in steps. On Android the voice plays in a small player that doesn't take the sound away from the song. On iPhone it is mixed into the sound engine, which I measured: the music drops exactly 12 dB under the voice and comes back to where it was. Sending a letter shares one small file holding the voice and the moment. The song goes only as a link, never as a copy, which keeps licensing simple. Testing caught two of my own measurement mistakes before it caught any bugs in the app, and one real styling bug in the video window.",
+        "img": [
+          [
+            "kuyil-v141-letter",
+            "Add a letter here: the moment, your voice, who it is for and the day it opens",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v141-video",
+            "The same letter form over a film-song video",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9513,7 +9532,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.40 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.41 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
