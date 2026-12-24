@@ -9366,6 +9366,19 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.39: a concert finish for the sound, and one home for each menu item",
+        "p": "Three effects join the studio finish, each built from a published method rather than a brand's secret recipe. The music enhancer works on the idea behind Sony's DSEE and Yamaha's Music Enhancer. Streams and MP3s cut everything above 11 to 16 kHz like a cliff, so the player looks for that cliff and rebuilds the missing top from the band just under it. Songs that already reach the top are left alone. Deep bass on the phone speaker adds the harmonics of notes the speaker can't play, so the ear still hears the low note. Natural earphone sound is crossfeed, as in the open-source bs2b: each ear hears a little of the other side, as with speakers in a room. I checked each one by measuring the actual player code. An 11 kHz cut came back from -114 to -73 dB, a 60 Hz note gained harmonics around -34 dB, and a mono song changed level by 0.07 dB. A first version missed the common 16 kHz cut, and the measurement caught it. An iPhone browser can't tell earphones from the speaker, so iPhone gets only the enhancer. A walk through every menu also moved items that were in the wrong group: Smart return, song news and Mood buddy now sit under Helpers in Settings. My music is split into Your songs, Made by you and Your data, and Mood flow has one home instead of two.",
+        "img": [
+          [
+            "kuyil-v139-sound",
+            "Sound: Music enhancer, Deep bass on the speaker and Natural earphone sound under Studio finish",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9487,7 +9500,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.38 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.39 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
