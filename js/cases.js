@@ -9328,6 +9328,25 @@ const CASES = {
         "p": "A station that dropped used to jump straight to a different station. Now it reconnects to the same one after 1, 3 and 8 seconds, then tries the station's backup link, and only then moves on. When the internet comes back, a station that gave up plays again by itself. On Android the player also follows links that move between http and https, waits longer on slow networks, retries inside the player and keeps up to two minutes of sound ahead. On a data-saving or 3G connection a station starts on its lightest stream. A test server with dead and flaky links passed every case on iPhone, and found an older bug where a failed station still reported itself as playing. Only a few stations in the directory list a second link, so most of the gain comes from the reconnecting."
       },
       {
+        "stage": "Design",
+        "h": "Version 1.37: a girl and a boy who dance, dressed for the song",
+        "p": "Two cartoon kids now stand under the song on Now playing. They take their moves from what Chikku hears: they hop and nod on the beat, sway in mirror image, open their mouths with the voice and blink. Each song's mood picks their clothes: party frock and cap with sunglasses for party songs, pattu pavadai with jasmine and a kurta with a tilak for devotional and classical songs, with hands together, a sweater and a hoodie for calm songs, dungarees for road trips, where they march. They are drawn in SVG, so they need no download and work offline. They sit between the song and the time bar, where there was room, rather than on the already full home row. Anyone who would rather not see them can switch them off under More options.",
+        "img": [
+          [
+            "kuyil-v137-kids",
+            "Now playing: the kids in party clothes, mid-dance",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v137-outfits",
+            "The six outfits: usual, party, love, festive, calm and trip",
+            1260,
+            480
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9449,7 +9468,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.36 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.37 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
