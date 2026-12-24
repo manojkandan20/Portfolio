@@ -9304,6 +9304,30 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.36: Joshi, practising a song one line at a time",
+        "p": "Joshi lives where people already look: under a song's More options, and in Extras, which is now grouped Practise, Play and Listen. Inside, the steps follow the order of practice: 1. Speed, 2. Loop a line, 3. Sing. Slowing to 0.5× keeps the pitch (Media3's time-stretch on Android, the browser's on iPhone). The end of a loop only appears once a start is set, and a status line says what to press next. Lowering the voice is labelled rough, because it removes the middle of the mix. Taking it out and adding back only the bass and the top lowered a centre voice 13 to 20 dB from 300 Hz to 3 kHz in the test, with bass and cymbals unchanged. A first version that filtered the voice band missed 300 Hz entirely. Singing along shows the swara live, asks for earphones when the phone speaker is in use, and keeps a streak of practice days.",
+        "img": [
+          [
+            "kuyil-v136-joshi",
+            "Joshi: the steps in order, with what to press first",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v136-loop",
+            "Joshi: a line looping at 0.75×",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Version 1.36: radio that holds on through a weak signal",
+        "p": "A station that dropped used to jump straight to a different station. Now it reconnects to the same one after 1, 3 and 8 seconds, then tries the station's backup link, and only then moves on. When the internet comes back, a station that gave up plays again by itself. On Android the player also follows links that move between http and https, waits longer on slow networks, retries inside the player and keeps up to two minutes of sound ahead. On a data-saving or 3G connection a station starts on its lightest stream. A test server with dead and flaky links passed every case on iPhone, and found an older bug where a failed station still reported itself as playing. Only a few stations in the directory list a second link, so most of the gain comes from the reconnecting."
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9425,7 +9449,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.35 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.36 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
