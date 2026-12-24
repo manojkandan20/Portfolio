@@ -9379,6 +9379,19 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.40: the menus laid out the way Spotify and Apple Music do",
+        "p": "After forty versions of new features, things had piled up wherever there was room. I compared every menu with the layouts people already know from Spotify, Apple Music and the iPod. The song's More options menu had grown to 20 rows in one list. It now has four groups in Spotify's order: what to do with this song, how it plays, more to do with it, and the screen. Music is split into Browse, Genres, and Channels and libraries. Two home rows took their familiar names: For you and Your library. Duplicates went: the sleep timer appears only where something is playing, and speaking a song is the microphone in Search and the DJ rather than a third row in Extras. One feature had been called both Listen together and Listen with friends, and now has one name everywhere. Running the tests showed that some counts read \u201c1 songs\u201d, so singular forms went into all five languages. Every screen still opens without errors, but the new layout hasn't been tried with real users yet.",
+        "img": [
+          [
+            "kuyil-v140-options",
+            "More options, grouped: This song, then Playback",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9500,7 +9513,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.39 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.40 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
