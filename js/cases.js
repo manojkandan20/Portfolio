@@ -9436,6 +9436,25 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.43: the phone's own music, like an offline player",
+        "p": "The most-installed music apps on Google Play are offline MP3 players such as Musicolet, Poweramp and Samsung Music. They play songs already on the phone, with no internet or data. Kuyil could already do this, but \u201cOn this phone\u201d was one long A to Z list. I compared it with those players and took the parts people rely on. You can browse by Songs, Albums, Artists, Folders and Genres. An album plays in track order. Artists such as \u201cArijit Singh & Pritam\u201d are filed under each name. Recently added and Most played sit under For you, and Shuffle all shows the total songs and hours. A group appears only when it's useful: a phone where no song has a genre gets no Genres row. While a phone song plays, its cover appears in Now playing, read from the picture inside the file, so it also works offline. The pictures are kept for the session only, so they don't fill the phone's storage. Android's media store already holds the album, track number, folder, genre and date added, so Kuyil reads them in one query.",
+        "img": [
+          [
+            "kuyil-v143-library",
+            "On this phone: Shuffle all, then Songs, Albums, Artists, Folders, Genres and Recently added",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v143-album",
+            "An album, with Play all and Shuffle, in track order",
+            600,
+            1298
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9557,7 +9576,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.42 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.43 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
