@@ -9411,6 +9411,31 @@ const CASES = {
         ]
       },
       {
+        "stage": "Design",
+        "h": "Version 1.42: pick up where you left off, and your music story",
+        "p": "I went back through every feature as a daily listener rather than adding another extra, and three everyday gaps stood out. First, closing the app lost your place. Now Kuyil keeps the last song and its second every five seconds, and Home opens with \u201cContinue listening\u201d for up to two weeks. Podcasts and talks of ten minutes or more each keep their own place, so an episode starts where it stopped, as Spotify and Apple Podcasts do. Second, the sleep timer cut songs mid-line. It now offers \u201cEnd of this song\u201d, using the Android player's own pause at the end of an item, so the next song waits instead of starting for a second. Third, what Kuyil learns stayed hidden in a settings list. \u201cYour music story\u201d tells back the last four weeks: minutes, days, the longest run of days, top songs, languages, the part of the day you listen most, and a listener type taken from the mood you play most, such as \u201cThe romantic\u201d. It draws all this as a picture to share; only what you see goes out, and Forget clears it with the rest. I also tested the DJ's on-phone understanding with real requests. It missed everyday words like \u201cpurane gaane\u201d and \u201cpazhaya paadal\u201d (old songs) and composers' names, so \u201cilaiyaraaja melodies\u201d now means Tamil and \u201ckishore kumar\u201d means Hindi. All of it works offline in five languages. 88 unit tests and 17 browser runs pass, and a crawl opens all 67 screens.",
+        "img": [
+          [
+            "kuyil-v142-resume",
+            "Home after reopening: Continue listening, with the song and the second it stopped at",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v142-story",
+            "Your music story: listener type, minutes, days in a row, languages and top songs",
+            600,
+            1298
+          ],
+          [
+            "kuyil-v142-card",
+            "The shared picture of the story",
+            600,
+            750
+          ]
+        ]
+      },
+      {
         "stage": "Deliver",
         "h": "See it working: a 70-second demo",
         "p": "Recorded from the app itself: turning the wheel, picking Tamil, the visualizer, Live TV with DD News, Kids with ChuChu TV Tamil, the equaliser, a room for friends and the feedback form. Captions tell the story, so it works with the sound off.",
@@ -9532,7 +9557,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 1.41 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 1.42 is built for Android at 2.4 MB, and the same app opens on iPhone at kuyil-music.vercel.app/app. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
