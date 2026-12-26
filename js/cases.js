@@ -9599,6 +9599,436 @@ const CASES = {
       }
     ]
   },
+  ghost: {
+    "name": "Ghost Camera",
+    "title": "Ghost Camera: a phone camera that checks the scene, picks the settings and guides the shot",
+    "lead": "An Android camera for people who want a good photo without learning a camera. Press once and Ghost checks light, focus, movement and steadiness, sets ISO and shutter, merges up to seven frames and finishes the photo. Ghost, a chameleon guide, gives one tip at a time in the scene's colours. Pro controls, Shorts and 13 photo modes sit in a menu, so the camera screen stays clear. Everything runs on the phone, with no internet and no location permission.",
+    "facts": [
+      [
+        "Role",
+        "Designer and builder"
+      ],
+      [
+        "Platform",
+        "Android 10 and later"
+      ],
+      [
+        "Versions",
+        "1.0 to 2.1, December 2026"
+      ],
+      [
+        "Privacy",
+        "On the phone only: no internet, no location"
+      ]
+    ],
+    "hero": [
+      "ghost",
+      "The menu, the opening page with Ghost the chameleon, and the photo modes"
+    ],
+    "sections": [
+      {
+        "stage": "Discover",
+        "h": "The problem: the camera expects you to be the photographer",
+        "p": [
+          "A phone camera opens on a strip of modes and a row of icons. To get a good photo at night, of a moving child or of a page, the person has to know which mode fits, and often has to know what ISO or exposure means.",
+          "Ghost starts from the opposite idea. As the product brief puts it: from a camera that captures images to a camera that understands intention, guides creativity and preserves meaningful experiences."
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Desk research: what a phone camera already offers",
+        "p": "The project began with a review of the camera that came with my phone and of what big cameras do well. No interviews or surveys have been done yet, so what people want from Ghost is still an assumption to test.",
+        "table": [
+          [
+            "Reviewed",
+            "What it does well",
+            "What it leaves open"
+          ],
+          [
+            "Main camera screen",
+            "Flash, exposure, zoom presets, filters and a mode strip are one tap away",
+            "Over a dozen controls and labels compete for attention around the picture"
+          ],
+          [
+            "The More modes grid",
+            "Ten extra modes in one grid, from Night and Pano to Doc scanner",
+            "Modes are named by technique, not by what you want, and two labels are cut off on screen"
+          ],
+          [
+            "Big-camera controls",
+            "ISO, shutter, white balance, manual focus and RAW give full control",
+            "Each setting must be understood and set by hand, scene by scene"
+          ]
+        ]
+      },
+      {
+        "stage": "Discover",
+        "h": "Who it is for (still assumptions)",
+        "p": "These groups come from the product brief, not from research with real people yet.",
+        "cols": [
+          [
+            "Someone who wants one good photo",
+            "Points, presses once and expects the camera to decide. Wants no settings on screen."
+          ],
+          [
+            "The creator",
+            "Makes Shorts and reels. Wants shot lists, a teleprompter and every crop size from one capture."
+          ],
+          [
+            "The hobbyist",
+            "Wants big-camera control: ISO, shutter, focus peaking, RAW, histogram and bracketing."
+          ],
+          [
+            "Someone who needs access",
+            "Uses a screen reader or large text, or shoots hands-free. Needs spoken guidance and large targets."
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Design goals and principles",
+        "cols": [
+          [
+            "Press once",
+            "An automatic scene check before every photo, so the first press has the best chance of being the only one."
+          ],
+          [
+            "A clear camera screen",
+            "Only the picture, the shutter and the guide. Everything else lives in the menu."
+          ],
+          [
+            "On the phone",
+            "No internet permission and no location. Metrics and ratings never leave the phone."
+          ],
+          [
+            "Honest AI",
+            "Rescue lifts real light and removes grain and never invents detail. Scores are advice, not a verdict on creativity."
+          ],
+          [
+            "Accessible by default",
+            "Screen reader names, 48 dp targets, large-text layouts and a volume-button shutter."
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Ideation and priorities",
+        "p": "I wrote 47 feature ideas, from an AI film director to a family memory vault, and ranked the top ten by innovation potential and complexity. The ranking is my own preliminary assessment, not a validated one.",
+        "img": [
+          [
+            "ghost-priority",
+            "The top ten ideas by innovation potential and complexity",
+            1400,
+            760
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Success metrics, built into the app",
+        "p": "The brief names seven UX success measures. Ghost counts each one on the phone and shows it in My style and privacy, under Your progress. There is no data from real users yet.",
+        "table": [
+          [
+            "Measure",
+            "How Ghost counts it"
+          ],
+          [
+            "First-shot success",
+            "A new scene whose first photo is not retaken within 20 seconds and does not come out soft"
+          ],
+          [
+            "Fewer repeated captures",
+            "Share of photos that are retakes"
+          ],
+          [
+            "Time to a good photo",
+            "Seconds from opening Ghost to the first photo"
+          ],
+          [
+            "AI feature adoption",
+            "Share of photos taken with the smart check"
+          ],
+          [
+            "Story completion",
+            "Share of Shorts started that are finished"
+          ],
+          [
+            "User satisfaction",
+            "A 1 to 5 rating that stays on the phone"
+          ],
+          [
+            "Performance and battery",
+            "Seconds to finish a photo, and battery used per hour off the charger"
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "User flow: press once, or start from a goal",
+        "p": "Two short paths cover the main reasons to open the camera. The second replaces a list of technical modes with one question: what do you want to do?",
+        "img": [
+          [
+            "ghost-flow",
+            "Two ways in: press once, or pick a goal",
+            1400,
+            520
+          ]
+        ]
+      },
+      {
+        "stage": "Define",
+        "h": "Information architecture",
+        "p": "The brief proposed an intent wheel. On a phone held in one hand it became a grid of eight goals near the top of the menu. Below it, every other feature sits in one of six panels, grouped by what you are doing rather than by technology.",
+        "img": [
+          [
+            "ghost-ia",
+            "The menu home, top to bottom",
+            1400,
+            832
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Iterating in versions",
+        "p": "There were no separate wireframes. The app was designed in the build itself, one version at a time, and each version fixed what the last one showed. Version 1.7 cleared the camera screen and gave the menu a new structure, and 2.1 rebuilt that menu around goals.",
+        "img": [
+          [
+            "ghost-versions",
+            "Twelve versions, from the Git history",
+            1400,
+            674
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "The opening page and Ghost the guide",
+        "p": [
+          "The brief compared eight mascots, from an owl to a prism. I chose a chameleon, because it stands for adapting to the scene: it strolls around the viewfinder in the scene's colours, keeps away from faces, shows the best ISO and shutter and offers one helpful tool at a time.",
+          "The opening page says what Ghost does in three lines and has one button."
+        ],
+        "img": [
+          [
+            "ghost-open",
+            "The opening page",
+            600,
+            1301
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Menu home: goals first",
+        "p": "Autopilot, Looks and Edit sit at the top, one tap from the camera. Next comes the goals grid, then the timer, then two labelled groups: Shoot and create, and Settings. In version 2.0 Scan appeared twice, so in 2.1 it appears once, in the goals grid. Measure is shown but dimmed, because it needs a depth sensor.",
+        "img": [
+          [
+            "ghost-menu",
+            "Menu home",
+            600,
+            1301
+          ],
+          [
+            "ghost-menu-2",
+            "Menu home, lower down",
+            600,
+            1301
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Photo modes: one grid, grouped by intent",
+        "p": "All 13 modes are one grid with an icon each, in three groups: Make something new, Get the shot, and Wide and slow. Tap a mode to start it on the camera, and Ghost says what to do next. Tap it again to stop it.",
+        "img": [
+          [
+            "ghost-modes",
+            "Photo modes",
+            600,
+            1301
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Shooting help and Video and stories",
+        "p": "Shooting help asks where you are and what you are capturing, or takes it in your own words. Video and stories holds Cinema video, slow motion, a shot list for a Short and Plan from your idea, which turns a line such as a 30 second cafe advert into a shot list with angles and lengths, then guides each clip.",
+        "img": [
+          [
+            "ghost-help",
+            "Shooting help",
+            600,
+            1301
+          ],
+          [
+            "ghost-video",
+            "Video and stories",
+            600,
+            1301
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Design system: glass, spacing and controls",
+        "list": [
+          "Frosted glass panels with a fine light edge, over a blur of the live picture. Solid panels turns the glass off for people who need plainer, higher-contrast panels.",
+          "One spacing system: 24 dp above each section label, 8 dp below it and 8 dp between tiles.",
+          "Rows are at least 64 dp tall and buttons at least 48 dp.",
+          "A row with one action always has its button on the right, such as See results, Accept or Edit script.",
+          "Marigold marks buttons and selections. 17 line icons in one style cover the goals and the photo modes."
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Privacy and trust",
+        "p": "The brief asked that AI reconstruction be clearly told apart from recovered detail, and that scores stay advisory. Ghost goes further where it can.",
+        "list": [
+          "No internet permission and no location permission. The only permissions are the camera, the microphone and vibration.",
+          "Check before sharing is off by default. When it is on, Ghost warns when faces are visible and offers a copy with faces hidden.",
+          "Earlier moments, the second before you press, is off by default and kept for 30 minutes only.",
+          "Rescue photo lifts real light and removes grain. It never invents detail, and the photo record says so.",
+          "Progress figures and ratings are counted only on the phone."
+        ],
+        "img": [
+          [
+            "ghost-privacy",
+            "My style and privacy",
+            600,
+            1301
+          ]
+        ]
+      },
+      {
+        "stage": "Design",
+        "h": "Accessibility",
+        "list": [
+          "Every control a finger or a screen reader can reach has a spoken name and is at least 48 by 48 dp.",
+          "At 130% text size, grids drop to fewer tiles per row, so no label is cut off.",
+          "White text, soft grey labels and marigold all stay above 4.5 to 1 contrast over the darkest and lightest glass.",
+          "Voice guide, hands-free photos and a volume-button shutter let people shoot without looking closely at the screen."
+        ],
+        "img": [
+          [
+            "ghost-large",
+            "Menu home at 130% text",
+            600,
+            1301
+          ],
+          [
+            "ghost-modes-large",
+            "Photo modes at 130% text",
+            600,
+            1301
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Testing so far",
+        "p": "The checks so far are technical, run on a computer with no phone. Nobody outside the project has used Ghost yet, and no photo has been taken with a real camera in these tests.",
+        "cols": [
+          [
+            "Real screens",
+            "Each panel rendered with Android 14's real layout and drawing code, at normal and 130% text size."
+          ],
+          [
+            "Every control",
+            "All 107 controls in the seven menu panels tapped one at a time, each from a fresh panel. No crashes."
+          ],
+          [
+            "Accessibility checks",
+            "Names, target sizes and cut-off text checked on every panel and the opening page. No issues found."
+          ],
+          [
+            "Full flows",
+            "Edit words, All formats and Plan from your idea run end to end in the real screens and do what they say."
+          ],
+          [
+            "Logic tests",
+            "Unit tests for the photo and decision logic pass, including 66 checks added in version 2.0."
+          ],
+          [
+            "What the checks changed",
+            "A grid whose last row was short drew that row 1 pixel tall. It hid Scan, Measure and two photographer styles. Fixed everywhere in 2.1."
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "Top ten: what is in version 2.1",
+        "table": [
+          [
+            "Idea",
+            "In Ghost 2.1"
+          ],
+          [
+            "Adaptive interface",
+            "Partly: the guide spots a page, a wide view, food or night, and sets up in one tap"
+          ],
+          [
+            "Intent wheel",
+            "Yes, as a goals grid. Measure waits for a depth sensor"
+          ],
+          [
+            "Personal photographer",
+            "Yes: seven photographer styles"
+          ],
+          [
+            "Storyboard builder",
+            "Yes: Plan from your idea"
+          ],
+          [
+            "Scene rehearsal",
+            "Not yet"
+          ],
+          [
+            "Smart group photography",
+            "Partly: a voice countdown once everyone is in"
+          ],
+          [
+            "Second chance",
+            "Yes: Earlier moments, from the live preview"
+          ],
+          [
+            "Collaborative capture",
+            "Not yet: it needs shared albums and internet"
+          ],
+          [
+            "Multi-format creator",
+            "Yes for photos: square, 4:5, story, wide and thumbnail"
+          ],
+          [
+            "Privacy shield",
+            "Partly: faces only, and no location at all"
+          ]
+        ]
+      },
+      {
+        "stage": "Deliver",
+        "h": "What shipped, and what comes next",
+        "p": "Version 2.1 is built for Android as a signed APK. The checks are still technical: nobody outside the project has used it yet.",
+        "cols": [
+          [
+            "Next: real phones",
+            "Take photos on several phones, old and new, to check the scene check, Panorama, Silky water and Earlier moments with a real camera."
+          ],
+          [
+            "Next: usability test",
+            "Watch five to eight people take a low-light photo, find a photo mode and plan a Short from an idea, half of them new to Ghost."
+          ],
+          [
+            "Next: TalkBack",
+            "Listen through every panel with a screen reader on a real phone, not only check names and sizes."
+          ],
+          [
+            "What to measure",
+            "Start from the built-in measures: first-shot success, retakes, time to the first photo and Shorts finished."
+          ]
+        ]
+      }
+    ]
+  },
 };
 const ORDER = [
   "nest",
@@ -9610,6 +10040,7 @@ const ORDER = [
   "remainder",
   "pangat",
   "kuyil",
+  "ghost",
   "ibrd",
   "ida",
   "clock",

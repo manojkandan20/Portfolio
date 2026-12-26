@@ -41,7 +41,7 @@
     "Final render": ["Deliver"],
   };
   const GROUP = {};
-  for (const id of ["nest", "nestai", "nestall", "verano", "ahara", "yatra", "remainder", "pangat", "kuyil"]) GROUP[id] = "lead";
+  for (const id of ["nest", "nestai", "nestall", "verano", "ahara", "yatra", "remainder", "pangat", "kuyil", "ghost"]) GROUP[id] = "lead";
   for (const id of ["clock", "shop", "rest", "voda", "robin", "vlog"]) GROUP[id] = "ux";
   if (typeof MORE_GROUPS !== "undefined") {
     const key = { "World Bank Group": "wb", "UX case studies": "ux", "Enterprise and automotive": "ent", "Web and app interfaces": "web", "Architecture and 3D": "viz" };
@@ -95,6 +95,10 @@
     kuyil: {
       Handoff: ["None needed: designed and built by one person"],
     },
+    ghost: {
+      Wireframes: ["None: designed in the build itself, one version at a time"],
+      Handoff: ["None needed: designed and built by one person"],
+    },
     pangat: {
       Handoff: ["None needed: designed and built by one person"],
     },
@@ -135,6 +139,7 @@
   const FILLER = /^(more|every|project cover|the full|from the case study|what is here)/i;
   // Problem statements written by hand where the first sentence of the case study is not one
   const PROBLEM = {
+    ghost: "A phone camera expects you to choose the right mode and settings for every scene.",
     kuyil: "Hearing the right song in your own language takes too many steps, and stops when the signal does.",
     pangat: "Kitchens throw away good food because they don't know who could take it in time, or whether it is still safe to give.",
     remainder: "Trials, bills, food and documents all have dates that are easy to forget until it is too late to act.",
@@ -145,6 +150,7 @@
     research: "Teams often choose a solution before they agree on the problem.",
   };
   const OUTCOME = {
+    ghost: "Version 2.1 is built for Android. Checks so far are technical, and no one outside the project has used it yet.",
     kuyil: "Version 1.43 is built for Android, and opens on iPhone as a web app.",
     pangat: "The web app is live and open to join, and an Android version is built. No real donations yet.",
     remainder: "Version 1.2.0 is built for Android and can be downloaded from GitHub.",

@@ -23,6 +23,8 @@ const GROUPS = [
         "A food donation app. Restaurants, canteens and wedding halls list surplus food, and ashrams and shelters nearby collect it while it is still safe to eat.",
       kuyil:
         "A small Android music player with a click wheel. Live radio and free songs in many languages, offline songs, an AI DJ, and a bird that sings what is new.",
+      ghost:
+        "An Android camera that checks the scene and picks the settings before you press. A chameleon guide gives one tip at a time, and nothing leaves the phone.",
     },
   ],
   [
@@ -73,6 +75,7 @@ const TAGS = {
   remainder: ["Mobile", "Live"],
   pangat: ["Mobile", "Live"],
   kuyil: ["AI", "Mobile", "Live"],
+  ghost: ["AI", "Mobile"],
   ibrd: ["Data", "Enterprise"],
   ida: ["Data", "Mobile"],
   clock: ["AI", "Enterprise"],
