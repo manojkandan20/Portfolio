@@ -9621,6 +9621,10 @@ const CASES = {
         "On the phone only: no internet, no location"
       ]
     ],
+    "live": [
+      "/download/ghost-camera-2.1.apk",
+      "Download for Android"
+    ],
     "hero": [
       "ghost",
       "The menu, the opening page with Ghost the chameleon, and the photo modes"
@@ -10007,7 +10011,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 2.1 is built for Android as a signed APK. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 2.1 is built for Android as a signed APK, and you can download it from this page. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",

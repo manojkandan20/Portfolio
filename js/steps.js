@@ -150,7 +150,7 @@
     research: "Teams often choose a solution before they agree on the problem.",
   };
   const OUTCOME = {
-    ghost: "Version 2.1 is built for Android. Checks so far are technical, and no one outside the project has used it yet.",
+    ghost: "Version 2.1 is built for Android and can be downloaded here. Checks so far are technical, and no one outside the project has used it yet.",
     kuyil: "Version 1.43 is built for Android, and opens on iPhone as a web app.",
     pangat: "The web app is live and open to join, and an Android version is built. No real donations yet.",
     remainder: "Version 1.2.0 is built for Android and can be downloaded from GitHub.",
