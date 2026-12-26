@@ -9614,7 +9614,7 @@ const CASES = {
       ],
       [
         "Versions",
-        "1.0 to 2.1, December 2026"
+        "1.0 to 2.2, December 2026"
       ],
       [
         "Privacy",
@@ -9622,12 +9622,12 @@ const CASES = {
       ]
     ],
     "live": [
-      "/download/ghost-camera-2.1.apk",
+      "/download/ghost-camera-2.2.apk",
       "Download for Android"
     ],
     "hero": [
       "ghost",
-      "The menu, the opening page with Ghost the chameleon, and the photo modes"
+      "The menu, the first welcome screen with Ghost the chameleon, and the photo modes"
     ],
     "sections": [
       {
@@ -9795,27 +9795,53 @@ const CASES = {
       {
         "stage": "Design",
         "h": "Iterating in versions",
-        "p": "There were no separate wireframes. The app was designed in the build itself, one version at a time, and each version fixed what the last one showed. Version 1.7 cleared the camera screen and gave the menu a new structure, and 2.1 rebuilt that menu around goals.",
+        "p": "There were no separate wireframes. The app was designed in the build itself, one version at a time, and each version fixed what the last one showed. Version 1.7 cleared the camera screen and gave the menu a new structure, 2.1 rebuilt that menu around goals, and 2.2 turned the opening page into three welcome screens.",
         "img": [
           [
             "ghost-versions",
-            "Twelve versions, from the Git history",
+            "Thirteen versions, from the Git history",
             1400,
-            674
+            706
           ]
         ]
       },
       {
         "stage": "Design",
-        "h": "The opening page and Ghost the guide",
-        "p": [
-          "The brief compared eight mascots, from an owl to a prism. I chose a chameleon, because it stands for adapting to the scene: it strolls around the viewfinder in the scene's colours, keeps away from faces, shows the best ISO and shutter and offers one helpful tool at a time.",
-          "The opening page says what Ghost does in three lines and has one button."
+        "h": "Ghost the guide",
+        "p": "The brief compared eight mascots, from an owl to a prism. I chose a chameleon, because it stands for adapting to the scene: it strolls around the viewfinder in the scene's colours, keeps away from faces, shows the best ISO and shutter and offers one helpful tool at a time."
+      },
+      {
+        "stage": "Design",
+        "h": "Welcome screens (version 2.2)",
+        "p": "Up to 2.1, Ghost opened on a single page. In 2.2 that page became three welcome screens, then the camera: meet Ghost, how Ghost checks every shot, and what else it can make. The chameleon changes colour to match each screen, and Start sends it running into the camera.",
+        "list": [
+          "They show once, on the first launch after an install or an update. After that Ghost opens straight to the camera.",
+          "Skip sits at the top of every screen. Next, Back, swiping and page dots move between them.",
+          "Each screen is announced as Page 1, 2 or 3 of 3, and every button has a spoken name and is at least 48 dp.",
+          "With large text the lens moves up, so it never covers the words."
         ],
         "img": [
           [
-            "ghost-open",
-            "The opening page",
+            "ghost-welcome-1",
+            "Meet Ghost",
+            600,
+            1301
+          ],
+          [
+            "ghost-welcome-2",
+            "Ghost checks every shot",
+            600,
+            1301
+          ],
+          [
+            "ghost-welcome-3",
+            "Make more than photos",
+            600,
+            1301
+          ],
+          [
+            "ghost-welcome-1-large",
+            "Meet Ghost at large text",
             600,
             1301
           ]
@@ -9955,16 +9981,20 @@ const CASES = {
           [
             "What the checks changed",
             "A grid whose last row was short drew that row 1 pixel tall. It hid Scan, Measure and two photographer styles. Fixed everywhere in 2.1."
+          ],
+          [
+            "Welcome screens",
+            "In 2.2, going through all three screens, Back, swiping and Skip all pass, with no accessibility issues at normal or large text."
           ]
         ]
       },
       {
         "stage": "Deliver",
-        "h": "Top ten: what is in version 2.1",
+        "h": "Top ten: what is in version 2.2",
         "table": [
           [
             "Idea",
-            "In Ghost 2.1"
+            "In Ghost 2.2"
           ],
           [
             "Adaptive interface",
@@ -10011,7 +10041,7 @@ const CASES = {
       {
         "stage": "Deliver",
         "h": "What shipped, and what comes next",
-        "p": "Version 2.1 is built for Android as a signed APK, and you can download it from this page. The checks are still technical: nobody outside the project has used it yet.",
+        "p": "Version 2.2 is built for Android as a signed APK, and you can download it from this page. The checks are still technical: nobody outside the project has used it yet.",
         "cols": [
           [
             "Next: real phones",
